@@ -1,12 +1,14 @@
 // Moteur de QCM.
 //   quiz.html?matiere=…&qcm=…  entraînement : correction après chaque question
-//   quiz.html?mode=examen      examen blanc : correction à la fin
+//   quiz.html?mode=examen      examen blanc sur tous les cours : correction à la fin
+//   quiz.html?mode=examen&matiere=…  examen blanc sur un seul cours
 
 import { chargerMatieres, chargerQuestions, chargerToutes } from './donnees.js';
 import { barre, creer, initialiserMenu, melanger } from './interface.js';
 import { enregistrerScore } from './progression.js';
 
 const NB_QUESTIONS_EXAMEN = 20;
+const ACCUEIL = 'index.html';
 const zone = document.querySelector('#contenu');
 
 function preparer(question) {
@@ -26,7 +28,7 @@ function afficher(...elements) {
   zone.querySelector('h1, legend')?.focus({ preventScroll: true });
 }
 
-/** config : { id, titre, examen, source, suivant } */
+/** config : { id, titre, examen, source, suivant, retour } */
 function lancer(config, selection, estReprise = false) {
   const questions = melanger(selection).map(preparer);
   const resultats = [];
@@ -105,7 +107,7 @@ function lancer(config, selection, estReprise = false) {
         creer('button', { class: 'bouton', type: 'button', onclick: () => lancer(config, config.source()) },
           config.examen || !config.id ? 'Nouvel examen blanc' : 'Recommencer le QCM'),
         config.suivant && creer('a', { class: 'bouton', href: config.suivant }, 'Chapitre suivant'),
-        creer('a', { class: 'bouton', href: 'index.html#qcm' }, 'Tous les QCM')),
+        creer('a', { class: 'bouton', href: config.retour }, config.retour === ACCUEIL ? 'Tous les cours' : 'Tous les QCM')),
       erreurs.length > 0 && creer('section', { class: 'corrige' },
         creer('h2', {}, 'À revoir'),
         erreurs.map(ligneCorrige)));
@@ -152,21 +154,24 @@ function afficherErreur(message) {
   afficher(
     creer('h1', { tabindex: -1 }, 'QCM indisponible'),
     creer('p', {}, message),
-    creer('div', { class: 'actions' }, creer('a', { class: 'bouton', href: 'index.html#qcm' }, 'Voir tous les QCM')));
+    creer('div', { class: 'actions' }, creer('a', { class: 'bouton', href: ACCUEIL }, 'Voir tous les cours')));
 }
 
 async function demarrer() {
   const parametres = new URLSearchParams(location.search);
   const matieres = await chargerMatieres();
+  const matiere = matieres.find((m) => m.id === parametres.get('matiere'));
+  const retour = matiere ? `matiere.html?matiere=${matiere.id}#qcm` : ACCUEIL;
 
   if (parametres.get('mode') === 'examen') {
-    const toutes = await chargerToutes(matieres);
+    const toutes = await chargerToutes(matiere ? [matiere] : matieres);
+    if (!toutes.length) return afficherErreur("Ce cours n'a pas encore de questions.");
+    const titre = matiere ? `Examen blanc : ${matiere.titre}` : 'Examen blanc';
     const source = () => melanger(toutes).slice(0, NB_QUESTIONS_EXAMEN);
-    document.title = 'Examen blanc – QCM Droit L2';
-    return lancer({ titre: 'Examen blanc', examen: true, source }, source());
+    document.title = `${titre} – QCM Droit L2`;
+    return lancer({ titre, examen: true, source, retour }, source());
   }
 
-  const matiere = matieres.find((m) => m.id === parametres.get('matiere'));
   const index = matiere?.qcm.findIndex((q) => q.id === parametres.get('qcm')) ?? -1;
   if (index < 0) return afficherErreur("Ce QCM n'existe pas ou a été déplacé.");
 
@@ -179,6 +184,7 @@ async function demarrer() {
     titre: qcm.titre,
     examen: false,
     source: () => questions,
+    retour,
     suivant: suivant && `quiz.html?matiere=${matiere.id}&qcm=${suivant.id}`,
   }, questions);
 }

@@ -15,7 +15,8 @@ le navigateur bloque alors le chargement des questions.
 ## Organisation
 
 ```
-index.html            accueil
+index.html            accueil : liste des cours
+matiere.html          page d'un cours : ses QCM
 quiz.html             page unique pour tous les QCM et l'examen blanc
 assets/css, js, fonts
 data/matieres.json    catalogue des matières et des QCM
@@ -41,6 +42,8 @@ Docs/                 cours et maquettes, exclus de Git
    Les choix sont mélangés à l'affichage. Pour un vrai/faux, utiliser `"Vrai"` et `"Faux"`.
 
 2. Déclarer le QCM dans `data/matieres.json`. L'`id` doit être le nom du fichier sans `.json`.
+
+Un cours dont la liste `qcm` est vide s'affiche avec la mention « Bientôt ».
 
 ## Polices
 

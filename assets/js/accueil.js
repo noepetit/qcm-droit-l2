@@ -1,66 +1,35 @@
-// Page d'accueil : liste des QCM par matière et question d'exemple.
+// Page d'accueil : liste des cours.
 
-import { chargerMatieres, chargerQuestions } from './donnees.js';
-import { barre, creer, initialiserMenu, melanger } from './interface.js';
+import { chargerMatieres } from './donnees.js';
+import { barre, creer, initialiserMenu } from './interface.js';
 import { lireScores } from './progression.js';
 
 const COULEURS = ['rose', 'violet', 'vert'];
 
-function carteQcm(matiere, qcm, index, scores) {
-  const score = scores[`${matiere.id}/${qcm.id}`];
-  const fait = score !== undefined;
-  const lien = `quiz.html?matiere=${matiere.id}&qcm=${qcm.id}`;
-  return creer('article', { class: `carte carte--${COULEURS[index % COULEURS.length]}` },
+function carteCours(matiere, index, scores) {
+  const total = matiere.qcm.length;
+  const disponible = total > 0;
+  const faits = matiere.qcm.filter((qcm) => `${matiere.id}/${qcm.id}` in scores).length;
+  const couleur = disponible ? COULEURS[index % COULEURS.length] : 'attente';
+  return creer('article', { class: `carte carte--${couleur}` },
     creer('div', { class: 'carte__haut' },
       creer('span', { class: 'carte__numero' }, String(index + 1).padStart(2, '0')),
-      creer('span', { class: 'badge' }, qcm.periode)),
-    creer('h3', {}, qcm.titre),
-    creer('p', {}, qcm.description),
-    creer('div', { class: 'carte__bas' },
-      creer('p', { class: 'carte__score' }, fait ? `Meilleur score : ${score} %` : 'Pas encore commencé'),
-      barre(score ?? 0, `Meilleur score, ${qcm.titre}`),
-      creer('a', { class: 'bouton bouton--plein', href: lien, 'aria-label': `${fait ? 'Refaire' : 'Commencer'} : ${qcm.titre}` },
-        fait ? 'Refaire' : 'Commencer')));
-}
-
-function sectionMatiere(matiere, scores) {
-  return creer('section', { class: 'conteneur section' },
+      creer('span', { class: `badge${disponible ? '' : ' badge--attente'}` }, disponible ? `${total} QCM` : 'Bientôt')),
     creer('h2', {}, matiere.titre),
-    creer('p', { class: 'chapo' }, matiere.description),
-    creer('div', { class: 'grille' }, matiere.qcm.map((qcm, i) => carteQcm(matiere, qcm, i, scores))));
-}
-
-/** Fiche « Question / réponse » piochée au hasard, à retourner. */
-async function afficherExemple(matiere) {
-  const [qcm] = melanger(matiere.qcm);
-  const questions = await chargerQuestions(matiere, qcm);
-  // Une seule bonne réponse, et une question compréhensible sans voir les choix.
-  const [question] = melanger(questions.filter((q) => q.bonnes.length === 1
-    && /^(Qu'est-ce|Que |Quel |Quelle |Pourquoi)/.test(q.q) && !/affirmation|ces /.test(q.q)));
-  if (!question) return;
-  const fiche = document.querySelector('#question-du-jour');
-  fiche.append(
-    creer('p', { class: 'dossier__titre' }, qcm.titre),
-    creer('p', { class: 'dossier__question' }, question.q),
-    creer('details', {},
-      creer('summary', {}, 'Voir la réponse'),
-      creer('p', {}, creer('strong', {}, question.bonnes[0])),
-      creer('p', {}, question.explication)));
-  fiche.hidden = false;
+    creer('p', {}, matiere.description),
+    disponible && creer('div', { class: 'carte__bas' },
+      creer('p', { class: 'carte__score' }, `${faits} QCM terminé${faits > 1 ? 's' : ''} sur ${total}`),
+      barre(Math.round((faits / total) * 100), `Avancement, ${matiere.titre}`),
+      creer('a', { class: 'bouton bouton--plein', href: `matiere.html?matiere=${matiere.id}`, 'aria-label': `Réviser : ${matiere.titre}` }, 'Réviser ce cours')));
 }
 
 initialiserMenu();
-const zone = document.querySelector('#qcm');
+const zone = document.querySelector('#cours');
 try {
   const matieres = await chargerMatieres();
   const scores = lireScores();
-  zone.replaceChildren(...matieres.map((matiere) => sectionMatiere(matiere, scores)));
-  // La liste arrive après le chargement : on rejoint l'ancre demandée.
-  if (location.hash) document.querySelector(location.hash)?.scrollIntoView();
-  await afficherExemple(matieres[0]);
+  zone.replaceChildren(...matieres.map((matiere, i) => carteCours(matiere, i, scores)));
 } catch (erreur) {
   console.error(erreur);
-  if (zone.querySelector('.statut')) {
-    zone.querySelector('.statut').textContent = 'Impossible de charger les QCM. Le site doit être ouvert via un serveur (http://localhost), pas en double-cliquant sur le fichier.';
-  }
+  zone.querySelector('.statut').textContent = 'Impossible de charger les cours. Le site doit être ouvert via un serveur (http://localhost), pas en double-cliquant sur le fichier.';
 }

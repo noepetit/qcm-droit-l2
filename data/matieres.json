@@ -41,5 +41,29 @@
         "description": "Codes de 1808 et 1810, individualisation, récidive, jury, écoles pénales, guerres."
       }
     ]
+  },
+  {
+    "id": "droit-administratif",
+    "titre": "Droit administratif",
+    "description": "Service public, police administrative, actes de l'administration et responsabilité.",
+    "qcm": []
+  },
+  {
+    "id": "droit-des-obligations",
+    "titre": "Droit des obligations",
+    "description": "Formation et effets du contrat, responsabilité civile.",
+    "qcm": []
+  },
+  {
+    "id": "droit-penal-general",
+    "titre": "Droit pénal général",
+    "description": "Loi pénale, éléments de l'infraction et responsabilité pénale.",
+    "qcm": []
+  },
+  {
+    "id": "finances-publiques",
+    "titre": "Finances publiques",
+    "description": "Budget de l'État, lois de finances et principes budgétaires.",
+    "qcm": []
   }
 ]
