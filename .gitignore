@@ -1,0 +1,6 @@
+# Cours et maquettes : en local uniquement
+Docs/
+
+# Fichiers système et IDE
+.idea/
+.DS_Store

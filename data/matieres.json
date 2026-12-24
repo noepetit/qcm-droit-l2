@@ -1,0 +1,45 @@
+[
+  {
+    "id": "histoire-droit-penal",
+    "titre": "Histoire du droit pénal",
+    "description": "De la justice romaine aux deux conflits mondiaux : un QCM par grande période du cours.",
+    "qcm": [
+      {
+        "id": "01-rome",
+        "titre": "La justice pénale à Rome",
+        "periode": "Antiquité",
+        "description": "Magistrats, jurys criminels, accusation privée, délits publics et privés, peines."
+      },
+      {
+        "id": "02-epoque-franque",
+        "titre": "De l'époque franque au XIIe siècle",
+        "periode": "Ve – XIIe s.",
+        "description": "Malhus, ordalies, wergeld, justice seigneuriale et retour de l'ordre public."
+      },
+      {
+        "id": "03-ancien-regime-procedure",
+        "titre": "Justice du roi et procédure",
+        "periode": "XIIIe – XVIIIe s.",
+        "description": "Justice déléguée et retenue, officialités, inquisitoire, ordonnance de 1670."
+      },
+      {
+        "id": "04-ancien-regime-peines",
+        "titre": "Les peines et le juge pénal",
+        "periode": "XIIIe – XVIIIe s.",
+        "description": "Finalités et types de peines, arbitraire du juge, responsabilité pénale."
+      },
+      {
+        "id": "05-revolution",
+        "titre": "La Révolution du droit pénal",
+        "periode": "1789 – 1799",
+        "description": "Cahiers de doléances, DDHC, Code de 1791, Terreur, Code de brumaire an IV."
+      },
+      {
+        "id": "06-epoque-contemporaine",
+        "titre": "De Napoléon aux conflits mondiaux",
+        "periode": "XIXe – XXe s.",
+        "description": "Codes de 1808 et 1810, individualisation, récidive, jury, écoles pénales, guerres."
+      }
+    ]
+  }
+]

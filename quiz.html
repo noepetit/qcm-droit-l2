@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>QCM – QCM Droit L2</title>
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="assets/css/style.css">
+  <script type="module" src="assets/js/quiz.js"></script>
+</head>
+<body id="haut">
+  <a class="evitement" href="#contenu">Aller au contenu</a>
+
+  <header class="entete">
+    <div class="conteneur entete__barre">
+      <a class="logo" href="index.html">QCM<span>Droit L2</span></a>
+      <button class="menu-bouton" type="button" aria-expanded="false" aria-controls="menu" aria-label="Menu">
+        <span></span><span></span><span></span>
+      </button>
+      <nav class="menu" id="menu" aria-label="Menu principal">
+        <a href="index.html">Accueil</a>
+        <a href="index.html#qcm">Les QCM</a>
+        <a href="index.html#methode">Comment ça marche</a>
+        <a class="bouton bouton--rose" href="quiz.html?mode=examen">Examen blanc</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="conteneur quiz" id="contenu">
+    <p class="statut" role="status">Chargement du QCM…</p>
+  </main>
+
+  <footer class="pied">
+    <div class="conteneur">
+      <p>Outil de révision étudiant. Il complète le cours, il ne le remplace pas.</p>
+    </div>
+  </footer>
+</body>
+</html>

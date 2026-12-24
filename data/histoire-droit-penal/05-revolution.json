@@ -1,0 +1,152 @@
+[
+  {
+    "q": "Que réclament les Français en matière pénale dans les cahiers de doléances ?",
+    "bonnes": ["La suppression des lettres de cachet", "Une instruction publique", "L'assistance d'un avocat"],
+    "pieges": ["L'abolition totale de la peine de mort"],
+    "explication": "La peine de mort doit être réservée aux cas les plus graves, sans cruauté inutile. On demande aussi un jury, la légalité et la personnalité des peines."
+  },
+  {
+    "q": "Quelles infractions les cahiers de doléances veulent-ils voir disparaître ?",
+    "bonnes": ["Les infractions religieuses", "Les infractions politiques"],
+    "pieges": ["Les infractions contre les biens", "Les infractions commises par les mineurs"],
+    "explication": "Elles ne protègent pas la société. Paradoxe : la Révolution créera ensuite de nombreuses infractions politiques."
+  },
+  {
+    "q": "Quelle est la vraie nouveauté des garanties pénales de la DDHC ?",
+    "bonnes": ["Elles sont mises par écrit, ce qui renforce la sécurité juridique"],
+    "pieges": ["Elles sont inventées de toutes pièces par les députés de 1789", "Elles s'appliquent uniquement aux nobles et au clergé", "Elles suppriment toute limite à la liberté d'expression"],
+    "explication": "Beaucoup avaient déjà été posées par la doctrine criminaliste de l'Ancien Régime."
+  },
+  {
+    "q": "Quel article de la DDHC énonce la présomption d'innocence ?",
+    "bonnes": ["L'article 9"],
+    "pieges": ["L'article 7", "L'article 8", "L'article 16"],
+    "explication": "La charge de la preuve incombe donc à l'accusation. Article 7 : pas d'accusation hors des cas prévus par la loi ; article 8 : nécessité des peines et non-rétroactivité ; article 16 : séparation des pouvoirs."
+  },
+  {
+    "q": "Que pose l'article 8 de la DDHC ?",
+    "bonnes": ["La nécessité des peines", "La non-rétroactivité de la loi pénale plus sévère"],
+    "pieges": ["La séparation des pouvoirs", "La liberté d'opinion"],
+    "explication": "Séparation des pouvoirs : article 16. Libertés d'opinion et d'expression : articles 10 et 11, avec l'ordre public pour limite."
+  },
+  {
+    "q": "« Nul ne peut être accusé que dans les cas déterminés par la loi. » Quel principe est ainsi posé ?",
+    "bonnes": ["La légalité"],
+    "pieges": ["Le contradictoire", "La personnalité des peines", "La présomption d'innocence"],
+    "explication": "Il faut une base légale pour poursuivre (article 7). L'article 7 évoque aussi le droit à la sûreté."
+  },
+  {
+    "q": "Quel est l'effet judiciaire de la nuit du 4 août 1789 ?",
+    "bonnes": ["La suppression des justices seigneuriales et municipales"],
+    "pieges": ["La création du tribunal révolutionnaire", "L'adoption du premier Code pénal", "L'instauration du jury criminel"],
+    "explication": "Avec l'abolition des droits féodaux et des privilèges, près de 90 % des institutions judiciaires disparaissent : tout est à reconstruire."
+  },
+  {
+    "q": "Quelles mesures le décret d'octobre 1789 instaure-t-il à titre provisoire ?",
+    "bonnes": ["L'avocat dès le premier interrogatoire", "Le contrôle de l'information judiciaire par des citoyens"],
+    "pieges": ["L'élection des juges", "Le jury de 12 citoyens tirés au sort"],
+    "explication": "L'élection des juges, le jury criminel et l'accusateur public élu sont ajoutés en 1790."
+  },
+  {
+    "q": "Que met en place la loi des 16 et 24 août 1790 en matière pénale ?",
+    "bonnes": ["Trois niveaux de juridictions selon la gravité des faits"],
+    "pieges": ["Un juge unique compétent pour toutes les infractions", "Une justice d'exception contre les ennemis du peuple", "Deux codes distincts pour le fond et la procédure"],
+    "explication": "Police municipale, police correctionnelle, tribunaux criminels : c'est la base de la distinction contravention, délit, crime."
+  },
+  {
+    "q": "Où siègent les tribunaux criminels créés en 1790 ?",
+    "bonnes": ["Dans chaque département"],
+    "pieges": ["Dans chaque commune", "Dans chaque district", "Uniquement à Paris"],
+    "explication": "Ils connaissent des infractions les plus graves."
+  },
+  {
+    "q": "Quel est le rôle du jury d'accusation ?",
+    "bonnes": ["Dire si les charges suffisent pour qu'il y ait un procès"],
+    "pieges": ["Dire si l'accusé est coupable ou innocent", "Fixer la peine après la déclaration de culpabilité", "Mener l'enquête préliminaire sur les faits"],
+    "explication": "La culpabilité relève d'un second jury, le jury de jugement. L'information préliminaire est faite par le juge de paix."
+  },
+  {
+    "q": "Quels caractères présente la procédure devant le tribunal criminel révolutionnaire de 1790-1791 ?",
+    "bonnes": ["Orale", "Publique", "Contradictoire"],
+    "pieges": ["Secrète"],
+    "explication": "C'est l'inverse de l'Ancien Régime, dont la procédure était écrite et secrète. Les jurés se fondent sur leur intime conviction."
+  },
+  {
+    "q": "Quel est le premier code pénal écrit de la France ?",
+    "bonnes": ["Le Code des 25 septembre et 6 octobre 1791"],
+    "pieges": ["Le Code du 3 brumaire an IV", "Le Code pénal de 1810", "L'ordonnance criminelle de 1670"],
+    "explication": "25 septembre : adoption par les députés. 6 octobre : sanction royale, équivalent de la ratification."
+  },
+  {
+    "q": "Que signifie la théorie du « juge automate » ?",
+    "bonnes": ["Le juge applique la peine fixe prévue par le code, sans pouvoir la modifier"],
+    "pieges": ["Le juge choisit la peine entre un minimum et un maximum légal", "Le juge s'autosaisit dès qu'il a connaissance d'une infraction", "Le juge suit automatiquement la peine demandée par l'accusateur public"],
+    "explication": "Il n'y a donc pas d'individualisation. Ce système est justifié par la séparation des pouvoirs et réagit à l'arbitraire d'Ancien Régime."
+  },
+  {
+    "q": "Quelles caractéristiques présentent les peines dans le Code de 1791 ?",
+    "bonnes": ["Égales pour tous", "Strictement personnelles", "Fixes"],
+    "pieges": ["Perpétuelles"],
+    "explication": "Les peines perpétuelles sont supprimées, au nom de l'amélioration du condamné. La prison prend de l'importance."
+  },
+  {
+    "q": "Le Code de 1791 abolit la peine de mort, sous l'influence de Robespierre.",
+    "bonnes": ["Faux"],
+    "pieges": ["Vrai"],
+    "explication": "Elle est maintenue malgré l'opposition de Robespierre. Ironie de l'histoire, vu son rôle pendant la Terreur."
+  },
+  {
+    "q": "Sur les 150 incriminations du Code de 1791, 82 sont politiques. Quel est leur but ?",
+    "bonnes": ["Protéger le nouveau pouvoir"],
+    "pieges": ["Restaurer la monarchie absolue", "Sanctionner les atteintes à la religion", "Limiter les pouvoirs du jury"],
+    "explication": "C'est contraire à l'esprit des cahiers de doléances, qui réclamaient la disparition des infractions politiques."
+  },
+  {
+    "q": "Qui sont les premiers à être déclarés « suspects » ?",
+    "bonnes": ["Les prêtres réfractaires"],
+    "pieges": ["Les accapareurs", "Les généraux passés à l'ennemi", "Les défaitistes"],
+    "explication": "Ils refusent de prêter serment à la Constitution civile du clergé. La liste s'allongera ensuite avec les autres catégories."
+  },
+  {
+    "q": "Quelle est la différence entre « suspect » et « ennemi du peuple » ?",
+    "bonnes": ["Le suspect est susceptible de commettre une infraction, l'ennemi du peuple est considéré comme coupable"],
+    "pieges": ["Le suspect est considéré comme coupable, l'ennemi du peuple est seulement surveillé", "Le suspect est jugé par un jury, l'ennemi du peuple par la Haute Cour d'Orléans", "Le suspect est un prêtre réfractaire, l'ennemi du peuple est un étranger"],
+    "explication": "Le décret du 10 juin 1794 désigne les ennemis du peuple. Pour eux, le tribunal révolutionnaire ne dispose que d'une peine : la mort."
+  },
+  {
+    "q": "Que signifie juger « révolutionnairement » pour un tribunal criminel ?",
+    "bonnes": ["Juger sans jury et sans appel possible"],
+    "pieges": ["Juger avec deux jurys élus par le peuple", "Juger selon les principes de la DDHC", "Juger uniquement les ministres et les députés"],
+    "explication": "La justice d'exception bafoue les droits de la défense : c'est le contraire de l'État de droit. Les ministres relevaient de la Haute Cour d'Orléans (lèse-nation)."
+  },
+  {
+    "q": "Que subit l'individu « mis hors de la loi » lorsqu'il est pris ?",
+    "bonnes": ["On vérifie son identité et on l'exécute dans les 24 heures"],
+    "pieges": ["On le juge devant un jury réuni dans les 24 heures", "On le déporte dans une colonie après confiscation de ses biens", "On le détient jusqu'à la paix sans jugement"],
+    "explication": "Il est privé de tout droit et de toute protection judiciaire. Cette mesure (printemps 1793 – été 1794) aurait fait plus de 13 000 morts."
+  },
+  {
+    "q": "Selon Robespierre, sur quoi repose le gouvernement révolutionnaire ?",
+    "bonnes": ["La vertu et la terreur"],
+    "pieges": ["La liberté et l'égalité", "La raison et la transparence", "L'ordre et la hiérarchie"],
+    "explication": "Le gouvernement doit aux bons citoyens la protection nationale, et aux ennemis du peuple « que la mort »."
+  },
+  {
+    "q": "Que se passe-t-il le 9 Thermidor (27 juillet 1794) ?",
+    "bonnes": ["Robespierre et ses proches sont renversés"],
+    "pieges": ["Bonaparte prend le pouvoir par un coup d'État", "Le tribunal révolutionnaire est créé", "La monarchie est abolie"],
+    "explication": "Robespierre est guillotiné le lendemain. Le coup d'État de Bonaparte est celui du 18 Brumaire."
+  },
+  {
+    "q": "Quels sont les objectifs du Code du 3 brumaire an IV (25 octobre 1795) ?",
+    "bonnes": ["Sortir de la terreur judiciaire", "Unifier la procédure et l'organisation des tribunaux", "Protéger le nouveau régime"],
+    "pieges": ["Rétablir les justices seigneuriales"],
+    "explication": "Préparé par Merlin de Douai, il compte 644 articles et est adopté au début du Directoire."
+  },
+  {
+    "q": "Quels principes le Code de brumaire an IV consacre-t-il ?",
+    "bonnes": ["La légalité des délits et des peines", "La séparation des polices administrative et judiciaire"],
+    "pieges": ["La responsabilité collective des familles", "La rétroactivité des lois pénales"],
+    "explication": "Il interdit aussi de condamner sans preuve et répartit les affaires entre police municipale, tribunaux correctionnels (jusqu'à 2 ans de prison) et tribunaux criminels."
+  }
+]

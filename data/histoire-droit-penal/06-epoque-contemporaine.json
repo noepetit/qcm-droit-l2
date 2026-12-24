@@ -1,0 +1,170 @@
+[
+  {
+    "q": "Quels sont les deux codes pénaux napoléoniens, les « masses de granit » du droit pénal ?",
+    "bonnes": ["Le Code d'instruction criminelle de 1808", "Le Code pénal de 1810"],
+    "pieges": ["Le Code civil de 1804", "Le Code du 3 brumaire an IV"],
+    "explication": "1808 pour la procédure, 1810 pour le fond. Ils restent en vigueur jusqu'à la seconde moitié du XXe siècle (1994 pour le Code pénal)."
+  },
+  {
+    "q": "Qu'est-ce qui explique la longévité des codes de 1808 et 1810 ?",
+    "bonnes": ["Des réformes ponctuelles", "Le travail d'explication de la jurisprudence", "L'éclairage de nouvelles philosophies pénales"],
+    "pieges": ["Leur valeur constitutionnelle"],
+    "explication": "Les Constitutions se sont succédé, mais les codes sont restés."
+  },
+  {
+    "q": "Quel est l'intérêt du parquet pour Bonaparte ?",
+    "bonnes": ["Centraliser et hiérarchiser la politique pénale"],
+    "pieges": ["Garantir l'indépendance des juges élus", "Associer les citoyens aux poursuites", "Défendre l'accusé pendant l'instruction"],
+    "explication": "Centralisation, hiérarchie, efficacité : la politique pénale est définie à Paris, au ministère de la Justice, et appliquée par les procureurs."
+  },
+  {
+    "q": "Quel titre portent les procureurs sous le Consulat ?",
+    "bonnes": ["Commissaire du gouvernement"],
+    "pieges": ["Accusateur public", "Prévôt des maréchaux", "Préfet des vigiles"],
+    "explication": "L'accusateur public est l'ancêtre révolutionnaire du procureur : il était élu, alors que le commissaire du gouvernement est au sommet d'une chaîne hiérarchique."
+  },
+  {
+    "q": "En quoi la procédure du début du Consulat rappelle-t-elle l'Ancien Régime ?",
+    "bonnes": ["Elle redevient secrète et écrite"],
+    "pieges": ["Elle redevient orale et publique", "Elle rétablit la torture judiciaire", "Elle est confiée aux officialités"],
+    "explication": "C'est un recul par rapport à la procédure orale, publique et contradictoire de la Révolution."
+  },
+  {
+    "q": "Pourquoi les jurés acquittaient-ils souvent des coupables avant les codes napoléoniens ?",
+    "bonnes": ["Les peines étaient très sévères et les juges ne pouvaient pas les alléger"],
+    "pieges": ["Les preuves étaient secrètes et les jurés n'y avaient pas accès", "Les accusés étaient défendus par des avocats trop influents", "Les jurés étaient élus et craignaient de perdre leur mandat"],
+    "explication": "Les jurés ne voulaient pas avoir cette peine sur la conscience : c'est l'effet pervers du système des peines fixes."
+  },
+  {
+    "q": "Pourquoi le projet de code unique (plus de 1100 articles) a-t-il échoué ?",
+    "bonnes": ["Le jury criminel divisait", "Les juges itinérants divisaient"],
+    "pieges": ["La peine de mort divisait", "Le parquet divisait"],
+    "explication": "La commission de 5 juristes, dont Target et Treilhard, n'aboutit pas. On prépare alors deux codes séparés."
+  },
+  {
+    "q": "Quel est l'objectif principal du Code pénal de 1810 ?",
+    "bonnes": ["Défendre l'ordre politique et social"],
+    "pieges": ["Réinsérer les délinquants dans la société", "Protéger les droits de la défense", "Réduire le nombre d'infractions"],
+    "explication": "Sur 484 articles, 197 concernent la sûreté de l'État. Napoléon veut protéger les « honnêtes gens »."
+  },
+  {
+    "q": "Quelles mesures montrent la sévérité du Code pénal de 1810 ?",
+    "bonnes": ["La tentative punie comme le crime accompli", "Le rétablissement de la prison à vie", "Le rétablissement de la marque au fer rouge"],
+    "pieges": ["La suppression du principe de légalité"],
+    "explication": "Napoléon n'est pas favorable à la légalité, mais les juges obtiennent son maintien. La confiscation des biens et l'ablation du poing reviennent aussi."
+  },
+  {
+    "q": "Quelle conséquence le maintien du principe de légalité a-t-il pour les juges ?",
+    "bonnes": ["Ils ne peuvent pas interpréter les infractions de manière extensive"],
+    "pieges": ["Ils ne peuvent plus moduler aucune peine", "Ils peuvent compléter la loi en cas de lacune", "Ils doivent consulter le ministre en cas de doute"],
+    "explication": "De son côté, le législateur doit définir les infractions de manière précise."
+  },
+  {
+    "q": "Pourquoi le Code d'instruction criminelle de 1808 est-il un compromis ?",
+    "bonnes": ["Il combine des éléments de l'Ancien Régime et de la Révolution"],
+    "pieges": ["Il combine le fond du droit pénal et la procédure", "Il combine le droit français et la common law", "Il combine la justice civile et la justice militaire"],
+    "explication": "L'information préliminaire est secrète et écrite (Ancien Régime), l'audience est orale et contradictoire (Révolution)."
+  },
+  {
+    "q": "Dans le Code de 1808, quelle est la situation du suspect pendant l'information préliminaire ?",
+    "bonnes": ["Il n'a ni avocat ni accès au dossier"],
+    "pieges": ["Il a un avocat, mais pas accès au dossier", "Il a accès au dossier, mais pas d'avocat", "Il a un avocat et accès au dossier"],
+    "explication": "Le procès s'ouvre donc avec un préjugé de culpabilité. À la fin du XIXe siècle, on lui accorde un avocat dès la première comparution."
+  },
+  {
+    "q": "Quel système le Code pénal de 1810 met-il en place pour fixer la peine ?",
+    "bonnes": ["Une fourchette entre un minimum et un maximum"],
+    "pieges": ["Une peine unique et invariable par infraction", "Une peine entièrement libre, au choix du juge", "Une peine décidée par le jury seul"],
+    "explication": "Peine fixe = Code de 1791 (juge automate). Peine laissée à l'arbitraire du juge = Ancien Régime. 1810 est entre les deux."
+  },
+  {
+    "q": "Que généralise la réforme de 1832 ?",
+    "bonnes": ["Les circonstances atténuantes"],
+    "pieges": ["Le casier judiciaire", "Le sursis à l'exécution", "La relégation des récidivistes"],
+    "explication": "Si le jury en reconnaît, le juge doit abaisser la peine d'un ou deux crans. Casier judiciaire : 1850. Relégation : 1885. Sursis : 1891."
+  },
+  {
+    "q": "Pourquoi crée-t-on le casier judiciaire en 1850 ?",
+    "bonnes": ["Pour détecter les récidivistes"],
+    "pieges": ["Pour établir les listes de jurés", "Pour surveiller les opposants politiques", "Pour accorder plus facilement le sursis"],
+    "explication": "La récidive est vue comme un fléau social et entraîne mécaniquement une aggravation de la peine."
+  },
+  {
+    "q": "Que prévoit la loi du 27 mai 1885, due à Waldeck-Rousseau ?",
+    "bonnes": ["La relégation à vie des récidivistes dans les colonies"],
+    "pieges": ["Le sursis pour les délinquants au casier vierge", "L'internement psychiatrique des criminels nés", "La suppression des travaux forcés à perpétuité"],
+    "explication": "Après un certain nombre de condamnations, ils sont présumés incorrigibles de manière irréfragable et envoyés en Guyane ou en Nouvelle-Calédonie."
+  },
+  {
+    "q": "Que signifie une présomption « irréfragable » d'incorrigibilité ?",
+    "bonnes": ["Le condamné ne peut pas apporter la preuve contraire"],
+    "pieges": ["Le condamné doit apporter la preuve contraire", "Le procureur doit prouver l'incorrigibilité", "Le jury apprécie librement l'incorrigibilité"],
+    "explication": "C'est ce qui rend la loi de 1885 particulièrement sévère envers la petite délinquance d'habitude (vols, vagabondage)."
+  },
+  {
+    "q": "Pourquoi le jury du XIXe siècle est-il qualifié de « justice de notables » ?",
+    "bonnes": ["Il fallait payer un certain montant d'impôt pour être juré"],
+    "pieges": ["Il ne jugeait que des bourgeois et des nobles", "Il était composé de magistrats professionnels", "Il était nommé directement par l'empereur"],
+    "explication": "Même après le suffrage universel de 1848, les préfets écartent les personnes jugées trop subversives."
+  },
+  {
+    "q": "En quelle année les femmes peuvent-elles entrer dans les jurys ?",
+    "bonnes": ["1944"],
+    "pieges": ["1848", "1885", "1914"],
+    "explication": "La démocratisation des jurys est lente."
+  },
+  {
+    "q": "Quel est le risque lorsque les magistrats délibèrent avec les jurés ?",
+    "bonnes": ["Une influence psychologique due à leur prestige et leur savoir"],
+    "pieges": ["Une méconnaissance des points techniques par les jurés", "Une impossibilité de prononcer une peine de prison", "Une disparition du secret de l'instruction"],
+    "explication": "L'avantage, à l'inverse, est qu'ils éclairent les jurés sur la technique et les conséquences de la loi pénale."
+  },
+  {
+    "q": "Qui sont les représentants du positivisme italien ?",
+    "bonnes": ["Lombroso", "Ferri", "Garofalo"],
+    "pieges": ["Bérenger"],
+    "explication": "Ils parlent de criminels nés et de délinquants d'habitude, prisonniers de causes sociologiques, psychologiques ou médicales. Bérenger est le sénateur du sursis."
+  },
+  {
+    "q": "Que préconisent les positivistes face aux délinquants les plus dangereux ?",
+    "bonnes": ["Des mesures de sûreté pour neutraliser leur état dangereux"],
+    "pieges": ["Des peines classiques plus longues pour les faire réfléchir", "Un sursis pour éviter la contagion criminelle en prison", "Un traitement social pour assurer leur réinsertion"],
+    "explication": "Les peines classiques seraient inutiles contre eux. Les mesures peuvent être préventives, comme l'internement psychiatrique."
+  },
+  {
+    "q": "Quelle idée est à l'origine du sursis créé par la loi Bérenger du 26 mars 1891 ?",
+    "bonnes": ["La contagion criminelle : la prison met en contact avec des délinquants endurcis"],
+    "pieges": ["La défense sociale : la société doit éliminer ceux qui menacent sa survie", "Le criminel né : la peine ne sert à rien contre un déterminisme biologique", "Le juge automate : la peine doit être fixée d'avance par la loi"],
+    "explication": "On cherche une alternative à l'enfermement quand c'est possible."
+  },
+  {
+    "q": "Un condamné bénéficie du sursis de 1891, puis commet un nouveau délit pendant le délai d'épreuve. Que se passe-t-il ?",
+    "bonnes": ["Le sursis est révoqué et il subit les deux peines"],
+    "pieges": ["Le sursis est prolongé et il ne subit aucune peine", "Il ne subit que la nouvelle peine, la première est effacée", "Il est automatiquement relégué dans une colonie"],
+    "explication": "Le sursis est réservé aux personnes dont le casier judiciaire est vierge."
+  },
+  {
+    "q": "Quel est l'effet de l'état de siège proclamé le 2 août 1914 ?",
+    "bonnes": ["Des pouvoirs de police et de justice passent à l'autorité militaire"],
+    "pieges": ["Les tribunaux civils jugent désormais les militaires", "Le Parlement exerce directement la justice pénale", "Les jurys populaires sont étendus aux conseils de guerre"],
+    "explication": "Les conseils de guerre et cours martiales jugent vite, sans défense convenable ni recours : d'où les « fusillés pour l'exemple »."
+  },
+  {
+    "q": "Quelles atteintes au droit républicain observe-t-on sous le gouvernement de Pétain ?",
+    "bonnes": ["La rétroactivité de lois pénales devant les sections spéciales", "Une élimination politique et raciale", "Le recours à des milices et cours martiales sommaires"],
+    "pieges": ["Le rétablissement des lettres de cachet"],
+    "explication": "La rétroactivité viole directement un principe posé par l'article 8 de la DDHC."
+  },
+  {
+    "q": "Que défend la « nouvelle Défense sociale » de Marc Ancel à partir de 1945 ?",
+    "bonnes": ["Protéger la société tout en assurant la réinsertion du délinquant"],
+    "pieges": ["Éliminer tous ceux qui menacent la survie de la société", "Neutraliser préventivement les criminels nés", "Revenir aux peines fixes du Code de 1791"],
+    "explication": "À distinguer de la première Défense sociale du XIXe siècle, centrée sur la mise hors d'état de nuire."
+  },
+  {
+    "q": "Quelles évolutions du droit pénal observe-t-on depuis 1945 ?",
+    "bonnes": ["Le développement des alternatives à l'emprisonnement", "La dépénalisation de certains comportements", "Une meilleure prise en compte des victimes"],
+    "pieges": ["La fin d'une justice propre aux mineurs"],
+    "explication": "Au contraire, la justice des mineurs est à part et surtout éducative. Dépénalisation : avortement, adultère, homosexualité."
+  }
+]

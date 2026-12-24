@@ -1,0 +1,140 @@
+[
+  {
+    "q": "Que désigne la « poinè » inventée par les Grecs ?",
+    "bonnes": ["La peine, qui marque la naissance d'une justice publique"],
+    "pieges": ["La vengeance illimitée exercée par le clan de la victime", "Le serment prêté par l'accusateur au début du procès", "Le tribunal du peuple chargé de juger les crimes de sang"],
+    "explication": "La vengeance est d'abord illimitée, puis proportionnée. Avec la poinè (« peine »), les Grecs font naître une justice publique."
+  },
+  {
+    "q": "Selon l'idée du contrat social, qu'est-ce qui fonde le droit de punir de l'État ?",
+    "bonnes": ["Les individus renoncent à se faire justice et l'État a le monopole de la violence légitime"],
+    "pieges": ["Les individus conservent leur droit de vengeance, mais l'État en fixe le tarif", "L'État tient ce pouvoir de la religion, sans contrepartie envers les individus", "Les victimes délèguent leur droit à un juge privé qu'elles choisissent"],
+    "explication": "En contrepartie de ce monopole, l'État doit assurer l'ordre : s'il laisse le désordre s'installer, il perd sa légitimité."
+  },
+  {
+    "q": "À quelle période la justice romaine devient-elle très sévère, avec des supplices spectacles ?",
+    "bonnes": ["Le Bas Empire (284 à 476)"],
+    "pieges": ["La Royauté (jusqu'en -509)", "La République (-509 à -27)", "Le Haut Empire (-27 à 284)"],
+    "explication": "Le Bas Empire est une monarchie absolue. Le Haut Empire reste une monarchie modérée avec des traits républicains."
+  },
+  {
+    "q": "Sous la République, de quelles garanties bénéficie un citoyen poursuivi, contrairement à un non-citoyen ?",
+    "bonnes": ["Une instruction publique", "Le contrôle des comices centuriates pour les crimes publics"],
+    "pieges": ["L'assistance obligatoire d'un procureur", "Une immunité totale contre la détention préventive"],
+    "explication": "Le non-citoyen relève d'un juge unique et d'une procédure expéditive. La détention préventive existe pour le citoyen, mais une caution permet de l'éviter."
+  },
+  {
+    "q": "À Rome, en quoi consiste la caution qui permet d'éviter la détention préventive ?",
+    "bonnes": ["Un tiers s'engage à subir la peine si l'accusé ne comparaît pas"],
+    "pieges": ["L'accusé dépose une somme d'argent auprès du préteur", "Un magistrat garantit personnellement l'innocence de l'accusé", "La famille remet un esclave au tribunal jusqu'au procès"],
+    "explication": "Attention au faux ami : la caution est ici une personne, pas une somme d'argent."
+  },
+  {
+    "q": "Quelle infraction juge le premier jury criminel (quaestio), créé en -149 ?",
+    "bonnes": ["La corruption des magistrats"],
+    "pieges": ["La haute trahison", "La fraude électorale", "L'homicide volontaire"],
+    "explication": "Les quaestiones sont des tribunaux spécialisés, d'abord temporaires. D'autres jurys suivront : meurtre, lèse-majesté, faux testaments, fraude électorale…"
+  },
+  {
+    "q": "Dans l'affaire Verrès (-70), quel est le rôle de Cicéron ?",
+    "bonnes": ["Il porte l'accusation contre le gouverneur de Sicile"],
+    "pieges": ["Il défend le gouverneur de Sicile accusé de détournement", "Il préside le jury chargé de juger le gouverneur", "Il prononce l'exil en tant que consul"],
+    "explication": "Verrès, gouverneur de Sicile, est accusé de détournement. Face à l'accusation portée par Cicéron, il prend la fuite."
+  },
+  {
+    "q": "Que révèle l'affaire de la Bonne Déesse, où Clodius échappe à la condamnation ?",
+    "bonnes": ["Les jurys criminels sont trop influençables"],
+    "pieges": ["Les accusateurs privés sont trop peu nombreux", "Les peines prévues sont trop sévères", "L'empereur intervient trop souvent dans les procès"],
+    "explication": "Clodius s'en sort grâce à ses relations (Jules César). En réaction, les sanctions sont durcies et les tribunaux deviennent permanents."
+  },
+  {
+    "q": "Quelles sanctions menacent l'accusateur coupable de calomnie ?",
+    "bonnes": ["La peine de rétorsion : subir la peine encourue par l'accusé", "La lettre K marquée sur le front"],
+    "pieges": ["La peine du sac avec des animaux", "La confiscation de la moitié de ses esclaves"],
+    "explication": "K pour kalumnia. L'accusateur prête aussi un serment de non-calomnie, qui est une garantie préalable et non une sanction."
+  },
+  {
+    "q": "Quel est l'effet pervers du système de l'accusation privée ?",
+    "bonnes": ["La peur des sanctions dissuade d'accuser et paralyse la justice"],
+    "pieges": ["La multiplication des plaintes encombre les tribunaux permanents", "Le procureur perd le contrôle des poursuites au profit du peuple", "Les accusés sont systématiquement condamnés faute de défense"],
+    "explication": "Il n'y a pas de procureur à Rome : celui qui dénonce doit accuser jusqu'au bout. Faute d'accusateurs, la justice est paralysée."
+  },
+  {
+    "q": "Sous l'Empire, qui est chargé de l'insécurité et des incendies ?",
+    "bonnes": ["Le préfet des vigiles"],
+    "pieges": ["Le préfet de l'annone", "Le préfet de la ville", "Le préfet du prétoire"],
+    "explication": "Annone : ravitaillement. Préfet de la ville : ordre public. Préfets du prétoire : Italie sauf Rome."
+  },
+  {
+    "q": "Comment appelle-t-on la réponse de l'empereur à un juge qui l'interroge en cas de doute ?",
+    "bonnes": ["Un rescrit"],
+    "pieges": ["Un monitoire", "Une évocation", "Une coercitio"],
+    "explication": "L'évocation est le fait pour l'empereur de reprendre une affaire ; la coercitio est le pouvoir de contrainte des magistrats ; le monitoire est un appel à témoins de l'Ancien Régime."
+  },
+  {
+    "q": "Parmi ces mesures, lesquelles font partie des stratégies impériales pour rétablir l'ordre ?",
+    "bonnes": ["Transformer des délits privés en délits publics", "Recourir à la procédure inquisitoire", "Appliquer strictement la peine légale"],
+    "pieges": ["Rétablir la vengeance privée proportionnée"],
+    "explication": "S'y ajoutent la création de nouvelles infractions, l'aggravation temporaire et locale des peines, et l'évocation par l'empereur. Le viol est un exemple de délit privé devenu public."
+  },
+  {
+    "q": "Quelle affirmation décrit correctement la torture judiciaire à Rome ?",
+    "bonnes": ["Elle suppose déjà des indices solides et vise à obtenir l'aveu"],
+    "pieges": ["Elle est interdite contre les esclaves, protégés par leur maître", "Elle est une peine prononcée après la condamnation", "Elle s'applique dès l'origine à tous les citoyens sans distinction"],
+    "explication": "En droit, elle vise d'abord les esclaves, sans restriction. Elle s'étend ensuite à certains citoyens pour les faits graves, puis à presque tous à la fin de l'Empire."
+  },
+  {
+    "q": "Quel changement la loi des Douze Tables marque-t-elle ?",
+    "bonnes": ["Le passage à la responsabilité subjective, avec des restes d'objectivité"],
+    "pieges": ["Le passage à la responsabilité objective, sans tenir compte de l'intention", "La disparition complète de la responsabilité objective", "L'irresponsabilité générale des enfants et des esclaves"],
+    "explication": "À l'origine, tout dommage est puni par crainte de la colère des dieux (responsabilité objective). On prend ensuite en compte l'intention de l'auteur."
+  },
+  {
+    "q": "Une épouse se remarie en croyant sincèrement son mari mort. Comment le droit romain traite-t-il son cas ?",
+    "bonnes": ["Elle est excusée : c'est une erreur de fait"],
+    "pieges": ["Elle est punie : c'est une erreur de droit", "Elle est excusée : c'est une erreur de droit", "Elle est punie : c'est une erreur de fait"],
+    "explication": "L'erreur de fait excuse. L'erreur de droit n'excuse pas : « nul n'est censé ignorer la loi »."
+  },
+  {
+    "q": "Quelles sont les conditions de la légitime défense en droit romain ?",
+    "bonnes": ["Nécessaire", "Proportionnée", "Simultanée"],
+    "pieges": ["Préméditée"],
+    "explication": "La légitime défense est rattachée au droit naturel. Ces conditions se retrouvent encore sous l'Ancien Régime."
+  },
+  {
+    "q": "Quelle infraction est punie de la « peine du sac » ?",
+    "bonnes": ["Le parricide"],
+    "pieges": ["Le péculat", "La brigue", "La perduellio"],
+    "explication": "Le condamné est enfermé avec des animaux (chien, singe, vipère)."
+  },
+  {
+    "q": "Que désigne le péculat ?",
+    "bonnes": ["Le vol d'un bien de l'État"],
+    "pieges": ["Le vol d'un bien d'un temple", "La fraude électorale", "L'atteinte au peuple romain"],
+    "explication": "À ne pas confondre : vol d'un bien d'un temple = sacrilège ; fraude électorale = brigue ; atteinte au peuple romain = perduellio."
+  },
+  {
+    "q": "Quel régime de l'adultère Justinien met-il en place au VIe siècle ?",
+    "bonnes": ["Un délit exclusivement féminin, puni du fouet et du monastère"],
+    "pieges": ["Un divorce assorti de la perte d'un sixième de la dot", "Une simple séparation de corps, car le mariage est un sacrement", "Un exil assorti d'une confiscation partielle des biens"],
+    "explication": "Le mari peut reprendre sa femme pendant 2 ans, sinon elle reste au monastère à vie. Le 1/6 de la dot date de la fin de la République, l'exil avec confiscation d'Auguste, la séparation de corps du IVe siècle."
+  },
+  {
+    "q": "Qu'est-ce que le « concours d'actions » en matière d'injuria ?",
+    "bonnes": ["La victime choisit entre la voie pénale et la voie civile"],
+    "pieges": ["La victime doit cumuler la voie pénale et la voie civile", "Plusieurs victimes agissent ensemble contre un même auteur", "Le juge choisit la voie à la place de la victime"],
+    "explication": "L'injuria recouvre l'injure et l'atteinte corporelle. C'est un délit privé : le tort est causé à un particulier."
+  },
+  {
+    "q": "Pourquoi la croix est-elle plantée à l'endroit où l'infraction a été commise ?",
+    "bonnes": ["Pour que les passants fassent le lien entre l'infraction et la sanction"],
+    "pieges": ["Pour purifier symboliquement le lieu souillé par le crime", "Pour permettre à la victime d'assister à l'exécution", "Pour respecter la compétence territoriale du magistrat"],
+    "explication": "La peine sert d'exemple. C'est la condamnation au feu qui est censée être purificatrice."
+  },
+  {
+    "q": "Malgré leur arsenal de mises à mort, les Romains ont une préférence pour les peines pécuniaires.",
+    "bonnes": ["Vrai"],
+    "pieges": ["Faux"],
+    "explication": "Glaive, croix, feu, sac, plomb fondu, jeux du cirque existent, mais la préférence va aux peines d'argent."
+  }
+]

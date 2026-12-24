@@ -1,0 +1,140 @@
+[
+  {
+    "q": "De quels éléments le modèle pénal français de l'Ancien Régime est-il le mélange ?",
+    "bonnes": ["Le système juridique romain", "Le christianisme", "Le modèle culturel des Francs"],
+    "pieges": ["La common law anglaise"],
+    "explication": "Ce mélange donne un système sévère, mais qui contient déjà de grands principes : présomption d'innocence, contradictoire, motivation des décisions."
+  },
+  {
+    "q": "Quel événement de 496 marque la conversion du royaume des Francs au christianisme ?",
+    "bonnes": ["Le baptême de Clovis"],
+    "pieges": ["Le sacre de Charlemagne", "La chute de l'Empire romain d'Occident", "L'avènement des Capétiens"],
+    "explication": "L'Empire romain d'Occident s'effondre en 476 ; les Capétiens arrivent en 987."
+  },
+  {
+    "q": "Quel est le tribunal de droit commun à l'époque franque ?",
+    "bonnes": ["Le malhus, tribunal du comte"],
+    "pieges": ["Le plaid du palais, tribunal du roi", "L'officialité, tribunal de l'évêque", "La Tournelle, chambre du Parlement"],
+    "explication": "Le plaid du palais est la juridiction la plus importante, mais pas celle de droit commun : il protège surtout les personnes sous la mainbour du roi et statue en appel."
+  },
+  {
+    "q": "Pourquoi le malhus se tient-il en plein air, au sommet d'une colline ?",
+    "bonnes": ["Pour permettre aux forces surnaturelles d'intervenir au cours du procès"],
+    "pieges": ["Pour permettre au plus grand nombre d'habitants d'assister au procès", "Pour protéger les juges d'une éventuelle attaque des clans", "Pour marquer la supériorité du comte sur les hommes libres"],
+    "explication": "Le comte (ou son adjoint, le centenier) préside ; les hommes libres, c'est-à-dire les guerriers, acclament la proposition de jugement."
+  },
+  {
+    "q": "Que désigne la « mainbour » ?",
+    "bonnes": ["La protection spéciale accordée par le roi"],
+    "pieges": ["Le prix du sang versé à la famille", "Le pouvoir de commandement du seigneur", "L'amputation de la main du parjure"],
+    "explication": "Le plaid du palais rend surtout la justice pour protéger ceux qui sont sous la mainbour du roi."
+  },
+  {
+    "q": "À l'époque franque, que juge-t-on réellement en appel ?",
+    "bonnes": ["Le juge et ses assesseurs, accusés d'avoir mal rendu la justice"],
+    "pieges": ["Le jugement lui-même, en cas d'erreur de droit", "L'accusé, une seconde fois, sur les mêmes faits", "L'accusateur, soupçonné d'avoir calomnié l'accusé"],
+    "explication": "Il faudra attendre le XIIIe siècle pour passer progressivement à la remise en cause du jugement lui-même."
+  },
+  {
+    "q": "Quelles réformes du tribunal du comte doit-on à Charlemagne ?",
+    "bonnes": ["L'introduction de vrais juristes, dont les rachimbourgs", "Le partage des affaires entre le comte et son adjoint"],
+    "pieges": ["La suppression du serment de l'accusé", "La création des Parlements"],
+    "explication": "Le comte garde les procès les plus importants. Les guerriers ne siègent plus qu'un certain nombre de fois par an."
+  },
+  {
+    "q": "Comment les missi dominici sont-ils envoyés sur le terrain ?",
+    "bonnes": ["Deux par deux : un comte et un évêque"],
+    "pieges": ["Deux par deux : un comte et un centenier", "Seuls, avec une troupe d'hommes armés", "Trois par trois : un comte, un évêque et un juriste"],
+    "explication": "Ces « envoyés du maître » contrôlent la manière dont la justice est rendue et jugent les criminels rencontrés en chemin."
+  },
+  {
+    "q": "Dans la procédure franque, sur qui repose la charge de la preuve ?",
+    "bonnes": ["Sur l'accusé, qui doit prouver son innocence"],
+    "pieges": ["Sur l'accusateur, qui doit prouver la culpabilité", "Sur le comte, qui doit mener l'enquête", "Sur les hommes libres, qui doivent témoigner"],
+    "explication": "C'est l'inverse de la présomption d'innocence. L'accusé se défend par un serment purgatoire, en prenant Dieu à témoin."
+  },
+  {
+    "q": "Quel est le rôle des co-jureurs ?",
+    "bonnes": ["Garantir que l'accusé dit la vérité"],
+    "pieges": ["Représenter l'accusé lors du duel", "Voter la culpabilité avec le comte", "Payer la composition à sa place"],
+    "explication": "Leur nombre augmente avec la gravité du crime et l'importance de la personne : la reine Frédégonde en aurait réuni 300, avec 3 dignitaires de l'Église."
+  },
+  {
+    "q": "Quelle sanction Charlemagne prévoit-il en cas de mensonge lors du serment ?",
+    "bonnes": ["L'amputation de la main droite"],
+    "pieges": ["L'ablation de la langue", "Le bannissement du royaume", "La perte d'un œil"],
+    "explication": "C'est la main avec laquelle on a prêté serment. La perte d'un œil sanctionne le premier vol."
+  },
+  {
+    "q": "Lesquelles de ces épreuves sont des ordalies bilatérales ?",
+    "bonnes": ["L'épreuve de la croix", "Le duel"],
+    "pieges": ["L'anneau à récupérer dans l'eau bouillante", "Le serment avec co-jureurs"],
+    "explication": "L'ordalie bilatérale met en jeu l'accusateur et l'accusé. L'eau bouillante est unilatérale (seul l'accusé). Le serment n'est pas une ordalie."
+  },
+  {
+    "q": "Quelle est l'attitude de l'Église face aux ordalies ?",
+    "bonnes": ["Elle les dénonce comme barbares, irrationnelles et étrangères à Dieu"],
+    "pieges": ["Elle les encourage, car elles expriment le jugement de Dieu", "Elle les réserve aux religieux jugés par l'officialité", "Elle les tolère, à condition qu'un évêque les préside"],
+    "explication": "Piège classique : l'ordalie repose sur l'idée que Dieu fait gagner celui qui dit vrai, mais l'Église crie au scandale."
+  },
+  {
+    "q": "Qu'est-ce que le wergeld ?",
+    "bonnes": ["Une somme versée à la victime ou à ses proches pour éviter la vengeance"],
+    "pieges": ["Une amende intégralement versée au roi pour atteinte à la paix", "Une somme versée au juge par l'accusé pour obtenir son acquittement", "Une taxe annuelle payée au seigneur en échange de sa protection"],
+    "explication": "Le « prix du sang » varie selon l'importance de la personne lésée et la gravité de l'atteinte : 600 sous d'or pour un membre de la garde royale."
+  },
+  {
+    "q": "Quelle est l'origine de l'amende ?",
+    "bonnes": ["Le tiers du wergeld versé au roi pour l'atteinte à la paix publique"],
+    "pieges": ["La moitié de la dot confisquée en cas d'adultère", "La caution versée au comte avant le procès", "La somme payée au seigneur pour une charte de franchise"],
+    "explication": "Ce tiers va dans les caisses du roi : l'infraction commence à être vue comme une atteinte à la collectivité."
+  },
+  {
+    "q": "Que devient celui qui ne peut pas payer, selon la « chrenecruda » ?",
+    "bonnes": ["Il est présenté à quatre sessions du tribunal ; celui qui paie pour lui en devient propriétaire"],
+    "pieges": ["Il est emprisonné quatre ans, puis libéré si la victime y consent", "Il est banni du royaume, et ses proches paient à sa place", "Il est immédiatement mis à mort par la famille de la victime"],
+    "explication": "L'insolvable devient ainsi l'esclave de celui qui a payé."
+  },
+  {
+    "q": "Que se passe-t-il à la fin du VIIe siècle en matière d'homicide volontaire injustifié ?",
+    "bonnes": ["On introduit la peine de mort"],
+    "pieges": ["On double le montant du wergeld", "On généralise le duel judiciaire", "On crée la peine des galères"],
+    "explication": "Il devient scandaleux qu'un meurtrier s'en tire en payant. C'est le retour de la notion romaine d'ordre public."
+  },
+  {
+    "q": "Quelle gradation Charlemagne prévoit-il pour le voleur ?",
+    "bonnes": ["Un œil crevé, puis le nez coupé, puis la mort"],
+    "pieges": ["La main coupée, puis un œil crevé, puis l'exil", "Le fouet, puis la main coupée, puis la mort", "L'amende, puis le nez coupé, puis l'esclavage"],
+    "explication": "Des sanctions très dissuasives, aggravées à chaque récidive."
+  },
+  {
+    "q": "Qu'est-ce que le pouvoir de ban du seigneur ?",
+    "bonnes": ["Édicter des règlements et les faire appliquer"],
+    "pieges": ["Exclure un fidèle de la communauté de l'Église", "Lever une armée au nom du roi", "Juger en appel les décisions du comte"],
+    "explication": "C'est ce pouvoir qui permet au seigneur de rendre la justice, souvent pour s'enrichir grâce aux amendes."
+  },
+  {
+    "q": "Au XIIe siècle, quelles affaires relèvent de la haute justice ?",
+    "bonnes": ["Les crimes de sang", "Les affaires de propriété immobilière"],
+    "pieges": ["Les affaires banales entre villageois", "Les litiges relatifs au mariage"],
+    "explication": "La basse justice traite les affaires banales. Un même seigneur peut détenir les deux. Le mariage relève de l'Église."
+  },
+  {
+    "q": "En quoi consiste la « paix de Dieu » ?",
+    "bonnes": ["Interdire les combats lors des fêtes religieuses et de certains jours, sous peine d'excommunication"],
+    "pieges": ["Obliger les seigneurs à régler leurs différends devant le tribunal du roi", "Garantir par écrit les libertés des bourgeois des villes", "Suspendre les poursuites pénales contre les pèlerins et les croisés"],
+    "explication": "Un seigneur excommunié risque une révolte de ses sujets. Les libertés garanties par écrit sont les chartes de franchise."
+  },
+  {
+    "q": "Quel est l'intérêt des chartes de franchise pour les justiciables ?",
+    "bonnes": ["Une plus grande sécurité juridique, car leurs libertés sont garanties par écrit"],
+    "pieges": ["Une exemption totale d'impôts et de poursuites pénales", "Le droit de recourir librement à la vengeance privée", "Le droit d'être jugés uniquement par des tribunaux d'Église"],
+    "explication": "Les bourgeois des villes et communautés d'habitants les obtiennent de leur seigneur, y compris en matière judiciaire."
+  },
+  {
+    "q": "Au milieu du XIIe siècle, comment le roi justifie-t-il son contrôle sur la justice du royaume ?",
+    "bonnes": ["Par sa « dette de justice » envers ses sujets", "Par la notion romaine d'ordre public"],
+    "pieges": ["Par la séparation des pouvoirs", "Par le consentement des seigneurs"],
+    "explication": "Dieu l'a établi pour rendre la justice. Il crée aussi des peines très dissuasives, et la justice inquisitoire commence à apparaître."
+  }
+]

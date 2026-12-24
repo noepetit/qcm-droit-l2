@@ -1,0 +1,164 @@
+[
+  {
+    "q": "Sur quels leviers le roi s'appuie-t-il pour rendre la justice plus rationnelle à partir du XIIIe siècle ?",
+    "bonnes": ["Les droits savants", "La mise par écrit des coutumes", "La législation royale"],
+    "pieges": ["Le jury populaire"],
+    "explication": "Les droits savants sont le droit romain et le droit canonique. Le jury criminel n'apparaît qu'avec la Révolution."
+  },
+  {
+    "q": "Que signifie la formule « le roi est fontaine de justice » ?",
+    "bonnes": ["Toute justice émane du roi et est rendue en son nom"],
+    "pieges": ["Le roi doit juger lui-même toutes les affaires", "Le roi est soumis aux décisions de ses juges", "Le roi partage le droit de punir avec les seigneurs"],
+    "explication": "Les juges professionnels agissent sur la base d'une délégation, que le roi peut reprendre."
+  },
+  {
+    "q": "Qu'est-ce qui distingue la justice retenue de la justice déléguée ?",
+    "bonnes": ["Le roi reprend la délégation pour juger lui-même ou confier l'affaire à d'autres juges"],
+    "pieges": ["Le roi confie l'affaire de façon permanente aux juges royaux", "Le roi laisse les seigneurs juger sans aucun appel possible", "Le roi transmet l'affaire au tribunal d'Église compétent"],
+    "explication": "Justice déléguée : rendue par les juges sur délégation du roi. Justice retenue : le roi reprend la main."
+  },
+  {
+    "q": "Dans quel ordre, du plus bas au plus haut, se classent les juridictions royales de droit commun ?",
+    "bonnes": ["Prévôts, baillis et sénéchaux, Parlements"],
+    "pieges": ["Baillis et sénéchaux, prévôts, Parlements", "Prévôts, Parlements, baillis et sénéchaux", "Parlements, prévôts, baillis et sénéchaux"],
+    "explication": "Des niveaux intermédiaires s'y sont ajoutés, par exemple les sièges présidiaux."
+  },
+  {
+    "q": "Qu'est-ce que la Tournelle ?",
+    "bonnes": ["La chambre criminelle du Parlement"],
+    "pieges": ["La prison royale de Paris", "La juridiction spécialisée dans les forêts", "Le conseil du roi en cassation"],
+    "explication": "Chaque Parlement en possède une. Les forêts relèvent des Tables de marbre."
+  },
+  {
+    "q": "Qui sont les prévôts des maréchaux ?",
+    "bonnes": ["Des juges itinérants qui arrêtent et jugent les malfaiteurs"],
+    "pieges": ["Des procureurs qui défendent les intérêts de la Couronne", "Des officiers chargés des affaires maritimes", "Des juges professionnels recrutés par les seigneurs"],
+    "explication": "Ils circulent dans le royaume. C'est le ministère public qui défend l'intérêt de la Couronne dans chaque juridiction royale."
+  },
+  {
+    "q": "À quoi sert la théorie des cas royaux ?",
+    "bonnes": ["À transférer aux juges royaux les affaires touchant le roi ou l'intérêt du royaume"],
+    "pieges": ["À permettre au roi de gracier les condamnés à mort de son choix", "À soustraire les nobles à la compétence des juges ordinaires", "À confier aux seigneurs les affaires que les juges royaux ne traitent pas"],
+    "explication": "Elle joue à la fois contre les justices seigneuriales et contre la justice de l'Église."
+  },
+  {
+    "q": "Quelle juridiction spécialisée connaît des affaires de forêts ?",
+    "bonnes": ["Les Tables de marbre"],
+    "pieges": ["Les sièges de l'Amirauté", "Les Cours des monnaies", "Les sièges présidiaux"],
+    "explication": "Amirauté : questions maritimes. Cours des monnaies : fausse monnaie. Les présidiaux sont des juridictions de droit commun."
+  },
+  {
+    "q": "Quelles affaires illustrent la justice retenue ?",
+    "bonnes": ["Le procès de Nicolas Fouquet", "L'affaire des possédés de Loudun", "L'affaire des poisons"],
+    "pieges": ["L'affaire Verrès"],
+    "explication": "L'affaire des poisons est traitée à huis clos car la marquise de Montespan, maîtresse du roi, est mise en cause. Verrès, c'est Rome en -70."
+  },
+  {
+    "q": "Qui demandait le plus souvent les lettres de cachet ?",
+    "bonnes": ["Les familles, pour écarter temporairement un membre gênant"],
+    "pieges": ["Les juges, pour obtenir l'autorisation de torturer", "Les évêques, pour livrer un hérétique au bras séculier", "Les condamnés, pour obtenir la réduction de leur peine"],
+    "explication": "D'autres types de lettres permettent au roi de réduire une peine ou de réhabiliter un condamné."
+  },
+  {
+    "q": "Qui bénéficie d'un privilège de juridiction devant l'officialité (compétence ratione personae) ?",
+    "bonnes": ["Les religieux", "Les étudiants", "Les pèlerins et les croisés"],
+    "pieges": ["Les marchands étrangers"],
+    "explication": "Les juges d'Église étant réputés moins sévères, certains se déguisaient en moines pour en profiter."
+  },
+  {
+    "q": "Un litige porte sur la validité d'un mariage. Pourquoi relève-t-il de l'officialité ?",
+    "bonnes": ["Parce que le mariage est un sacrement : compétence ratione materiae"],
+    "pieges": ["Parce que les époux sont baptisés : compétence ratione personae", "Parce que l'affaire touche l'ordre public : théorie des cas royaux", "Parce que le roi a repris sa délégation : justice retenue"],
+    "explication": "Même logique pour la filiation, les contrats garantis par serment religieux, la sorcellerie, l'hérésie ou le blasphème."
+  },
+  {
+    "q": "Pourquoi dit-on que la justice de l'Église est « médicinale » ?",
+    "bonnes": ["Elle cherche avant tout la guérison de l'âme du pécheur"],
+    "pieges": ["Elle confie les condamnés malades à des hôpitaux religieux", "Elle fait examiner l'accusé par un médecin avant le procès", "Elle soigne les blessures causées par la torture"],
+    "explication": "D'où des peines comme la prison (dialoguer avec Dieu), les prières, les aumônes ou les pèlerinages."
+  },
+  {
+    "q": "L'Inquisition exécute elle-même les hérétiques qu'elle condamne.",
+    "bonnes": ["Faux"],
+    "pieges": ["Vrai"],
+    "explication": "« L'Église a horreur du sang » : elle qualifie l'hérésie, puis abandonne l'hérétique au bras séculier, qui recourt au bûcher."
+  },
+  {
+    "q": "Quels facteurs expliquent l'essor de la procédure inquisitoire en France ?",
+    "bonnes": ["La redécouverte des codes romains", "La proximité des villes d'Italie du Nord", "Les tribunaux d'inquisition de l'Église"],
+    "pieges": ["L'influence du modèle judiciaire anglais"],
+    "explication": "Elle s'installe d'abord dans le midi, puis gagne le nord. On trouve souvent une procédure mixte."
+  },
+  {
+    "q": "Quelle affirmation caractérise la procédure accusatoire ?",
+    "bonnes": ["Le juge reste en retrait et arbitre entre deux parties"],
+    "pieges": ["Le juge s'autosaisit et recherche les preuves", "Le juge réclame la peine et rend le jugement", "Le juge interroge secrètement les témoins"],
+    "explication": "En accusatoire, il faut une plainte et deux parties. Les trois autres propositions décrivent l'inquisitoire."
+  },
+  {
+    "q": "Depuis le milieu du XIIe siècle, que peut faire le juge si les parties ont conclu un accord sur une infraction pénale ?",
+    "bonnes": ["Exercer quand même les poursuites"],
+    "pieges": ["Abandonner obligatoirement les poursuites", "Homologuer l'accord contre une taxe", "Renvoyer l'affaire à l'officialité"],
+    "explication": "C'est la prohibition des transactions pénales : le juge est le garant de l'ordre public, l'argent n'efface pas toutes les fautes."
+  },
+  {
+    "q": "Quelle est la portée des ordonnances de Saint Louis (1254 et 1258) sur le duel judiciaire ?",
+    "bonnes": ["Elles ne s'appliquent que dans le domaine royal"],
+    "pieges": ["Elles interdisent le duel dans tout le royaume", "Elles réservent le duel aux affaires civiles", "Elles étendent le duel à tous les sujets"],
+    "explication": "Le roi n'est pas obéi partout, et les seigneurs tiennent au duel, qu'ils voient comme un privilège."
+  },
+  {
+    "q": "Quelles garanties encadrent en théorie la torture au Bas Moyen Âge ?",
+    "bonnes": ["Une forte présomption de culpabilité", "Un crime passible de la peine capitale", "L'absence de tourments déformant les membres"],
+    "pieges": ["La présence d'un avocat"],
+    "explication": "Elle est aussi infligée sous le contrôle d'autres citoyens bourgeois. L'accusé, lui, n'a pas d'avocat pendant l'instruction."
+  },
+  {
+    "q": "La torture a lieu avant le jugement. Comment justifie-t-on ce paradoxe ?",
+    "bonnes": ["C'est un acompte sur la sanction pénale à venir"],
+    "pieges": ["C'est une peine autonome prévue par la coutume", "C'est une faveur qui évite la peine de mort", "C'est une ordalie dont Dieu fixe l'issue"],
+    "explication": "On considère qu'« il n'y a pas de fumée sans feu » : un début de preuve suffit à écarter l'idée d'erreur judiciaire."
+  },
+  {
+    "q": "Qu'est-ce qui caractérise la procédure extraordinaire ?",
+    "bonnes": ["Elle vise les infractions graves, est inquisitoire et aboutit à une sanction pénale"],
+    "pieges": ["Elle vise les litiges civils, est accusatoire et aboutit à des dommages et intérêts", "Elle vise les infractions graves, est accusatoire et aboutit à une transaction", "Elle vise les petites infractions, est inquisitoire et aboutit à une amende"],
+    "explication": "La procédure ordinaire, elle, concerne les litiges civils et petites infractions : accusatoire, elle finit par des dommages et intérêts."
+  },
+  {
+    "q": "Quelle ordonnance criminelle s'applique jusqu'à la Révolution ?",
+    "bonnes": ["Celle de 1670"],
+    "pieges": ["Celle de 1498", "Celle de 1539", "Celle de 1258"],
+    "explication": "1498, 1539 et 1670 uniformisent la procédure inquisitoire. Celle de 1670 est la plus importante."
+  },
+  {
+    "q": "Dans quel ordre se déroulent les étapes du procès selon l'ordonnance de 1670 ?",
+    "bonnes": ["Action publique, instruction préparatoire, instruction définitive, jugements interlocutoires, jugement définitif"],
+    "pieges": ["Instruction préparatoire, action publique, jugements interlocutoires, instruction définitive, jugement définitif", "Action publique, instruction définitive, instruction préparatoire, jugements interlocutoires, jugement définitif", "Action publique, jugements interlocutoires, instruction préparatoire, instruction définitive, jugement définitif"],
+    "explication": "On déclenche, on enquête, on vérifie, on prend des actes de procédure (par exemple la question), puis on juge."
+  },
+  {
+    "q": "Qu'est-ce qu'un monitoire ?",
+    "bonnes": ["Un appel à la délation lancé dans les églises"],
+    "pieges": ["Un procès-verbal rédigé par la maréchaussée", "Un ordre d'arrestation signé par le roi", "Une confrontation entre l'accusé et les témoins"],
+    "explication": "Le juge y recourt pendant l'instruction préparatoire, quand les témoignages manquent."
+  },
+  {
+    "q": "Qu'est-ce que le récolement des témoins ?",
+    "bonnes": ["Vérifier que chaque témoin maintient ses déclarations antérieures"],
+    "pieges": ["Confronter chaque témoin directement avec l'accusé", "Rechercher de nouveaux témoins dans les paroisses", "Faire prêter serment à tous les témoins ensemble"],
+    "explication": "Il a lieu lors de l'instruction définitive, avec la confrontation entre l'accusé et les témoins, qui est une opération distincte."
+  },
+  {
+    "q": "Un accusé est renvoyé « hors de cour ». Quelle est sa situation ?",
+    "bonnes": ["Il est libre faute de preuve, mais la procédure peut reprendre"],
+    "pieges": ["Il est déclaré innocent et ne peut plus être poursuivi", "Il est condamné au bannissement hors du ressort", "Il est jugé une seconde fois par le conseil du roi"],
+    "explication": "On le soupçonne toujours : si de nouvelles preuves à charge apparaissent, la procédure reprend."
+  },
+  {
+    "q": "Quelles critiques peut-on adresser à la procédure criminelle de l'Ancien Régime du point de vue de l'accusé ?",
+    "bonnes": ["Pas d'avocat pendant l'instruction", "Une procédure secrète", "Une instruction menée le plus souvent à charge"],
+    "pieges": ["Aucune voie de recours"],
+    "explication": "Les recours existent : l'appel automatique et la cassation devant le conseil du roi. Mais l'accusé ignore ce qu'on lui reproche et qui l'accuse."
+  }
+]

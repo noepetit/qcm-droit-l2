@@ -1,0 +1,176 @@
+[
+  {
+    "q": "Quelles sont les finalités de la peine sous l'Ancien Régime ?",
+    "bonnes": ["Sanctionner le crime", "Amender le criminel", "Prévenir de nouveaux désordres"],
+    "pieges": ["Indemniser les juges"],
+    "explication": "Ces buts sont à peu près les mêmes qu'aujourd'hui."
+  },
+  {
+    "q": "Selon la formule de l'époque, la peine vise à la « satisfaction du public ». Qui est ce public ?",
+    "bonnes": ["Dieu, le roi et la société"],
+    "pieges": ["La victime, sa famille et le juge", "Le roi, les seigneurs et l'Église", "Les spectateurs de l'exécution"],
+    "explication": "La peine est un mal légitime qui annule le mal illégitime qu'est l'infraction."
+  },
+  {
+    "q": "Quelle est l'origine de la notion d'amendement du délinquant ?",
+    "bonnes": ["Religieuse : se réconcilier avec Dieu"],
+    "pieges": ["Financière : payer une amende au roi", "Philosophique : l'utilité selon les Lumières", "Militaire : servir le roi sur ses galères"],
+    "explication": "Le délinquant s'est détourné de Dieu en choisissant le mal. La souffrance et l'isolement lui permettent de faire le point sur sa vie."
+  },
+  {
+    "q": "Pourquoi, à Aigues-Mortes en 1466, le juge rachète-t-il une ânesse pour la faire brûler ?",
+    "bonnes": ["Pour préserver la valeur d'exemple de la peine"],
+    "pieges": ["Pour indemniser le propriétaire de l'animal", "Pour éviter d'avoir à exécuter l'homme", "Pour respecter la personnalité des peines"],
+    "explication": "L'animal condamné était mort avant l'exécution. La peine est un spectacle public destiné à dissuader."
+  },
+  {
+    "q": "Que signifie le principe de la personnalité des peines ?",
+    "bonnes": ["On ne répond pénalement que des actes que l'on a commis"],
+    "pieges": ["La peine est adaptée à la personnalité du condamné", "La peine dépend du rang social de la victime", "On ne peut être jugé que par des personnes de son rang"],
+    "explication": "À ne pas confondre avec l'individualisation. Le Digeste dit : « le châtiment suit le coupable ». Le principe est repris par Hostiensis et la coutume de Narbonne (1232)."
+  },
+  {
+    "q": "Quelles sont les exceptions à la personnalité des peines ?",
+    "bonnes": ["Le crime de lèse-majesté", "La confiscation des biens en pays de coutume", "La rébellion d'une ville"],
+    "pieges": ["La légitime défense"],
+    "explication": "Dans ces cas, la famille ou la communauté paie aussi. La légitime défense, elle, supprime ou atténue la responsabilité de l'auteur."
+  },
+  {
+    "q": "De quoi la punition de Marseille par Louis XIV en 1660 est-elle l'exemple ?",
+    "bonnes": ["D'une responsabilité collective en cas de rébellion"],
+    "pieges": ["D'une peine infamante prononcée par le Parlement", "D'une application stricte de la personnalité des peines", "D'une condamnation pour crime de fausse monnaie"],
+    "explication": "Remparts rasés, deux forts à l'entrée du port, privilèges supprimés, autorités municipales révoquées."
+  },
+  {
+    "q": "Quel est le principal mode d'exécution sous l'Ancien Régime ?",
+    "bonnes": ["La pendaison"],
+    "pieges": ["La noyade", "La roue", "L'enfouissement"],
+    "explication": "La peine de mort est souvent prononcée, mais le roi pardonne beaucoup."
+  },
+  {
+    "q": "Le faux-monnayeur est bouilli dans un chaudron, le voleur a la main tranchée. Quelle logique cela illustre-t-il ?",
+    "bonnes": ["L'effet miroir de la peine"],
+    "pieges": ["La mort civile", "La personnalité des peines", "L'amendement du criminel"],
+    "explication": "On punit la personne par là où elle a péché, pour frapper les esprits."
+  },
+  {
+    "q": "Pour quel motif le chevalier de La Barre est-il condamné en 1766 ?",
+    "bonnes": ["Blasphème et sacrilège"],
+    "pieges": ["Lèse-majesté et trahison", "Hérésie et sorcellerie", "Homicide et vol"],
+    "explication": "C'est la dernière condamnation en justice pour blasphème en France."
+  },
+  {
+    "q": "Qu'est-ce que la « rupture de ban » ?",
+    "bonnes": ["Le retour du banni malgré l'interdiction"],
+    "pieges": ["L'évasion d'un condamné aux galères", "Le refus d'obéir aux ordres du seigneur", "La fin anticipée d'une peine d'exil"],
+    "explication": "Celui qui revient peut être condamné à mort."
+  },
+  {
+    "q": "Pourquoi recourt-on autant au bannissement, et quelle est sa limite ?",
+    "bonnes": ["Il n'y a presque pas de prisons, mais il ne fait que déplacer la criminalité"],
+    "pieges": ["Il rapporte de l'argent au roi, mais il ruine la famille du condamné", "Il fournit des rameurs à la marine, mais la mortalité est élevée", "Il évite la peine de mort, mais il ne peut jamais être prononcé à vie"],
+    "explication": "On déplace le problème d'un point A à un point B. Le bannissement peut être temporaire ou à vie."
+  },
+  {
+    "q": "Quel roi réglemente les galères par une ordonnance prise à Marseille en 1564 ?",
+    "bonnes": ["Charles IX"],
+    "pieges": ["Louis XIV", "Louis XV", "Saint Louis"],
+    "explication": "Sous Louis XIV, Colbert demande aux juges de fournir des rameurs. Louis XV dissout le corps des galères au milieu du XVIIIe siècle."
+  },
+  {
+    "q": "Par quoi les galères sont-elles remplacées au milieu du XVIIIe siècle ?",
+    "bonnes": ["Le bagne et le transfert aux colonies"],
+    "pieges": ["La prison à perpétuité et l'isolement", "Le bannissement et la mort civile", "Le carcan et le pilori"],
+    "explication": "Avant cela, dès la fin du règne de Louis XIV, les galères restent au port et deviennent des prisons flottantes."
+  },
+  {
+    "q": "Quelles fonctions les mutilations remplissent-elles ?",
+    "bonnes": ["Repérer les récidivistes, faute de casier judiciaire", "Dissuader en faisant du condamné un exemple vivant"],
+    "pieges": ["Permettre au condamné de racheter sa peine", "Obtenir l'aveu avant le jugement définitif"],
+    "explication": "Les antécédents « apparaissent » sur le corps. Obtenir l'aveu est le rôle de la question (torture), pas d'une peine."
+  },
+  {
+    "q": "Lesquelles de ces peines sont des peines infamantes ou dérisoires ?",
+    "bonnes": ["La course", "Le carcan et le pilori"],
+    "pieges": ["L'abattis de maison", "Les galères"],
+    "explication": "Elles atteignent l'honneur et la réputation. L'abattis de maison est classé avec les peines pécuniaires, les galères avec les peines d'exclusion."
+  },
+  {
+    "q": "Pourquoi abandonne-t-on l'abattis de maison ?",
+    "bonnes": ["Le feu se propageait aux maisons voisines"],
+    "pieges": ["La peine violait le principe de légalité", "Les familles étaient systématiquement ruinées", "Le roi préférait confisquer les maisons"],
+    "explication": "Dans le nord de la France, les maisons sont en bois et les toits en paille."
+  },
+  {
+    "q": "En cas de confiscation du patrimoine, que laisse-t-on en général à la famille ?",
+    "bonnes": ["Un tiers des biens"],
+    "pieges": ["La moitié des biens", "Un sixième des biens", "Uniquement la dot"],
+    "explication": "Le but est que la famille du délinquant ne tombe pas dans le besoin."
+  },
+  {
+    "q": "Qu'est-ce que la mort civile ?",
+    "bonnes": ["Une fiction juridique entraînant la perte de la personnalité juridique et des droits civils"],
+    "pieges": ["Une interdiction limitée à certaines fonctions publiques et au témoignage en justice", "Une peine de mort commuée en bannissement perpétuel hors du royaume", "Une exécution pratiquée sans cérémonie publique pour protéger la famille"],
+    "explication": "Elle disparaît en 1854. L'interdiction de fonctions publiques et de témoignage correspond à l'infamie."
+  },
+  {
+    "q": "« Aujourd'hui les peines sont arbitraires en ce royaume » (Jean Imbert). Que veut dire « arbitraires » ici ?",
+    "bonnes": ["Le juge peut aggraver ou alléger la peine prévue par les textes"],
+    "pieges": ["Le juge peut punir sans motif et selon son humeur", "Le juge applique mécaniquement la peine fixée par la loi", "Le roi choisit lui-même la peine dans chaque affaire"],
+    "explication": "Contresens à éviter : c'est un pouvoir d'arbitrage encadré, pas un caprice."
+  },
+  {
+    "q": "Quel pouvoir la loi romaine « Hodie » reconnaît-elle au juge ?",
+    "bonnes": ["Écarter le texte pour prononcer la sanction la plus adaptée"],
+    "pieges": ["Condamner sur la seule base de l'aveu", "Créer de nouvelles infractions par analogie", "Gracier un condamné au nom du roi"],
+    "explication": "Redécouverte avec les codes romains, elle fonde l'individualisation de la répression par le juge."
+  },
+  {
+    "q": "Quelles limites encadrent l'arbitraire du juge ?",
+    "bonnes": ["Un lien entre la gravité de la faute et la sévérité de la sanction", "Une bonne raison de faire varier la peine"],
+    "pieges": ["L'accord préalable de la victime", "Un minimum et un maximum fixés par la loi"],
+    "explication": "Le système minimum/maximum date du Code pénal de 1810. Seuls les juges les mieux formés, notamment aux Parlements, exercent ce pouvoir."
+  },
+  {
+    "q": "En cas d'homicide, comment échapper à la peine de mort obligatoire ?",
+    "bonnes": ["Par une lettre de rémission, en cas de légitime défense ou d'excuse de provocation"],
+    "pieges": ["Par une lettre de cachet, demandée par la famille du condamné", "Par l'arbitraire du juge, si le condamné a une famille nombreuse", "Par une transaction financière conclue avec les proches de la victime"],
+    "explication": "Le juge est obligé de prononcer la mort ; la lettre est demandée au roi ou à ses représentants."
+  },
+  {
+    "q": "Pourquoi punit-on la tentative infructueuse sous l'Ancien Régime ?",
+    "bonnes": ["Parce que l'élément intentionnel est déterminant"],
+    "pieges": ["Parce que l'élément matériel suffit à lui seul", "Parce que la responsabilité est objective", "Parce que le dommage est toujours présumé"],
+    "explication": "L'infraction suppose un élément matériel et un élément intentionnel, ce dernier reposant sur le libre arbitre."
+  },
+  {
+    "q": "Jusqu'à quel âge un enfant est-il considéré comme totalement irresponsable, en « état d'innocence » ?",
+    "bonnes": ["7 ans"],
+    "pieges": ["12 ans", "14 ans", "25 ans"],
+    "explication": "De 7 à 14 ans (garçons) ou 12 ans (filles), on renvoie en principe au droit de correction des parents. L'âge adulte est fixé à 25 ans."
+  },
+  {
+    "q": "Une jeune fille de 13 ans et un garçon de 13 ans commettent un vol simple. Que prévoit le système de responsabilité graduée ?",
+    "bonnes": ["La fille comparaît avec une sanction allégée, le garçon est laissé à la correction des parents"],
+    "pieges": ["Le garçon comparaît avec une sanction allégée, la fille est laissée à la correction des parents", "Les deux comparaissent en justice et sont jugés comme des adultes", "Les deux sont laissés à la correction de leurs parents"],
+    "explication": "Le seuil est de 12 ans pour les filles, jugées plus matures, et de 14 ans pour les garçons. Exception : un crime particulièrement horrible."
+  },
+  {
+    "q": "Comment les femmes sont-elles traitées par la justice pénale à partir du XVIe siècle ?",
+    "bonnes": ["Aussi sévèrement que les hommes, mais avec des sanctions différentes"],
+    "pieges": ["Moins sévèrement que les hommes, car jugées irresponsables", "Exactement comme les hommes, avec les mêmes sanctions", "Uniquement par les officialités, quelle que soit l'infraction"],
+    "explication": "Elles échappent à la roue, mais risquent le feu, la pendaison, la décapitation ou la maison de force. Elles sont parfois punies davantage, comme pour l'adultère."
+  },
+  {
+    "q": "Sous l'Ancien Régime, la légitime défense est admise pour protéger ses biens.",
+    "bonnes": ["Faux"],
+    "pieges": ["Vrai"],
+    "explication": "Elle ne concerne que la vie des personnes. La riposte doit être simultanée, proportionnée et constituer le seul moyen de mettre fin à l'agression."
+  },
+  {
+    "q": "Lesquelles de ces circonstances sont aggravantes ?",
+    "bonnes": ["La récidive", "La noblesse", "L'atrocité des faits"],
+    "pieges": ["La vieillesse"],
+    "explication": "S'y ajoute la fréquence de l'infraction dans le ressort. Le vieillard « retombe en enfance » et mérite l'indulgence."
+  }
+]

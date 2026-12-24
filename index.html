@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>QCM Droit L2 – Réviser avec des QCM interactifs</title>
+  <meta name="description" content="Des QCM interactifs et corrigés pour réviser les cours de deuxième année de droit.">
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="assets/css/style.css">
+  <script type="module" src="assets/js/accueil.js"></script>
+</head>
+<body id="haut">
+  <a class="evitement" href="#contenu">Aller au contenu</a>
+
+  <header class="entete">
+    <div class="conteneur entete__barre">
+      <a class="logo" href="index.html">QCM<span>Droit L2</span></a>
+      <button class="menu-bouton" type="button" aria-expanded="false" aria-controls="menu" aria-label="Menu">
+        <span></span><span></span><span></span>
+      </button>
+      <nav class="menu" id="menu" aria-label="Menu principal">
+        <a href="index.html" aria-current="page">Accueil</a>
+        <a href="index.html#qcm">Les QCM</a>
+        <a href="index.html#methode">Comment ça marche</a>
+        <a class="bouton bouton--rose" href="quiz.html?mode=examen">Examen blanc</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="contenu">
+    <section class="conteneur hero">
+      <div>
+        <h1>Révisez votre <mark>droit</mark>, une <u>question</u> à la fois.</h1>
+        <p class="chapo">Des QCM tirés du cours de L2, avec une explication à chaque réponse pour comprendre ses erreurs.</p>
+        <div class="actions">
+          <a class="bouton bouton--violet" href="#qcm">Choisir un QCM</a>
+          <a class="bouton" href="quiz.html?mode=examen">Passer un examen blanc</a>
+        </div>
+      </div>
+      <div class="dossier" id="question-du-jour" hidden></div>
+    </section>
+
+    <div id="qcm"><p class="conteneur statut" role="status">Chargement des QCM…</p></div>
+
+    <section class="conteneur section">
+      <div class="carte carte--large carte--corail">
+        <div>
+          <span class="badge badge--corail">Examen blanc</span>
+          <h2>20 questions, tous chapitres mélangés</h2>
+          <p>Aucune correction pendant l'épreuve : la note sur 20 et le corrigé complet arrivent à la fin.</p>
+        </div>
+        <a class="bouton bouton--vert" href="quiz.html?mode=examen">Commencer l'examen</a>
+      </div>
+    </section>
+
+    <section class="conteneur section" id="methode">
+      <h2>Comment ça marche ?</h2>
+      <ol class="etapes">
+        <li><h3>Choisir</h3><p>Prenez la période que vous venez de relire.</p></li>
+        <li><h3>Répondre</h3><p>Une ou plusieurs bonnes réponses : c'est toujours indiqué.</p></li>
+        <li><h3>Comprendre</h3><p>Lisez l'explication, surtout après une erreur.</p></li>
+        <li><h3>Recommencer</h3><p>Refaites uniquement les questions ratées.</p></li>
+      </ol>
+    </section>
+  </main>
+
+  <footer class="pied">
+    <div class="conteneur">
+      <p>Outil de révision étudiant. Il complète le cours, il ne le remplace pas.</p>
+      <a class="remonter" href="#haut" aria-label="Revenir en haut de la page">↑</a>
+    </div>
+  </footer>
+</body>
+</html>
