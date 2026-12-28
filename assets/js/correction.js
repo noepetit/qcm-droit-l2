@@ -44,18 +44,21 @@ function capture({ image, page, largeur, hauteur }) {
     creer('figcaption', {}, `Notes de cours, page ${page} (cliquer pour agrandir)`));
 }
 
-function carteErreur(erreur) {
-  const carte = creer('article', { class: 'carte erreur' },
-    creer('div', { class: 'carte__haut' },
-      creer('span', { class: 'erreur__page' }, libellePages(erreur.pages)),
-      creer('span', { class: 'badge badge--corail' }, erreur.type)),
+function carteErreur(erreur, index, liste) {
+  const bandeau = creer('div', { class: 'erreurs__bandeau' },
+    creer('span', { class: 'erreurs__numero' }, `Erreur ${index + 1}/${liste.length}`),
+    creer('span', { class: 'erreur__page' }, libellePages(erreur.pages)),
+    creer('span', { class: 'badge badge--corail' }, erreur.type));
+  const texte = creer('article', { class: 'erreur' },
     creer('h3', {}, erreur.sujet),
     creer('p', { class: 'corrige__faux' }, creer('strong', {}, 'Dans les notes : '), erreur.notes),
     creer('p', { class: 'corrige__juste' }, creer('strong', {}, 'Correction : '), erreur.correction),
     creer('p', {}, erreur.explication),
     liensSources(erreur.sources));
-  return creer('li', { class: 'erreurs__ligne' }, carte,
-    creer('div', { class: 'captures' }, erreur.captures.map(capture)));
+  return creer('li', { class: 'erreurs__ligne' }, bandeau, texte,
+    creer('div', { class: 'captures' },
+      creer('p', { class: 'captures__titre' }, erreur.captures.length > 1 ? 'Extraits des notes' : 'Extrait des notes'),
+      erreur.captures.map(capture)));
 }
 
 function cartePoint(point) {
