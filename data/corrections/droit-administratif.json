@@ -1,0 +1,866 @@
+{
+  "erreurs": [
+    {
+      "pages": "3",
+      "type": "Juridiction",
+      "categorie": "Juridiction",
+      "theme": "Introduction",
+      "date": "1921-01-22",
+      "sujet": "Société commerciale de l'Ouest africain (Bac d'Eloka)",
+      "notes": "L'arrêt de 1921 est attribué au Conseil d'État.",
+      "correction": "Tribunal des conflits, 22 janvier 1921.",
+      "explication": "La question était de savoir quel juge était compétent : c'est le rôle du Tribunal des conflits. Les pages 49 et 51 du cours donnent la bonne juridiction.",
+      "sources": [
+        {
+          "titre": "Tribunal des conflits, n° 00706",
+          "url": "https://www.conseil-etat.fr/fr/arianeweb/TC/decision/1921-01-22/00706"
+        }
+      ],
+      "captures": [
+        {
+          "image": "assets/img/corrections/droit-administratif/erreur-01-p03.webp",
+          "page": 3,
+          "largeur": 1206,
+          "hauteur": 305
+        }
+      ]
+    },
+    {
+      "pages": "17, 31, 32",
+      "type": "Date",
+      "categorie": "Date",
+      "theme": "Police",
+      "date": "2015-11-09",
+      "sujet": "Prévention des infractions : la formule de 2015",
+      "notes": "CE, 15 novembre 2015, présenté comme une ordonnance de référé.",
+      "correction": "CE, 9 novembre 2015, AGRIF, n° 376107. C'est une décision au fond, pas une ordonnance.",
+      "explication": "La formule citée dans le cours (mesures « nécessaires, adaptées et proportionnées » contre les infractions « susceptibles de constituer un trouble à l'ordre public ») se trouve au point 6 de cette décision.",
+      "sources": [
+        {
+          "titre": "Conseil d'État, n° 376107",
+          "url": "https://www.conseil-etat.fr/fr/arianeweb/CE/decision/2015-11-09/376107"
+        }
+      ],
+      "captures": [
+        {
+          "image": "assets/img/corrections/droit-administratif/erreur-02-p17.webp",
+          "page": 17,
+          "largeur": 1213,
+          "hauteur": 316
+        },
+        {
+          "image": "assets/img/corrections/droit-administratif/erreur-02-p31.webp",
+          "page": 31,
+          "largeur": 1402,
+          "hauteur": 317
+        },
+        {
+          "image": "assets/img/corrections/droit-administratif/erreur-02-p32.webp",
+          "page": 32,
+          "largeur": 1412,
+          "hauteur": 336
+        }
+      ]
+    },
+    {
+      "pages": "17, 31",
+      "type": "Nom",
+      "categorie": "Nom",
+      "theme": "Police",
+      "date": "2014-01-09",
+      "sujet": "Prévention des infractions : l'ordonnance de 2014",
+      "notes": "L'ordonnance de 2014 est appelée « AGRIF ».",
+      "correction": "CE, ordonnance du 9 janvier 2014, Ministre de l'intérieur c/ Société Les Productions de la Plume et M. Dieudonné M'Bala M'Bala, n° 374508.",
+      "explication": "Les deux références ont été mélangées : AGRIF est la décision de 2015, Dieudonné l'ordonnance de 2014. C'est bien celle de 2014 qui parle d'éviter « que des infractions pénales soient commises » sans ajouter la condition de trouble à l'ordre public.",
+      "sources": [
+        {
+          "titre": "Conseil d'État, n° 374508",
+          "url": "https://www.conseil-etat.fr/fr/arianeweb/CE/decision/2014-01-09/374508"
+        }
+      ],
+      "captures": [
+        {
+          "image": "assets/img/corrections/droit-administratif/erreur-03-p17.webp",
+          "page": 17,
+          "largeur": 1213,
+          "hauteur": 314
+        },
+        {
+          "image": "assets/img/corrections/droit-administratif/erreur-03-p31.webp",
+          "page": 31,
+          "largeur": 1402,
+          "hauteur": 313
+        }
+      ]
+    },
+    {
+      "pages": "17, 18, 31, 32",
+      "type": "Date",
+      "categorie": "Date",
+      "theme": "Police",
+      "date": "2026-07-15",
+      "sujet": "Société Z... (Z Machine)",
+      "notes": "CE, 15 juillet 2016, présenté comme une ordonnance de référé.",
+      "correction": "CE, 15 juillet 2026, n° 513080, décision de chambres réunies.",
+      "explication": "Le Conseil d'État statue ici comme juge de cassation dans une procédure de référé. L'année 2016 est impossible : la décision applique la définition du viol issue de la loi du 6 novembre 2025. Elle repose aussi sur un autre motif, absent des notes : l'atteinte à la dignité de la personne humaine.",
+      "sources": [
+        {
+          "titre": "Conseil d'État, n° 513080",
+          "url": "https://www.conseil-etat.fr/fr/arianeweb/CE/decision/2026-07-15/513080"
+        }
+      ],
+      "captures": [
+        {
+          "image": "assets/img/corrections/droit-administratif/erreur-04-p17.webp",
+          "page": 17,
+          "largeur": 1213,
+          "hauteur": 270
+        },
+        {
+          "image": "assets/img/corrections/droit-administratif/erreur-04-p18.webp",
+          "page": 18,
+          "largeur": 1222,
+          "hauteur": 356
+        },
+        {
+          "image": "assets/img/corrections/droit-administratif/erreur-04-p31.webp",
+          "page": 31,
+          "largeur": 1402,
+          "hauteur": 289
+        },
+        {
+          "image": "assets/img/corrections/droit-administratif/erreur-04-p32.webp",
+          "page": 32,
+          "largeur": 1412,
+          "hauteur": 336
+        }
+      ]
+    },
+    {
+      "pages": "31",
+      "type": "Faits",
+      "categorie": "Faits",
+      "theme": "Police",
+      "date": "1956-11-23",
+      "sujet": "Trésor public c/ Giry",
+      "notes": "Le docteur Giry est « tué » par l'explosion.",
+      "correction": "Le docteur Giry a été blessé, pas tué.",
+      "explication": "L'arrêt dit qu'il « fut blessé » et c'est lui-même qui a demandé réparation. La page 20 du cours dit seulement « victime ».",
+      "sources": [
+        {
+          "titre": "Revue générale du droit",
+          "url": "https://www.revuegeneraledudroit.eu/blog/decisions/cass-civ-ii-23-novembre-1956-tresor-public-c-docteur-giry-pourvoi-numero-56-11-871-publie-au-bulletin"
+        }
+      ],
+      "captures": [
+        {
+          "image": "assets/img/corrections/droit-administratif/erreur-05-p31.webp",
+          "page": 31,
+          "largeur": 1402,
+          "hauteur": 334
+        }
+      ]
+    },
+    {
+      "pages": "25, 32",
+      "type": "Faits",
+      "categorie": "Faits",
+      "theme": "Police",
+      "date": "1932-06-17",
+      "sujet": "Ville de Castelnaudary",
+      "notes": "Le maire confie la police rurale à une « fédération de chasseurs », bénévolement.",
+      "correction": "La commune avait souscrit un abonnement d'un an auprès de la Fédération audoise chasse-pêche-agriculture, que l'arrêt qualifie de « fédération de propriétaires privés ».",
+      "explication": "L'arrêt parle d'un abonnement souscrit, pas d'un service bénévole. Le principe du cours reste exact : la police ne se confie qu'à des agents placés sous l'autorité directe de l'administration.",
+      "sources": [
+        {
+          "titre": "Revue générale du droit",
+          "url": "https://www.revuegeneraledudroit.eu/blog/decisions/conseil-detat-assemblee-17-juin-1932-ville-de-castelnaudary-requete-numero-12045-rec-p-595/"
+        }
+      ],
+      "captures": [
+        {
+          "image": "assets/img/corrections/droit-administratif/erreur-06-p25.webp",
+          "page": 25,
+          "largeur": 1224,
+          "hauteur": 318
+        },
+        {
+          "image": "assets/img/corrections/droit-administratif/erreur-06-p32.webp",
+          "page": 32,
+          "largeur": 1412,
+          "hauteur": 314
+        }
+      ]
+    },
+    {
+      "pages": "26, 32",
+      "type": "Règle",
+      "categorie": "Règle",
+      "theme": "Police",
+      "date": "2019-07-08",
+      "sujet": "« 40 millions d'automobilistes »",
+      "notes": "La décision de 2019 interdirait de déléguer la police et en ferait un principe inhérent à l'identité constitutionnelle.",
+      "correction": "CE, 8 juillet 2019, n° 419367 : le Conseil d'État admet que des prestataires privés conduisent les voitures-radars.",
+      "explication": "Il s'agit seulement de « tâches matérielles » : la constatation des infractions reste aux forces de l'ordre. Cette décision illustre donc l'exception. Le principe constitutionnel vient de la décision Air France de 2021 (point suivant).",
+      "sources": [
+        {
+          "titre": "Conseil d'État, n° 419367",
+          "url": "https://www.conseil-etat.fr/fr/arianeweb/CE/decision/2019-07-08/419367"
+        }
+      ],
+      "captures": [
+        {
+          "image": "assets/img/corrections/droit-administratif/erreur-07-p26.webp",
+          "page": 26,
+          "largeur": 1199,
+          "hauteur": 315
+        },
+        {
+          "image": "assets/img/corrections/droit-administratif/erreur-07-p32.webp",
+          "page": 32,
+          "largeur": 1412,
+          "hauteur": 295
+        }
+      ]
+    },
+    {
+      "pages": "26, 32",
+      "type": "Juridiction",
+      "categorie": "Juridiction",
+      "theme": "Police",
+      "date": "2021-10-15",
+      "sujet": "Société Air France",
+      "notes": "CE, 15 octobre 2021.",
+      "correction": "Conseil constitutionnel, 15 octobre 2021, n° 2021-940 QPC.",
+      "explication": "Le Conseil constitutionnel tire de l'article 12 de la Déclaration de 1789 l'interdiction de déléguer à des personnes privées les compétences de police administrative générale « inhérentes à l'exercice de la force publique ». Il y voit un principe inhérent à l'identité constitutionnelle de la France. Dans cette affaire, le principe n'était pas violé.",
+      "sources": [
+        {
+          "titre": "Conseil constitutionnel, n° 2021-940 QPC",
+          "url": "https://www.conseil-constitutionnel.fr/decision/2021/2021940QPC.htm"
+        }
+      ],
+      "captures": [
+        {
+          "image": "assets/img/corrections/droit-administratif/erreur-08-p26.webp",
+          "page": 26,
+          "largeur": 1199,
+          "hauteur": 310
+        },
+        {
+          "image": "assets/img/corrections/droit-administratif/erreur-08-p32.webp",
+          "page": 32,
+          "largeur": 1412,
+          "hauteur": 295
+        }
+      ]
+    },
+    {
+      "pages": "30",
+      "type": "Règle",
+      "categorie": "Règle",
+      "theme": "Police",
+      "date": "2022-02-15",
+      "sujet": "Violation d'un arrêté de police générale",
+      "notes": "Contravention de la 1re classe, soit 38 euros.",
+      "correction": "Contravention de la 2e classe, punie de 150 euros d'amende au maximum.",
+      "explication": "Le décret n° 2022-185 du 15 février 2022 a fait passer l'article R. 610-5 du Code pénal de la 1re à la 2e classe. Les notes donnent l'ancien droit.",
+      "sources": [
+        {
+          "titre": "Sénat, question sur le décret du 15 février 2022",
+          "url": "https://www.senat.fr/questions/base/2022/qSEQ220700072.html"
+        }
+      ],
+      "captures": [
+        {
+          "image": "assets/img/corrections/droit-administratif/erreur-09-p30.webp",
+          "page": 30,
+          "largeur": 1305,
+          "hauteur": 326
+        }
+      ]
+    },
+    {
+      "pages": "35",
+      "type": "Date",
+      "categorie": "Date",
+      "theme": "Police",
+      "date": "1975-06-04",
+      "sujet": "Bouvet de la Maisonneuve",
+      "notes": "CE, 4 juillet 1975.",
+      "correction": "CE, 4 juin 1975, n° 92161 et 92685.",
+      "explication": "Les pages 20, 31 et 32 du cours donnent la bonne date.",
+      "sources": [
+        {
+          "titre": "Revue générale du droit",
+          "url": "https://www.revuegeneraledudroit.eu/blog/decisions/conseil-detat-ssr-4-juin-1975-bouvet-de-la-maisonneuve-requete-numero-92161-et-92685-rec-p-330/"
+        }
+      ],
+      "captures": [
+        {
+          "image": "assets/img/corrections/droit-administratif/erreur-10-p35.webp",
+          "page": 35,
+          "largeur": 1318,
+          "hauteur": 254
+        }
+      ]
+    },
+    {
+      "pages": "36",
+      "type": "Date",
+      "categorie": "Date",
+      "theme": "Police",
+      "date": "2005-06-08",
+      "sujet": "Commune de Houilles",
+      "notes": "CE, 8 juillet, année à vérifier (« 8/7/5 »).",
+      "correction": "CE, ordonnance du 8 juin 2005, n° 281084.",
+      "explication": "Le juge des référés s'appuie sur la tranquillité de la population et la protection de la jeunesse. Il ne voit pas d'atteinte manifestement illégale à la liberté du commerce et de l'industrie.",
+      "sources": [
+        {
+          "titre": "Conseil d'État, n° 281084",
+          "url": "https://www.conseil-etat.fr/fr/arianeweb/CE/decision/2005-06-08/281084"
+        }
+      ],
+      "captures": [
+        {
+          "image": "assets/img/corrections/droit-administratif/erreur-11-p36.webp",
+          "page": 36,
+          "largeur": 1318,
+          "hauteur": 322
+        }
+      ]
+    },
+    {
+      "pages": "41",
+      "type": "Date",
+      "categorie": "Date",
+      "theme": "Police",
+      "date": "2003-07-09",
+      "sujet": "Arrêté anti-mendicité",
+      "notes": "CE, 9 juillet 2023, M. Laurent L. et association AC Conflans.",
+      "correction": "CE, 9 juillet 2003, n° 229618 et 229619, association AC Conflent.",
+      "explication": "L'arrêté du maire de Prades est jugé légal, car il est limité dans le temps (été, du mardi au dimanche, 9 h à 20 h) et dans l'espace (centre-ville et abords de deux grandes surfaces).",
+      "sources": [
+        {
+          "titre": "Conseil d'État, n° 229618",
+          "url": "https://www.conseil-etat.fr/fr/arianeweb/CE/decision/2003-07-09/229618"
+        }
+      ],
+      "captures": [
+        {
+          "image": "assets/img/corrections/droit-administratif/erreur-12-p41.webp",
+          "page": 41,
+          "largeur": 1318,
+          "hauteur": 344
+        }
+      ]
+    },
+    {
+      "pages": "42",
+      "type": "Date",
+      "categorie": "Date",
+      "theme": "Police",
+      "date": "2015-12-11",
+      "sujet": "Domenjoud",
+      "notes": "CE, 15 décembre 2025.",
+      "correction": "CE, Section, 11 décembre 2015, n° 395009.",
+      "explication": "L'affaire porte sur une assignation à résidence de l'état d'urgence déclaré en novembre 2015.",
+      "sources": [
+        {
+          "titre": "Conseil d'État, n° 395009",
+          "url": "https://www.conseil-etat.fr/fr/arianeweb/CE/decision/2015-12-11/395009"
+        }
+      ],
+      "captures": [
+        {
+          "image": "assets/img/corrections/droit-administratif/erreur-13-p42.webp",
+          "page": 42,
+          "largeur": 1318,
+          "hauteur": 351
+        }
+      ]
+    },
+    {
+      "pages": "42",
+      "type": "Faits",
+      "categorie": "Faits",
+      "theme": "Police",
+      "date": "2026-08-26",
+      "sujet": "Couvre-feu des mineurs, ordonnance du 26 août 2026",
+      "notes": "Couvre-feu de 22 h à 6 h.",
+      "correction": "Couvre-feu de 23 h à 6 h, à Oradour-sur-Glane, du 17 au 31 août 2026 (n° 518980).",
+      "explication": "La solution du cours est exacte : le juge des référés suspend l'arrêté, dont les restrictions ne sont pas nécessaires, adaptées et proportionnées.",
+      "sources": [
+        {
+          "titre": "Conseil d'État, n° 518980",
+          "url": "https://www.conseil-etat.fr/fr/arianeweb/CE/decision/2026-08-26/518980"
+        }
+      ],
+      "captures": [
+        {
+          "image": "assets/img/corrections/droit-administratif/erreur-14-p42.webp",
+          "page": 42,
+          "largeur": 1318,
+          "hauteur": 237
+        }
+      ]
+    },
+    {
+      "pages": "54",
+      "type": "Nom",
+      "categorie": "Nom",
+      "theme": "Service public",
+      "date": "2019-06-24",
+      "sujet": "Restauration scolaire dans les collèges",
+      "notes": "CE, 24 juin 2019, Commune de Fondenettes.",
+      "correction": "La commune s'appelle Fondettes (Indre-et-Loire). CE, 24 juin 2019, n° 409659.",
+      "explication": "La règle du cours est exacte : pour un collège, la restauration scolaire est un service public facultatif.",
+      "sources": [
+        {
+          "titre": "Conseil d'État, n° 409659",
+          "url": "https://www.conseil-etat.fr/fr/arianeweb/CE/decision/2019-06-24/409659"
+        }
+      ],
+      "captures": [
+        {
+          "image": "assets/img/corrections/droit-administratif/erreur-15-p54.webp",
+          "page": 54,
+          "largeur": 1350,
+          "hauteur": 316
+        }
+      ]
+    },
+    {
+      "pages": "54",
+      "type": "Date",
+      "categorie": "Date",
+      "theme": "Service public",
+      "date": "2021-03-22",
+      "sujet": "Commune de Besançon",
+      "notes": "CE, 21 mars 2021.",
+      "correction": "CE, 22 mars 2021, n° 429361.",
+      "explication": "La règle du cours est exacte : l'inscription à la cantine peut être refusée si la capacité maximale d'accueil est atteinte.",
+      "sources": [
+        {
+          "titre": "Conseil d'État, n° 429361",
+          "url": "https://www.conseil-etat.fr/fr/arianeweb/CE/decision/2021-03-22/429361"
+        }
+      ],
+      "captures": [
+        {
+          "image": "assets/img/corrections/droit-administratif/erreur-16-p54.webp",
+          "page": 54,
+          "largeur": 1350,
+          "hauteur": 315
+        }
+      ]
+    },
+    {
+      "pages": "55",
+      "type": "Date",
+      "categorie": "Date",
+      "theme": "Service public",
+      "date": "1959-12-18",
+      "sujet": "Delansorme",
+      "notes": "CE, 18 septembre 1959.",
+      "correction": "CE, Section, 18 décembre 1959, n° 22536.",
+      "explication": "C'est le même jour que l'arrêt Les Films Lutetia. La station-service du parc est admise, sans réparation mécanique ni vente d'accessoires.",
+      "sources": [
+        {
+          "titre": "Revue générale du droit",
+          "url": "https://www.revuegeneraledudroit.eu/blog/decisions/conseil-detat-section-18-decembre-1959-delansorme-et-autres-requete-numero-22536-rec-p-692/"
+        }
+      ],
+      "captures": [
+        {
+          "image": "assets/img/corrections/droit-administratif/erreur-17-p55.webp",
+          "page": 55,
+          "largeur": 1350,
+          "hauteur": 286
+        }
+      ]
+    },
+    {
+      "pages": "72, 76",
+      "type": "Nom",
+      "categorie": "Nom",
+      "theme": "Service public",
+      "date": "2000-05-03",
+      "sujet": "Avis du 3 mai 2000",
+      "notes": "Mlle Marteau.",
+      "correction": "Mlle Marteaux, avec un x (n° 217017).",
+      "explication": "Le contenu de l'avis est bien rapporté dans le cours. Le texte officiel est anonymisé ; l'orthographe vient d'un manuel de droit administratif.",
+      "sources": [
+        {
+          "titre": "Conseil d'État, n° 217017",
+          "url": "https://www.conseil-etat.fr/fr/arianeweb/CE/decision/2000-05-03/217017"
+        },
+        {
+          "titre": "P. Tifine, Droit administratif français",
+          "url": "https://www.revuegeneraledudroit.eu/blog/2021/05/11/droit-administratif-francais-cinquieme-partie-chapitre-2-section-iii/"
+        }
+      ],
+      "captures": [
+        {
+          "image": "assets/img/corrections/droit-administratif/erreur-18-p72.webp",
+          "page": 72,
+          "largeur": 1296,
+          "hauteur": 311
+        },
+        {
+          "image": "assets/img/corrections/droit-administratif/erreur-18-p76.webp",
+          "page": 76,
+          "largeur": 1293,
+          "hauteur": 352
+        }
+      ]
+    },
+    {
+      "pages": "74, 76",
+      "type": "Nom",
+      "categorie": "Nom",
+      "theme": "Service public",
+      "date": "2018-06-27",
+      "sujet": "Neutralité hors des fonctions",
+      "notes": "CE, 27 juin, CNESUP-FSU (année absente).",
+      "correction": "CE, 27 juin 2018, SNESUP-FSU, n° 419595.",
+      "explication": "Un ministre du culte peut être élu président d'université. Il doit rester neutre dans ses fonctions et respecter un devoir de réserve en dehors.",
+      "sources": [
+        {
+          "titre": "Conseil d'État, n° 419595",
+          "url": "https://www.conseil-etat.fr/fr/arianeweb/CE/decision/2018-06-27/419595"
+        }
+      ],
+      "captures": [
+        {
+          "image": "assets/img/corrections/droit-administratif/erreur-19-p74.webp",
+          "page": 74,
+          "largeur": 1293,
+          "hauteur": 311
+        },
+        {
+          "image": "assets/img/corrections/droit-administratif/erreur-19-p76.webp",
+          "page": 76,
+          "largeur": 1293,
+          "hauteur": 366
+        }
+      ]
+    },
+    {
+      "pages": "79",
+      "type": "Règle",
+      "categorie": "Règle",
+      "theme": "Contrats",
+      "sujet": "Distinguer un marché d'une concession",
+      "notes": "« Ce qui les distingue, c'est l'objet. »",
+      "correction": "Le critère est le risque d'exploitation, transféré au concessionnaire.",
+      "explication": "La page 79 contredit la page 85, qui écarte expressément l'objet et cite l'article L. 1121-1 du Code de la commande publique. C'est la page 85 qu'il faut retenir.",
+      "sources": [
+        {
+          "titre": "Légifrance, article L. 1121-1",
+          "url": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000037703286"
+        }
+      ],
+      "captures": [
+        {
+          "image": "assets/img/corrections/droit-administratif/erreur-20-p79.webp",
+          "page": 79,
+          "largeur": 1318,
+          "hauteur": 319
+        }
+      ]
+    },
+    {
+      "pages": "80",
+      "type": "Juridiction",
+      "categorie": "Juridiction",
+      "theme": "Contrats",
+      "date": "2009-06-03",
+      "sujet": "Aéroports de Paris",
+      "notes": "TC, 3 juin 2009.",
+      "correction": "Conseil d'État, 3 juin 2009, n° 323594.",
+      "explication": "La solution du cours est exacte : l'inspection des passagers et des bagages est réalisée pour le compte de l'État et sous son autorité.",
+      "sources": [
+        {
+          "titre": "Conseil d'État, n° 323594",
+          "url": "https://www.conseil-etat.fr/fr/arianeweb/CE/decision/2009-06-03/323594"
+        }
+      ],
+      "captures": [
+        {
+          "image": "assets/img/corrections/droit-administratif/erreur-21-p80.webp",
+          "page": 80,
+          "largeur": 1318,
+          "hauteur": 318
+        }
+      ]
+    },
+    {
+      "pages": "81",
+      "type": "Nom",
+      "categorie": "Nom",
+      "theme": "Contrats",
+      "date": "2018-02-12",
+      "sujet": "Salle de spectacle municipale",
+      "notes": "TC, 12 février 2018, société de congrès « Ahousse ».",
+      "correction": "TC, 12 février 2018, n° 4109, SCP Ravisse (liquidateur de la SARL The Congres House) c/ Commune de Saint-Esprit.",
+      "explication": "« Ahousse » est la transcription phonétique de « House ». Le contrat est administratif : la commune pouvait intervenir de façon significative dans l'activité de la société.",
+      "sources": [
+        {
+          "titre": "marche-public.fr, TC n° 4109",
+          "url": "https://www.marche-public.fr/Marches-publics/Textes/Jurisprudence/TC-4109-clauses-exorbitantes-commune.htm"
+        }
+      ],
+      "captures": [
+        {
+          "image": "assets/img/corrections/droit-administratif/erreur-22-p81.webp",
+          "page": 81,
+          "largeur": 1318,
+          "hauteur": 304
+        }
+      ]
+    },
+    {
+      "pages": "82",
+      "type": "Nom",
+      "categorie": "Nom",
+      "theme": "Contrats",
+      "date": "1994-06-08",
+      "sujet": "Participation à l'exécution du service public",
+      "notes": "Société Cordiam.",
+      "correction": "CE, 8 juin 1994, Société Codiam, n° 90818.",
+      "explication": "La location de téléviseurs aux malades fait participer la société au service public hospitalier : le contrat est administratif. Attention : le 21 mai 2007, dans une autre affaire Codiam (n° 3609), le Tribunal des conflits a retenu un contrat de droit privé, conclu seulement pour les besoins du service.",
+      "sources": [
+        {
+          "titre": "Revue générale du droit",
+          "url": "https://www.revuegeneraledudroit.eu/blog/decisions/conseil-detat-ssr-8-juin-1994-societe-codiam-requete-numero-90818-rec-p-294/"
+        },
+        {
+          "titre": "Tribunal des conflits, 21 mai 2007",
+          "url": "https://www.revuegeneraledudroit.eu/blog/decisions/tribunal-des-conflits-21-mai-2007-sa-codiam-requete-numero-c3609/"
+        }
+      ],
+      "captures": [
+        {
+          "image": "assets/img/corrections/droit-administratif/erreur-23-p82.webp",
+          "page": 82,
+          "largeur": 1318,
+          "hauteur": 326
+        }
+      ]
+    },
+    {
+      "pages": "92",
+      "type": "Nom",
+      "categorie": "Nom",
+      "theme": "Contrats",
+      "date": "2012-12-19",
+      "sujet": "Clause réduisant l'indemnité de résiliation",
+      "notes": "CE, 19 décembre 2012, AB France.",
+      "correction": "CE, 19 décembre 2012, Société AB Trans, n° 350341.",
+      "explication": "Le contrat peut même écarter tout droit à indemnisation en cas de résiliation par la personne publique.",
+      "sources": [
+        {
+          "titre": "Conseil d'État, n° 350341",
+          "url": "https://www.conseil-etat.fr/fr/arianeweb/CE/decision/2012-12-19/350341"
+        }
+      ],
+      "captures": [
+        {
+          "image": "assets/img/corrections/droit-administratif/erreur-24-p92.webp",
+          "page": 92,
+          "largeur": 1479,
+          "hauteur": 298
+        }
+      ]
+    },
+    {
+      "pages": "92",
+      "type": "Règle, date et nom",
+      "categorie": "Règle",
+      "theme": "Contrats",
+      "date": "2022-12-16",
+      "sujet": "Indemnité de résiliation trop élevée",
+      "notes": "CE, 26 décembre 2022, SNC « grace vacance » : l'indemnité ne doit pas être manifestement excessive.",
+      "correction": "CE, 16 décembre 2022, SNC Grasse-vacances, n° 455186 : l'indemnité ne doit pas dépasser le préjudice subi.",
+      "explication": "Le mot « manifestement » n'est pas dans la règle posée. L'indemnité est plafonnée au gain manqué et aux dépenses normalement exposées et non couvertes. L'affaire porte sur une résiliation amiable.",
+      "sources": [
+        {
+          "titre": "Conseil d'État, n° 455186",
+          "url": "https://www.conseil-etat.fr/fr/arianeweb/CE/decision/2022-12-16/455186"
+        }
+      ],
+      "captures": [
+        {
+          "image": "assets/img/corrections/droit-administratif/erreur-25-p92.webp",
+          "page": 92,
+          "largeur": 1479,
+          "hauteur": 339
+        }
+      ]
+    },
+    {
+      "pages": "92",
+      "type": "Nom",
+      "categorie": "Nom",
+      "theme": "Contrats",
+      "date": "1985-05-06",
+      "sujet": "Renonciation au pouvoir de résiliation",
+      "notes": "CE, 6 mai 1985, association Rurolat.",
+      "correction": "CE, 6 mai 1985, Association Eurolat, n° 41589 et 41699.",
+      "explication": "La règle du cours est exacte : l'administration ne peut pas renoncer par contrat à son pouvoir de résiliation.",
+      "sources": [
+        {
+          "titre": "Revue générale du droit",
+          "url": "https://www.revuegeneraledudroit.eu/blog/decisions/conseil-detat-ssr-6-mai-1985-association-eurolat-requetes-numeros-41589-et-41699-publie-au-recueil"
+        }
+      ],
+      "captures": [
+        {
+          "image": "assets/img/corrections/droit-administratif/erreur-26-p92.webp",
+          "page": 92,
+          "largeur": 1479,
+          "hauteur": 298
+        }
+      ]
+    },
+    {
+      "pages": "93, 94",
+      "type": "Nom et chiffres",
+      "categorie": "Faits",
+      "theme": "Contrats",
+      "date": "1916-03-30",
+      "sujet": "Gaz de Bordeaux",
+      "notes": "« Compagnie générale du gaz de Bordeaux ». Le charbon passe de 100 à 500, mais le surcoût est calculé de 200 à 500.",
+      "correction": "CE, 30 mars 1916, Compagnie générale d'éclairage de Bordeaux. De 100 à 500, le surcoût est de 400, pas de 300.",
+      "explication": "Les chiffres du cours sont un exemple simplifié, mais ils se contredisent. Le Conseil d'État indique que le prix du charbon a été multiplié par cinq, ce qui correspond bien à un passage de 100 à 500.",
+      "sources": [
+        {
+          "titre": "Conseil d'État, grandes décisions",
+          "url": "https://www.conseil-etat.fr/decisions-de-justice/jurisprudence/les-grandes-decisions-depuis-1873/conseil-d-etat-30-mars-1916-compagnie-generale-d-eclairage-de-bordeaux"
+        }
+      ],
+      "captures": [
+        {
+          "image": "assets/img/corrections/droit-administratif/erreur-27-p93.webp",
+          "page": 93,
+          "largeur": 1488,
+          "hauteur": 298
+        },
+        {
+          "image": "assets/img/corrections/droit-administratif/erreur-27-p94.webp",
+          "page": 94,
+          "largeur": 1598,
+          "hauteur": 398
+        }
+      ]
+    }
+  ],
+  "aVerifier": [
+    {
+      "pages": "15, 31, 32",
+      "sujet": "Dame Noualek",
+      "constat": "Le cours donne le 7 juin 1951, un manuel en ligne le 5 juin 1951. Je n'ai pas trouvé le texte officiel pour trancher."
+    },
+    {
+      "pages": "28",
+      "sujet": "Institut Iliade (CE, 8 novembre 2024)",
+      "constat": "Décision introuvable à cette date. Aucune correction ne peut être proposée."
+    },
+    {
+      "pages": "41",
+      "sujet": "Vigie Liberté (CE, 25 novembre 2025)",
+      "constat": "Décision introuvable à cette date. Cette association a saisi le Conseil d'État à de nombreuses reprises : demander le numéro."
+    },
+    {
+      "pages": "42",
+      "sujet": "État d'urgence (CE, 28 janvier 2018)",
+      "constat": "Aucun nom dans les notes. Il pourrait s'agir de l'ordonnance Ligue des droits de l'homme du 27 janvier 2016 (n° 396220), mais rien ne le prouve."
+    },
+    {
+      "pages": "47, 51",
+      "sujet": "Herbelin (CE, 26 septembre 1986)",
+      "constat": "Le nom est déjà marqué « à vérifier » dans les notes. Aucune source trouvée pour le confirmer."
+    },
+    {
+      "pages": "50",
+      "sujet": "Autoroutes, service public administratif",
+      "constat": "Le nom de l'arrêt du Tribunal des conflits manque et n'a pas pu être retrouvé avec certitude."
+    }
+  ],
+  "manques": [
+    {
+      "pages": "22, 31",
+      "sujet": "CE, Assemblée, 11 octobre 2023",
+      "constat": "Le nom manque : Amnesty International France et autres, n° 454836. L'affaire porte sur les contrôles d'identité discriminatoires, pas sur la garde à vue. Le juge administratif est compétent pour l'organisation du service public judiciaire.",
+      "sources": [
+        {
+          "titre": "Conseil d'État, n° 454836",
+          "url": "https://www.conseil-etat.fr/fr/arianeweb/CE/decision/2023-10-11/454836"
+        }
+      ]
+    },
+    {
+      "pages": "35",
+      "sujet": "Dignité de la personne humaine",
+      "constat": "L'arrêt de principe n'est pas cité : CE, Assemblée, 27 octobre 1995, Commune de Morsang-sur-Orge. Un QCM facultatif lui est consacré.",
+      "sources": [
+        {
+          "titre": "Conseil d'État, grandes décisions",
+          "url": "https://www.conseil-etat.fr/decisions-de-justice/jurisprudence/les-grandes-decisions-depuis-1873/conseil-d-etat-27-octobre-1995-commune-de-morsang-sur-orge-et-ville-d-aix-en-provence"
+        }
+      ]
+    },
+    {
+      "pages": "37",
+      "sujet": "Buts de la police administrative générale",
+      "constat": "Le paragraphe est annoncé mais non développé.",
+      "sources": []
+    },
+    {
+      "pages": "41",
+      "sujet": "Commune de l'Étang-Salé (CE, 11 juin 2012)",
+      "constat": "La solution manque. Le maire interdisait la propagande électorale par véhicules sonorisés, sans distinguer selon l'heure. Le juge des référés y voit une atteinte grave et manifestement illégale à la liberté d'expression du candidat (n° 360024).",
+      "sources": [
+        {
+          "titre": "Conseil d'État, n° 360024",
+          "url": "https://www.conseil-etat.fr/fr/arianeweb/CE/decision/2012-06-11/360024"
+        }
+      ]
+    },
+    {
+      "pages": "50",
+      "sujet": "SPA ou SPIC : le 3e critère",
+      "constat": "L'organisation et le fonctionnement du service ne sont pas développés.",
+      "sources": []
+    },
+    {
+      "pages": "51",
+      "sujet": "Pompes funèbres de Toulouse (TC, 8 juillet 2024)",
+      "constat": "L'arrêt est cité sans explication. Le service extérieur des pompes funèbres et le crématorium gérés par la régie de Toulouse sont des services publics industriels et commerciaux (n° 4314).",
+      "sources": [
+        {
+          "titre": "Tribunal des conflits, n° 4314",
+          "url": "https://www.conseil-etat.fr/fr/arianeweb/TC/decision/2024-07-08/C4314"
+        }
+      ]
+    },
+    {
+      "pages": "68, 70",
+      "sujet": "Principe de gratuité",
+      "constat": "Le contenu est renvoyé sur Amétice.",
+      "sources": []
+    },
+    {
+      "pages": "82",
+      "sujet": "Contrats administratifs",
+      "constat": "Le critère du régime du contrat n'est pas développé, et la participation au service public tient en une ligne.",
+      "sources": []
+    },
+    {
+      "pages": "94",
+      "sujet": "Chapitre 2 : les actes unilatéraux",
+      "constat": "Seul le titre figure dans les notes. Tout le contenu est à prendre dans le cours du professeur.",
+      "sources": []
+    }
+  ]
+}

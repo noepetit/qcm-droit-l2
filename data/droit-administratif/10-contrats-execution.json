@@ -114,10 +114,10 @@
     "explication": "On peut donc écarter l'indemnisation intégrale à la baisse. À la hausse, il y a une limite."
   },
   {
-    "q": "Une clause prévoit une indemnité de résiliation manifestement excessive. Pourquoi est-elle interdite ?",
+    "q": "Un contrat prévoit une indemnité de résiliation supérieure au préjudice subi par le cocontractant. Pourquoi est-ce interdit ?",
     "bonnes": ["L'administration ne peut pas consentir de libéralités"],
     "pieges": ["L'administration ne doit jamais indemniser une résiliation", "Le montant d'une indemnité est toujours fixé par le juge", "Le cocontractant doit toujours supporter ses pertes"],
-    "explication": "L'interdiction des libéralités est d'ordre public : une personne publique ne peut pas payer plus que ce qu'elle doit."
+    "explication": "L'interdiction des libéralités est d'ordre public : une personne publique ne peut pas payer plus que ce qu'elle doit (CE, 16 décembre 2022, Grasse-vacances)."
   },
   {
     "q": "L'administration peut-elle renoncer, par une clause, à son pouvoir de résiliation pour motif d'intérêt général (CE, 6 mai 1985) ?",

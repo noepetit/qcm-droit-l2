@@ -1,15 +1,16 @@
 // Page d'accueil : liste des cours.
 
-import { chargerMatieres } from './donnees.js';
+import { chargerMatieres, qcmDuCours } from './donnees.js';
 import { barre, creer, initialiserMenu } from './interface.js';
 import { lireScores } from './progression.js';
 
 const COULEURS = ['rose', 'violet', 'vert'];
 
 function carteCours(matiere, index, scores) {
-  const total = matiere.qcm.length;
+  const qcms = qcmDuCours(matiere);
+  const total = qcms.length;
   const disponible = total > 0;
-  const faits = matiere.qcm.filter((qcm) => `${matiere.id}/${qcm.id}` in scores).length;
+  const faits = qcms.filter((qcm) => `${matiere.id}/${qcm.id}` in scores).length;
   const couleur = disponible ? COULEURS[index % COULEURS.length] : 'attente';
   return creer('article', { class: `carte carte--${couleur}` },
     creer('div', { class: 'carte__haut' },

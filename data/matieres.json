@@ -46,6 +46,7 @@
     "id": "droit-administratif",
     "titre": "Droit administratif",
     "description": "Police administrative, service public et contrats administratifs : un QCM par grand thème du cours.",
+    "correction": true,
     "qcm": [
       {
         "id": "01-introduction",
@@ -106,6 +107,13 @@
         "titre": "L'exécution du contrat administratif",
         "periode": "Contrats",
         "description": "Sanction, modification, résiliation, fait du prince et imprévision."
+      },
+      {
+        "id": "11-morsang-sur-orge",
+        "titre": "L'arrêt Morsang-sur-Orge",
+        "periode": "Facultatif",
+        "facultatif": true,
+        "description": "Dignité humaine et ordre public. Absent des notes de cours, donc hors examen blanc."
       }
     ]
   },

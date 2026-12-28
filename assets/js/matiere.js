@@ -1,6 +1,6 @@
 // Page d'un cours (matiere.html?matiere=…) : ses QCM et une question d'exemple.
 
-import { chargerMatieres, chargerQuestions } from './donnees.js';
+import { chargerMatieres, chargerQuestions, qcmDuCours } from './donnees.js';
 import { barre, creer, initialiserMenu, melanger } from './interface.js';
 import { lireScores } from './progression.js';
 
@@ -13,7 +13,7 @@ function carteQcm(matiere, qcm, index, scores) {
   return creer('article', { class: `carte carte--${COULEURS[index % COULEURS.length]}` },
     creer('div', { class: 'carte__haut' },
       creer('span', { class: 'carte__numero' }, String(index + 1).padStart(2, '0')),
-      creer('span', { class: 'badge' }, qcm.periode)),
+      creer('span', { class: `badge${qcm.facultatif ? ' badge--attente' : ''}` }, qcm.periode)),
     creer('h3', {}, qcm.titre),
     creer('p', {}, qcm.description),
     creer('div', { class: 'carte__bas' },
@@ -32,7 +32,7 @@ function sectionMatiere(matiere, scores) {
 
 /** Fiche « Question / réponse » piochée au hasard, à retourner. */
 async function afficherExemple(matiere) {
-  const [qcm] = melanger(matiere.qcm);
+  const [qcm] = melanger(qcmDuCours(matiere));
   const questions = await chargerQuestions(matiere, qcm);
   // Une seule bonne réponse, et une question compréhensible sans voir les choix.
   const [question] = melanger(questions.filter((q) => q.bonnes.length === 1

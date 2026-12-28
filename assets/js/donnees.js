@@ -14,10 +14,15 @@ export async function chargerQuestions(matiere, qcm) {
   return questions.map((question) => ({ ...question, chapitre: qcm.titre }));
 }
 
-/** Charge toutes les questions de plusieurs matières. */
+export const chargerCorrection = (matiere) => lireJson(`data/corrections/${matiere.id}.json`);
+
+/** QCM tirés du cours, sans les QCM facultatifs. */
+export const qcmDuCours = (matiere) => matiere.qcm.filter((qcm) => !qcm.facultatif);
+
+/** Charge toutes les questions de plusieurs matières, sans les QCM facultatifs. */
 export async function chargerToutes(matieres) {
   const listes = await Promise.all(
-    matieres.flatMap((matiere) => matiere.qcm.map((qcm) => chargerQuestions(matiere, qcm))),
+    matieres.flatMap((matiere) => qcmDuCours(matiere).map((qcm) => chargerQuestions(matiere, qcm))),
   );
   return listes.flat();
 }

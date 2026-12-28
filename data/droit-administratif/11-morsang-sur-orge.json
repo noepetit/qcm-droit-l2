@@ -1,0 +1,68 @@
+[
+  {
+    "q": "Quels faits sont à l'origine de l'arrêt Commune de Morsang-sur-Orge ?",
+    "bonnes": ["Un maire interdit un spectacle de « lancer de nain » prévu dans une discothèque"],
+    "pieges": ["Un maire interdit la projection d'un film dans un cinéma de sa commune", "Un maire interdit la conférence d'un écrivain pour éviter des violences", "Un maire interdit une tenue de bain sur les plages de sa commune"],
+    "explication": "Les autres faits renvoient à Lutetia (film), Benjamin (conférence) et à l'affaire du burkini (2016)."
+  },
+  {
+    "q": "Quelles sont la formation et la date de la décision Morsang-sur-Orge ?",
+    "bonnes": ["Conseil d'État, Assemblée, 27 octobre 1995"],
+    "pieges": ["Conseil d'État, Section, 18 décembre 1959", "Tribunal des conflits, 27 octobre 1995", "Conseil constitutionnel, 27 juillet 1994"],
+    "explication": "Le 18 décembre 1959 est la date de Lutetia. Le 27 juillet 1994, le Conseil constitutionnel a fait de la sauvegarde de la dignité un principe à valeur constitutionnelle."
+  },
+  {
+    "q": "Quelle règle de principe pose l'arrêt Morsang-sur-Orge ?",
+    "bonnes": ["Le respect de la dignité humaine est une des composantes de l'ordre public"],
+    "pieges": ["La moralité publique est une composante autonome de l'ordre public général", "Le maire peut interdire tout spectacle qu'il estime contraire aux bonnes mœurs", "La dignité ne relève que des polices spéciales, jamais de la police générale"],
+    "explication": "Le Conseil d'État consacre la dignité, pas la moralité publique : il a refusé d'en faire une composante générale de l'ordre public."
+  },
+  {
+    "q": "Pour interdire une attraction contraire à la dignité, le maire doit-il établir des circonstances locales particulières ?",
+    "bonnes": ["Non, l'interdiction est possible même sans ces circonstances"],
+    "pieges": ["Oui, comme pour un film dans l'arrêt Lutetia", "Oui, sauf si le préfet a donné son accord préalable", "Non, à condition que l'intéressé n'ait pas été rémunéré"],
+    "explication": "C'est la grande différence avec Lutetia (1959), où l'interdiction d'un film immoral suppose des circonstances locales."
+  },
+  {
+    "q": "M. Wackenheim participait librement au spectacle, contre rémunération. Quel effet son consentement a-t-il ?",
+    "bonnes": ["Aucun : l'atteinte à la dignité existe malgré lui"],
+    "pieges": ["Il rend l'interdiction illégale, au nom de la liberté du travail", "Il oblige le maire à se limiter à des mesures de sécurité", "Il transfère la compétence au juge judiciaire"],
+    "explication": "C'est la conception objective de la dignité : elle ne dépend pas du point de vue de la personne concernée."
+  },
+  {
+    "q": "Pourquoi l'attraction porte-t-elle atteinte à la dignité, selon le Conseil d'État ?",
+    "bonnes": ["Une personne handicapée, présentée comme telle, sert de projectile"],
+    "pieges": ["La sécurité de la personne lancée n'était pas du tout assurée", "Le spectacle se déroulait devant un public composé de mineurs", "L'organisateur n'avait pas demandé d'autorisation au préfet"],
+    "explication": "L'atteinte vient de l'objet même de l'attraction. Des mesures de protection avaient bien été prises : cela ne change rien."
+  },
+  {
+    "q": "Sur quel pouvoir le maire de Morsang-sur-Orge s'est-il fondé ?",
+    "bonnes": ["Son pouvoir de police municipale générale"],
+    "pieges": ["La police spéciale des spectacles de 1945", "La police spéciale du cinéma", "Une délégation du ministre de l'Intérieur"],
+    "explication": "Le maire a utilisé l'article L. 131-2 du code des communes (bon ordre, sûreté, sécurité et salubrité publiques). La police spéciale des spectacles n'a pas servi de fondement."
+  },
+  {
+    "q": "Que devient le jugement du tribunal administratif de Versailles, qui avait annulé l'arrêté du maire ?",
+    "bonnes": ["Il est annulé : exiger des circonstances locales était une erreur de droit"],
+    "pieges": ["Il est confirmé : le spectacle n'était pas dangereux", "Il est confirmé : le consentement excluait toute atteinte", "Il est annulé : le tribunal n'était pas compétent"],
+    "explication": "Le tribunal jugeait l'interdiction impossible sans circonstances locales. Le Conseil d'État le censure et rejette les demandes de la société Fun Production et de M. Wackenheim."
+  },
+  {
+    "q": "La liberté du travail et la liberté du commerce et de l'industrie empêchaient-elles l'interdiction ?",
+    "bonnes": ["Non, si elle est seule de nature à prévenir ou faire cesser le trouble"],
+    "pieges": ["Non, car ces libertés ne s'appliquent pas aux spectacles", "Oui, car l'activité était licite et rémunérée", "Oui, sauf si une loi autorise expressément l'interdiction"],
+    "explication": "Même une activité licite peut être interdite si aucune autre mesure ne suffit. On retrouve la logique de nécessité du contrôle de proportionnalité."
+  },
+  {
+    "q": "Quelles affirmations sur Morsang-sur-Orge sont exactes ?",
+    "bonnes": ["L'arrêt élargit l'ordre public au-delà de la sécurité, de la tranquillité et de la salubrité", "L'arrêt est visé par l'ordonnance du 9 janvier 2014 (affaire Dieudonné)"],
+    "pieges": ["L'arrêt permet d'interdire toute tenue jugée choquante", "L'arrêt abandonne le contrôle de proportionnalité de l'arrêt Benjamin"],
+    "explication": "La dignité est une composante immatérielle. En 2016, pour le burkini, le Conseil d'État exige toujours des risques avérés de trouble à l'ordre public."
+  },
+  {
+    "q": "Le 15 juillet 2026, dans l'affaire Z Machine, comment le Conseil d'État utilise-t-il la règle de Morsang-sur-Orge ?",
+    "bonnes": ["Il l'applique à la fermeture d'un établissement, même sans circonstances locales"],
+    "pieges": ["Il l'abandonne et exige désormais des circonstances locales", "Il la réserve aux seuls maires, et non au préfet de police", "Il décide que l'accord des participantes suffit à écarter l'atteinte"],
+    "explication": "Le juge devait rechercher si l'activité portait par elle-même atteinte à la dignité, même avec une mise en scène acceptée. C'est l'affaire « Société Z... » du cours (p. 17)."
+  }
+]

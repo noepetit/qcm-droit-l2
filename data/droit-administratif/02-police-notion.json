@@ -60,16 +60,16 @@
     "explication": "La prévention générale des infractions est administrative. La difficulté naît quand on veut prévenir une infraction déterminée."
   },
   {
-    "q": "Selon la formule de 2015 citée dans le cours, à quelle condition la police administrative peut-elle prévenir des infractions pénales ?",
+    "q": "Selon la formule de l'arrêt AGRIF (CE, 9 novembre 2015), à quelle condition la police administrative peut-elle prévenir des infractions pénales ?",
     "bonnes": ["Les infractions doivent pouvoir troubler l'ordre public"],
     "pieges": ["Les infractions doivent déjà avoir été constatées par un juge", "Le procureur doit avoir donné son accord préalable", "Les infractions doivent être des crimes et non des délits"],
     "explication": "La prévention pénale n'est alors qu'un moyen de préserver l'ordre public. Les mesures doivent être nécessaires, adaptées et proportionnées."
   },
   {
-    "q": "Pourquoi l'ordonnance Société Z... (CE, 15 juillet 2016) a-t-elle fait débat ?",
-    "bonnes": ["Elle ne mentionne plus la condition de trouble à l'ordre public"],
+    "q": "Pourquoi la décision Société Z Machine (CE, 15 juillet 2026) fait-elle débat ?",
+    "bonnes": ["Sa formule sur les infractions pénales ne mentionne pas le trouble à l'ordre public"],
     "pieges": ["Elle interdit à la police administrative de prévenir des infractions", "Elle confie au procureur la fermeture des établissements", "Elle exige qu'une infraction ait déjà été commise sur place"],
-    "explication": "Elle reprend la formule de l'ordonnance AGRIF (2014). On y voit un risque d'extension de la police administrative au détriment de la police judiciaire."
+    "explication": "Elle reprend la formule de l'ordonnance du 9 janvier 2014 (affaire Dieudonné). On y voit un risque d'extension de la police administrative au détriment de la police judiciaire."
   },
   {
     "q": "Pour prévenir une infraction, la police administrative doit établir un risque suffisant. Qu'est-ce qui l'a souvent établi en jurisprudence ?",
