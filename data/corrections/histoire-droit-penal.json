@@ -1,0 +1,835 @@
+{
+  "themes": [
+    "Juridictions",
+    "Procédure et preuves",
+    "Peines",
+    "Textes et codes",
+    "Rois et juristes",
+    "Règles et notions"
+  ],
+  "epoques": [
+    "Introduction",
+    "Rome",
+    "Époque franque",
+    "Ancien Régime",
+    "Révolution",
+    "XIXe – XXe siècle"
+  ],
+  "erreurs": [
+    {
+      "pages": "2",
+      "type": "Faits",
+      "categorie": "Faits",
+      "theme": "Règles et notions",
+      "epoque": "Introduction",
+      "sujet": "Violence humaine : l'étude de Gómez",
+      "notes": "L'homme a le plus fort taux de létalité intraspécifique.",
+      "correction": "L'étude évalue à environ 2 % la part des morts humaines dues à la violence entre humains attendue d'après l'évolution. Elle ne place pas l'homme en tête.",
+      "explication": "Ce niveau est proche de celui de l'ancêtre commun des primates. L'espèce la plus meurtrière relevée est le suricate. Le taux humain a ensuite varié selon les époques et l'organisation des sociétés.",
+      "sources": [
+        {
+          "titre": "Gómez et al., Nature, 2016",
+          "url": "https://www.uv.es/verducam/HHL.pdf"
+        },
+        {
+          "titre": "NPR, sur les suricates",
+          "url": "https://npr.org/sections/thetwo-way/2016/09/28/495798448/what-meerkat-murder-tells-us-about-human-violence"
+        }
+      ],
+      "captures": [
+        {
+          "image": "assets/img/corrections/histoire-droit-penal/erreur-01-p02.webp",
+          "page": 2,
+          "largeur": 1295,
+          "hauteur": 317
+        }
+      ]
+    },
+    {
+      "pages": "3",
+      "type": "Faits",
+      "categorie": "Faits",
+      "theme": "Juridictions",
+      "epoque": "Rome",
+      "sujet": "Les jurys criminels (quaestiones)",
+      "notes": "Tribunaux d'abord temporaires. Le premier date de -149.",
+      "correction": "La loi Calpurnia de -149 crée le premier jury criminel permanent (quaestio perpetua).",
+      "explication": "Des commissions temporaires existaient avant -149. Cette date marque au contraire le passage au tribunal permanent, pour juger les gouverneurs corrompus. Les jurys permanents ne naissent donc pas après l'affaire de la Bonne Déesse.",
+      "sources": [
+        {
+          "titre": "Quaestio perpetua",
+          "url": "https://en.wikipedia.org/wiki/Quaestio_perpetua"
+        }
+      ],
+      "captures": [
+        {
+          "image": "assets/img/corrections/histoire-droit-penal/erreur-02-p03.webp",
+          "page": 3,
+          "largeur": 1293,
+          "hauteur": 259
+        }
+      ]
+    },
+    {
+      "pages": "8",
+      "type": "Nom",
+      "categorie": "Nom",
+      "theme": "Rois et juristes",
+      "epoque": "Époque franque",
+      "sujet": "Les « rois fainéants »",
+      "notes": "Le surnom est donné aux empereurs carolingiens des IXe et Xe siècles.",
+      "correction": "Il désigne les derniers rois mérovingiens, après la mort de Dagobert (639).",
+      "explication": "L'image vient d'Éginhard, biographe de Charlemagne, qui justifie ainsi la prise de pouvoir des Carolingiens.",
+      "sources": [
+        {
+          "titre": "Rois fainéants",
+          "url": "https://fr.wikipedia.org/wiki/Rois_fain%C3%A9ants"
+        },
+        {
+          "titre": "Guichet du savoir",
+          "url": "https://www.guichetdusavoir.org/question/voir/43810"
+        }
+      ],
+      "captures": [
+        {
+          "image": "assets/img/corrections/histoire-droit-penal/erreur-03-p08.webp",
+          "page": 8,
+          "largeur": 1302,
+          "hauteur": 230
+        }
+      ]
+    },
+    {
+      "pages": "8",
+      "type": "Nom",
+      "categorie": "Nom",
+      "theme": "Juridictions",
+      "epoque": "Époque franque",
+      "sujet": "Le tribunal du comte",
+      "notes": "« Malhus ».",
+      "correction": "« Mallus » (ou mall).",
+      "explication": "Le reste du passage est à garder : c'est bien l'assemblée judiciaire présidée par le comte.",
+      "sources": [
+        {
+          "titre": "Rachimbourg",
+          "url": "https://fr.wikipedia.org/wiki/Rachimbourg"
+        }
+      ],
+      "captures": [
+        {
+          "image": "assets/img/corrections/histoire-droit-penal/erreur-04-p08.webp",
+          "page": 8,
+          "largeur": 1302,
+          "hauteur": 286
+        }
+      ]
+    },
+    {
+      "pages": "8",
+      "type": "Règle",
+      "categorie": "Règle",
+      "theme": "Juridictions",
+      "epoque": "Époque franque",
+      "sujet": "La réforme judiciaire de Charlemagne",
+      "notes": "Charlemagne introduit de vrais juristes, dont les « rachimbourgs ».",
+      "correction": "Charlemagne remplace les rachimbourgs par les échevins (scabins).",
+      "explication": "Les rachimbourgs existaient bien avant lui : la loi salique les cite déjà. Ce sont des hommes libres qui assistent le comte. Les échevins sont des juges spécialisés, nommés à vie.",
+      "sources": [
+        {
+          "titre": "Rachimbourg",
+          "url": "https://fr.wikipedia.org/wiki/Rachimbourg"
+        },
+        {
+          "titre": "Loi salique, texte",
+          "url": "https://ledroitcriminel.fr/la_legislation_criminelle/anciens_textes/loi_salique.htm"
+        },
+        {
+          "titre": "Universalis, Charlemagne",
+          "url": "https://www.universalis.fr/encyclopedie/charlemagne/5-le-roi-des-francs/"
+        }
+      ],
+      "captures": [
+        {
+          "image": "assets/img/corrections/histoire-droit-penal/erreur-05-p08.webp",
+          "page": 8,
+          "largeur": 1302,
+          "hauteur": 283
+        }
+      ]
+    },
+    {
+      "pages": "9",
+      "type": "Faits",
+      "categorie": "Faits",
+      "theme": "Procédure et preuves",
+      "epoque": "Époque franque",
+      "sujet": "Le serment de Frédégonde",
+      "notes": "Elle est accusée d'adultère par son royal époux.",
+      "correction": "Le serment porte sur la filiation de son fils, le futur Clotaire II. C'est le roi Gontran, son beau-frère, qui avait des doutes.",
+      "explication": "Son mari Chilpéric était déjà mort (584). Trois évêques et trois cents hommes jurent, en 585, que l'enfant est bien de lui. Les nombres du cours sont exacts.",
+      "sources": [
+        {
+          "titre": "Grégoire de Tours, livre VIII",
+          "url": "https://remacle.org/bloodwolf/historiens/gregoire/francs8.htm"
+        },
+        {
+          "titre": "Frédégonde",
+          "url": "https://fr.wikipedia.org/wiki/Fr%C3%A9d%C3%A9gonde"
+        }
+      ],
+      "captures": [
+        {
+          "image": "assets/img/corrections/histoire-droit-penal/erreur-06-p09.webp",
+          "page": 9,
+          "largeur": 1302,
+          "hauteur": 338
+        }
+      ]
+    },
+    {
+      "pages": "9",
+      "type": "Règle",
+      "categorie": "Règle",
+      "theme": "Peines",
+      "epoque": "Époque franque",
+      "sujet": "La chrenecruda",
+      "notes": "L'insolvable est présenté à quatre sessions ; celui qui paie en devient propriétaire et il devient son esclave.",
+      "correction": "La chrenecruda est un rite : l'insolvable jette de la terre sur ses proches parents, qui doivent alors payer pour lui.",
+      "explication": "Si la famille ne peut pas payer, le meurtrier est présenté à quatre assemblées. Si personne ne le rachète, il paie de sa vie. Ce titre de la loi salique ne parle pas d'esclavage.",
+      "sources": [
+        {
+          "titre": "Loi salique, titre « Chrenecruda » (en anglais)",
+          "url": "https://avalon.law.yale.edu/medieval/salic.asp"
+        }
+      ],
+      "captures": [
+        {
+          "image": "assets/img/corrections/histoire-droit-penal/erreur-07-p09.webp",
+          "page": 9,
+          "largeur": 1302,
+          "hauteur": 177
+        }
+      ]
+    },
+    {
+      "pages": "10",
+      "type": "Date",
+      "categorie": "Date",
+      "theme": "Peines",
+      "epoque": "Époque franque",
+      "sujet": "La peine de mort pour homicide",
+      "notes": "Fin du VIIe siècle.",
+      "correction": "Fin du VIe siècle : décret de Childebert II, daté du 29 février 596.",
+      "explication": "Il punit de mort celui qui tue sans raison et interdit le rachat par une somme d'argent.",
+      "sources": [
+        {
+          "titre": "Capitularia, université de Cologne",
+          "url": "https://capitularia.uni-koeln.de/en/?p=30874"
+        },
+        {
+          "titre": "La France pittoresque",
+          "url": "https://www.france-pittoresque.com/spip.php?article13189="
+        }
+      ],
+      "captures": [
+        {
+          "image": "assets/img/corrections/histoire-droit-penal/erreur-08-p10.webp",
+          "page": 10,
+          "largeur": 1302,
+          "hauteur": 177
+        }
+      ]
+    },
+    {
+      "pages": "13",
+      "type": "Nom",
+      "categorie": "Nom",
+      "theme": "Règles et notions",
+      "epoque": "Ancien Régime",
+      "sujet": "L'affaire des poisons",
+      "notes": "« Filtres d'amour ».",
+      "correction": "« Philtres d'amour ».",
+      "explication": "Un philtre est un breuvage magique. Un filtre sert à filtrer.",
+      "sources": [
+        {
+          "titre": "Larousse",
+          "url": "https://www.larousse.fr/dictionnaires/francais/philtre"
+        }
+      ],
+      "captures": [
+        {
+          "image": "assets/img/corrections/histoire-droit-penal/erreur-09-p13.webp",
+          "page": 13,
+          "largeur": 1302,
+          "hauteur": 241
+        }
+      ]
+    },
+    {
+      "pages": "17",
+      "type": "Règle",
+      "categorie": "Règle",
+      "theme": "Procédure et preuves",
+      "epoque": "Ancien Régime",
+      "sujet": "Le récolement des témoins",
+      "notes": "Un témoin a le droit de changer de version : ce n'est ni un crime ni une infraction.",
+      "correction": "Sous l'ordonnance de 1670, le témoin qui se rétracte ou change l'essentiel de sa déposition après le récolement est puni comme faux témoin.",
+      "explication": "C'est le titre XV, article 11. Autre anachronisme du passage : il n'y a pas de jurés dans ce procès. Le jury criminel n'arrive qu'à la Révolution.",
+      "sources": [
+        {
+          "titre": "Ordonnance criminelle de 1670, texte",
+          "url": "https://ledroitcriminel.fr/la_legislation_criminelle/anciens_textes/ordonnance_criminelle_de_1670.htm"
+        }
+      ],
+      "captures": [
+        {
+          "image": "assets/img/corrections/histoire-droit-penal/erreur-10-p17.webp",
+          "page": 17,
+          "largeur": 1350,
+          "hauteur": 315
+        }
+      ]
+    },
+    {
+      "pages": "21",
+      "type": "Nom",
+      "categorie": "Nom",
+      "theme": "Textes et codes",
+      "epoque": "Ancien Régime",
+      "sujet": "La loi « Hodie »",
+      "notes": "« Loi Hodier », de l'époque républicaine.",
+      "correction": "« Loi Hodie », texte du juriste Ulpien (début du IIIe siècle, sous l'Empire).",
+      "explication": "Le nom vient de son premier mot, « Hodie » (aujourd'hui) : Digeste, 48, 19, 13. Elle permet au juge de choisir une peine plus lourde ou plus légère, à condition de rester mesuré.",
+      "sources": [
+        {
+          "titre": "Digeste, livre 48",
+          "url": "https://droitromain.univ-grenoble-alpes.fr/Corpus/d-48.htm"
+        }
+      ],
+      "captures": [
+        {
+          "image": "assets/img/corrections/histoire-droit-penal/erreur-11-p21.webp",
+          "page": 21,
+          "largeur": 1587,
+          "hauteur": 298
+        }
+      ]
+    },
+    {
+      "pages": "21",
+      "type": "Date",
+      "categorie": "Date",
+      "theme": "Rois et juristes",
+      "epoque": "Ancien Régime",
+      "sujet": "Le criminaliste Jean Imbert",
+      "notes": "Début du XVIIe siècle.",
+      "correction": "XVIe siècle.",
+      "explication": "Né vers 1522, il publie sa Pratique judiciaire en français dès 1548. Les éditions du XVIIe siècle sont des rééditions.",
+      "sources": [
+        {
+          "titre": "BnF, édition de 1548",
+          "url": "https://bp16.bnf.fr/ark:/12148/cb439863905/fr.pdf"
+        }
+      ],
+      "captures": [
+        {
+          "image": "assets/img/corrections/histoire-droit-penal/erreur-12-p21.webp",
+          "page": 21,
+          "largeur": 1587,
+          "hauteur": 298
+        }
+      ]
+    },
+    {
+      "pages": "25",
+      "type": "Nom",
+      "categorie": "Nom",
+      "theme": "Textes et codes",
+      "epoque": "Révolution",
+      "sujet": "La première réforme de 1789",
+      "notes": "« Commité des sètes ».",
+      "correction": "« Comité des sept ».",
+      "explication": "Il s'agit d'une commission de sept membres, chargée en septembre 1789 de proposer une réforme pénale immédiate.",
+      "sources": [
+        {
+          "titre": "Ministère de la Justice du Canada",
+          "url": "https://justice.gc.ca/fra/pr-rp/sjc-csj/pji-ilp/rev1/index.html"
+        }
+      ],
+      "captures": [
+        {
+          "image": "assets/img/corrections/histoire-droit-penal/erreur-13-p25.webp",
+          "page": 25,
+          "largeur": 1619,
+          "hauteur": 215
+        }
+      ]
+    },
+    {
+      "pages": "25",
+      "type": "Règle",
+      "categorie": "Règle",
+      "theme": "Juridictions",
+      "epoque": "Révolution",
+      "sujet": "Les trois niveaux de juridictions pénales",
+      "notes": "La loi des 16 et 24 août 1790 crée les trois niveaux.",
+      "correction": "La loi de 1790 pose les bases de l'organisation judiciaire. La police correctionnelle vient du décret des 19-22 juillet 1791, et les tribunaux criminels des lois de 1791 (janvier-février et septembre).",
+      "explication": "Le classement en trois niveaux est exact. C'est son attribution à une seule loi qui ne l'est pas.",
+      "sources": [
+        {
+          "titre": "Criminocorpus, décret du 19 juillet 1791",
+          "url": "https://criminocorpus.org/fr/ref/25/17133/"
+        },
+        {
+          "titre": "Archives de la Creuse, tribunal criminel",
+          "url": "https://archives.creuse.fr/fichier/287597/24274"
+        }
+      ],
+      "captures": [
+        {
+          "image": "assets/img/corrections/histoire-droit-penal/erreur-14-p25.webp",
+          "page": 25,
+          "largeur": 1619,
+          "hauteur": 345
+        }
+      ]
+    },
+    {
+      "pages": "25",
+      "type": "Juridiction",
+      "categorie": "Juridiction",
+      "theme": "Juridictions",
+      "epoque": "Révolution",
+      "sujet": "La procédure avec les deux jurys",
+      "notes": "Procédure devant le tribunal correctionnel.",
+      "correction": "Procédure devant le tribunal criminel du département.",
+      "explication": "Le jury d'accusation et le jury de jugement concernent les crimes. La suite du passage parle d'ailleurs bien du tribunal criminel et de la cour d'assises.",
+      "sources": [
+        {
+          "titre": "Archives parlementaires, 22 janvier 1791",
+          "url": "https://iiif.persee.fr/b0e2cf11-597c-427d-8ac7-68bcc0acf13b/c772fa91-a7c3-4cd0-92f4-082bfdc59e4f/res/pdf"
+        }
+      ],
+      "captures": [
+        {
+          "image": "assets/img/corrections/histoire-droit-penal/erreur-15-p25.webp",
+          "page": 25,
+          "largeur": 1619,
+          "hauteur": 300
+        }
+      ]
+    },
+    {
+      "pages": "28",
+      "type": "Nom",
+      "categorie": "Nom",
+      "theme": "Textes et codes",
+      "epoque": "Révolution",
+      "sujet": "La Constitution du Directoire",
+      "notes": "Un régime « fondé sur l'endroit appelé aussi Constitution de la peur ».",
+      "correction": "Le Directoire est fondé sur la Constitution de l'an III (5 fructidor an III, 22 août 1795).",
+      "explication": "La phrase des notes est déformée : le nom de la Constitution a disparu.",
+      "sources": [
+        {
+          "titre": "Constitution de l'an III",
+          "url": "https://fr.wikipedia.org/wiki/Constitution_de_l%27an_III"
+        }
+      ],
+      "captures": [
+        {
+          "image": "assets/img/corrections/histoire-droit-penal/erreur-16-p28.webp",
+          "page": 28,
+          "largeur": 1297,
+          "hauteur": 222
+        }
+      ]
+    },
+    {
+      "pages": "28",
+      "type": "Date",
+      "categorie": "Date",
+      "theme": "Textes et codes",
+      "epoque": "Révolution",
+      "sujet": "Le Code du 3 brumaire an IV",
+      "notes": "25 octobre 1595.",
+      "correction": "25 octobre 1795.",
+      "explication": "Faute de frappe de deux siècles.",
+      "sources": [
+        {
+          "titre": "Code du 3 brumaire an IV, texte",
+          "url": "https://ledroitcriminel.fr/la_legislation_criminelle/anciens_textes/code_delits_et_peines_1795.htm"
+        }
+      ],
+      "captures": [
+        {
+          "image": "assets/img/corrections/histoire-droit-penal/erreur-17-p28.webp",
+          "page": 28,
+          "largeur": 1297,
+          "hauteur": 310
+        }
+      ]
+    },
+    {
+      "pages": "28",
+      "type": "Nom",
+      "categorie": "Nom",
+      "theme": "Rois et juristes",
+      "epoque": "Révolution",
+      "sujet": "L'auteur du Code de brumaire",
+      "notes": "« Merlin Douai ».",
+      "correction": "Philippe-Antoine Merlin, dit Merlin de Douai.",
+      "explication": "Douai est la ville à laquelle son nom est attaché.",
+      "sources": [
+        {
+          "titre": "Merlin de Douai",
+          "url": "https://fr.wikipedia.org/wiki/Philippe-Antoine_Merlin_de_Douai"
+        }
+      ],
+      "captures": [
+        {
+          "image": "assets/img/corrections/histoire-droit-penal/erreur-18-p28.webp",
+          "page": 28,
+          "largeur": 1297,
+          "hauteur": 266
+        }
+      ]
+    },
+    {
+      "pages": "28",
+      "type": "Faits",
+      "categorie": "Faits",
+      "theme": "Textes et codes",
+      "epoque": "Révolution",
+      "sujet": "La longueur du Code de brumaire",
+      "notes": "644 articles.",
+      "correction": "646 articles.",
+      "explication": "Le dernier article du texte d'origine porte le numéro 646.",
+      "sources": [
+        {
+          "titre": "Code du 3 brumaire an IV, articles 483 à 646",
+          "url": "https://ledroitcriminel.fr/la_legislation_criminelle/anciens_textes/code_delits_et_peines_1795/code_delits_et_peines_1795_4.htm"
+        }
+      ],
+      "captures": [
+        {
+          "image": "assets/img/corrections/histoire-droit-penal/erreur-19-p28.webp",
+          "page": 28,
+          "largeur": 1297,
+          "hauteur": 266
+        }
+      ]
+    },
+    {
+      "pages": "29",
+      "type": "Date",
+      "categorie": "Date",
+      "theme": "Textes et codes",
+      "epoque": "XIXe – XXe siècle",
+      "sujet": "La Constitution du Consulat",
+      "notes": "Constitution de l'an « IIX ».",
+      "correction": "Constitution de l'an VIII (22 frimaire an VIII, 13 décembre 1799).",
+      "explication": "En chiffres romains, 8 s'écrit VIII.",
+      "sources": [
+        {
+          "titre": "Constitution de l'an VIII",
+          "url": "https://fr.wikipedia.org/wiki/Constitution_de_l%27an_VIII"
+        }
+      ],
+      "captures": [
+        {
+          "image": "assets/img/corrections/histoire-droit-penal/erreur-20-p29.webp",
+          "page": 29,
+          "largeur": 1295,
+          "hauteur": 266
+        }
+      ]
+    },
+    {
+      "pages": "32",
+      "type": "Date",
+      "categorie": "Date",
+      "theme": "Textes et codes",
+      "epoque": "XIXe – XXe siècle",
+      "sujet": "Le Code civil",
+      "notes": "Code civil de 1084.",
+      "correction": "Code civil de 1804 (21 mars 1804).",
+      "explication": "Deux chiffres inversés.",
+      "sources": [
+        {
+          "titre": "Code civil",
+          "url": "https://fr.wikipedia.org/wiki/Code_civil_(France)"
+        }
+      ],
+      "captures": [
+        {
+          "image": "assets/img/corrections/histoire-droit-penal/erreur-21-p32.webp",
+          "page": 32,
+          "largeur": 1297,
+          "hauteur": 222
+        }
+      ]
+    },
+    {
+      "pages": "33",
+      "type": "Règle",
+      "categorie": "Règle",
+      "theme": "Peines",
+      "epoque": "XIXe – XXe siècle",
+      "sujet": "Les circonstances atténuantes",
+      "notes": "La loi donne la liste des circonstances atténuantes.",
+      "correction": "La loi ne donne aucune liste : le jury les reconnaît librement.",
+      "explication": "Le jury déclare seulement qu'« il y a des circonstances atténuantes », sans dire lesquelles. C'est ce qui permet d'adapter la peine à chaque accusé.",
+      "sources": [
+        {
+          "titre": "Code d'instruction criminelle, article 341",
+          "url": "https://ledroitcriminel.fr/la_legislation_criminelle/anciens_textes/code_instruction_criminelle_1929/code_1808_2.htm"
+        },
+        {
+          "titre": "Lextenso, Droit de la peine",
+          "url": "https://www.labase-lextenso.fr/ouvrages/droit-de-la-peine-9782275149578/section-2-la-diminution-legale-du-quantum-de-la-peine-9782275149578-69"
+        }
+      ],
+      "captures": [
+        {
+          "image": "assets/img/corrections/histoire-droit-penal/erreur-22-p33.webp",
+          "page": 33,
+          "largeur": 1290,
+          "hauteur": 222
+        }
+      ]
+    },
+    {
+      "pages": "33",
+      "type": "Date",
+      "categorie": "Date",
+      "theme": "Textes et codes",
+      "epoque": "XIXe – XXe siècle",
+      "sujet": "La loi sur les circonstances atténuantes",
+      "notes": "Loi du 28 avril 1932.",
+      "correction": "Loi du 28 avril 1832.",
+      "explication": "Le titre de la partie et le début de la page donnent la bonne année.",
+      "sources": [
+        {
+          "titre": "Universalis",
+          "url": "https://www.universalis.fr/encyclopedie/circonstances-attenuantes/"
+        }
+      ],
+      "captures": [
+        {
+          "image": "assets/img/corrections/histoire-droit-penal/erreur-23-p33.webp",
+          "page": 33,
+          "largeur": 1290,
+          "hauteur": 310
+        }
+      ]
+    },
+    {
+      "pages": "34",
+      "type": "Nom",
+      "categorie": "Nom",
+      "theme": "Rois et juristes",
+      "epoque": "XIXe – XXe siècle",
+      "sujet": "Les positivistes italiens",
+      "notes": "« Ferry ».",
+      "correction": "Enrico Ferri.",
+      "explication": "À ne pas confondre avec Jules Ferry, homme politique français.",
+      "sources": [
+        {
+          "titre": "Enrico Ferri",
+          "url": "https://fr.wikipedia.org/wiki/Enrico_Ferri_(criminologue)"
+        }
+      ],
+      "captures": [
+        {
+          "image": "assets/img/corrections/histoire-droit-penal/erreur-24-p34.webp",
+          "page": 34,
+          "largeur": 1297,
+          "hauteur": 310
+        }
+      ]
+    },
+    {
+      "pages": "35",
+      "type": "Faits",
+      "categorie": "Faits",
+      "theme": "Peines",
+      "epoque": "XIXe – XXe siècle",
+      "sujet": "Les fusillés pour l'exemple",
+      "notes": "Des milliers de fusillés.",
+      "correction": "Des centaines : 639 fusillés pour désobéissance militaire, 953 exécutions au total selon le Service historique de la Défense.",
+      "explication": "Le total de 953 comprend aussi d'autres motifs. Certains historiens discutent la méthode de ce décompte.",
+      "sources": [
+        {
+          "titre": "Assemblée nationale, question n° 69010",
+          "url": "https://www.assemblee-nationale.fr/dyn/14/questions/QANR5L14QE69010.pdf"
+        },
+        {
+          "titre": "Soldat fusillé pour l'exemple",
+          "url": "https://fr.wikipedia.org/wiki/Soldat_fusill%C3%A9_pour_l%27exemple"
+        }
+      ],
+      "captures": [
+        {
+          "image": "assets/img/corrections/histoire-droit-penal/erreur-25-p35.webp",
+          "page": 35,
+          "largeur": 1297,
+          "hauteur": 178
+        }
+      ]
+    },
+    {
+      "pages": "35",
+      "type": "Règle",
+      "categorie": "Règle",
+      "theme": "Textes et codes",
+      "epoque": "XIXe – XXe siècle",
+      "sujet": "Le décret « Nuit et brouillard »",
+      "notes": "Il sert à faire exécuter des otages.",
+      "correction": "Il organise la déportation secrète des résistants vers l'Allemagne (7 décembre 1941). Les exécutions d'otages relèvent d'un autre texte, le « code des otages » du 28 septembre 1941.",
+      "explication": "Le but est de faire disparaître les personnes sans que leurs proches connaissent leur sort.",
+      "sources": [
+        {
+          "titre": "Mémorial de l'Holocauste (USHMM)",
+          "url": "https://encyclopedia.ushmm.org/narrative/11002"
+        },
+        {
+          "titre": "Ministère des Armées, politique des otages",
+          "url": "https://www.defense.gouv.fr/chemins-memoire/histoire-memoires/ressources-historiques/seconde-guerre-mondiale/traquer-deporter-assassiner-5"
+        }
+      ],
+      "captures": [
+        {
+          "image": "assets/img/corrections/histoire-droit-penal/erreur-26-p35.webp",
+          "page": 35,
+          "largeur": 1297,
+          "hauteur": 357
+        }
+      ]
+    }
+  ],
+  "aVerifier": [
+    {
+      "pages": "6, 7",
+      "sujet": "Le supplice du glaive",
+      "constat": "Les notes parlent de « transpercer, empaler ». Je n'ai pas trouvé de source fiable qui le confirme pour les condamnés romains. Demander s'il s'agit de la décapitation."
+    },
+    {
+      "pages": "7",
+      "sujet": "Le baptême de Clovis",
+      "constat": "496 est la date traditionnelle. La plupart des historiens penchent aujourd'hui pour 498 ou 499. À l'examen, garder la date du professeur.",
+      "sources": [
+        {
+          "titre": "Baptême de Clovis",
+          "url": "https://fr.wikipedia.org/wiki/Bapt%C3%AAme_de_Clovis"
+        }
+      ]
+    },
+    {
+      "pages": "14, 15",
+      "sujet": "L'arrivée de la procédure inquisitoire",
+      "constat": "La page 14 dit « le milieu de la France », la page 15 « le midi ». Le midi est plus logique, mais je n'ai pas trouvé de source qui tranche sur la procédure elle-même."
+    },
+    {
+      "pages": "15",
+      "sujet": "Les ordonnances de Saint Louis sur le duel",
+      "constat": "Le cours donne 1254 et 1258. Larousse rattache l'interdiction du duel à 1258 seulement. D'autres sources parlent de 1260.",
+      "sources": [
+        {
+          "titre": "Larousse, Louis IX",
+          "url": "https://www.larousse.fr/encyclopedie/personnage/wd/130421"
+        }
+      ]
+    },
+    {
+      "pages": "18",
+      "sujet": "L'ânesse d'Aigues-Mortes (1466)",
+      "constat": "Je n'ai pas cherché de source pour cette anecdote : ne pas la citer comme un fait établi sans l'accord du professeur."
+    },
+    {
+      "pages": "19",
+      "sujet": "Le chevalier de La Barre",
+      "constat": "Il est bien condamné à avoir la langue coupée, mais on y aurait renoncé au moment de l'exécution.",
+      "sources": [
+        {
+          "titre": "Chevalier de La Barre",
+          "url": "https://fr.wikipedia.org/wiki/Fran%C3%A7ois-Jean_Lefebvre_de_La_Barre"
+        }
+      ]
+    },
+    {
+      "pages": "20",
+      "sujet": "Les rameurs des galères",
+      "constat": "« 7000 milles rameurs » est une faute : comprendre 7 000. Les chiffres de 32 navires et 7 000 rameurs n'ont pas été vérifiés."
+    },
+    {
+      "pages": "21",
+      "sujet": "La citation de Jean Imbert",
+      "constat": "La formule sur les peines arbitraires est connue, mais je n'ai pas retrouvé le texte exact chez lui."
+    },
+    {
+      "pages": "26",
+      "sujet": "Les 150 incriminations, dont 82 politiques",
+      "constat": "Je n'ai pas trouvé de source pour ce décompte du Code pénal de 1791.",
+      "sources": [
+        {
+          "titre": "Code pénal de 1791, texte",
+          "url": "https://ledroitcriminel.fr/la_legislation_criminelle/anciens_textes/code_penal_25_09_1791.htm"
+        }
+      ]
+    },
+    {
+      "pages": "27",
+      "sujet": "Les 13 000 morts de la mise hors de la loi",
+      "constat": "Ce chiffre n'a pas été vérifié. Les notes emploient elles-mêmes le conditionnel."
+    },
+    {
+      "pages": "35",
+      "sujet": "Marc Ancel et la Défense sociale nouvelle",
+      "constat": "Le centre d'études fondé vers 1945 à Gênes est celui de Filippo Gramatica. Le livre de Marc Ancel, « La Défense sociale nouvelle », date de 1954. Demander quelle date retenir.",
+      "sources": [
+        {
+          "titre": "Société internationale de défense sociale",
+          "url": "https://defensesociale.org/wp-content/uploads/2022/04/FRANCES_La-Societe-Internationale-de-Defense-Sociale-et-pour-une-politique-criminelle-humaniste.pdf"
+        }
+      ]
+    }
+  ],
+  "manques": [
+    {
+      "pages": "6",
+      "sujet": "L'arsenal des peines à Rome",
+      "constat": "La fiche s'arrête à la peine de mort. La page 7 ajoute le feu, le sac, le plomb fondu et les peines d'argent, sans les détailler."
+    },
+    {
+      "pages": "14, 15",
+      "sujet": "La procédure inquisitoire (XIIIe – XVe siècle)",
+      "constat": "Les notes s'interrompent au milieu d'une phrase. La page 15 reprend le sujet : lire les deux ensemble."
+    },
+    {
+      "pages": "28",
+      "sujet": "Les objectifs du Code de brumaire",
+      "constat": "La phrase sur le deuxième objectif est incomplète. Il s'agit d'unifier la procédure et l'organisation des tribunaux."
+    },
+    {
+      "pages": "31",
+      "sujet": "Un plan sans contenu",
+      "constat": "La page ne contient que des titres. Le Code de 1810 est traité page 30, le reste pages 32 et 33."
+    },
+    {
+      "pages": "32",
+      "sujet": "L'avocat pendant l'instruction",
+      "constat": "La loi n'est pas nommée : c'est la loi du 8 décembre 1897, dite loi Constans.",
+      "sources": [
+        {
+          "titre": "Sénat, rapport n° 171 (1987-1988)",
+          "url": "https://www.senat.fr/rap/1987-1988/i1987_1988_0171.pdf"
+        }
+      ]
+    },
+    {
+      "pages": "34",
+      "sujet": "Le délai d'épreuve du sursis",
+      "constat": "Le chiffre manque : « un délai d'épreuve de ( ans ». Il s'agit probablement de cinq ans, à confirmer avec le professeur."
+    }
+  ]
+}

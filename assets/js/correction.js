@@ -69,7 +69,7 @@ function cartePoint(point) {
 // Tris proposés : chaque erreur va dans un seul groupe, les groupes vides sont masqués.
 const parPage = (a, b) => parseInt(a.pages, 10) - parseInt(b.pages, 10);
 const parDate = (a, b) => (a.date ?? '').localeCompare(b.date ?? '');
-const TRIS = {
+const creerTris = ({ themes, epoques }) => ({
   type: {
     titre: "Type d'erreur",
     ordre: parPage,
@@ -84,9 +84,14 @@ const TRIS = {
   theme: {
     titre: 'Thème du cours',
     ordre: parPage,
-    groupes: ['Introduction', 'Police', 'Service public', 'Contrats'].map((theme) => [theme, (e) => e.theme === theme]),
+    groupes: themes.map((theme) => [theme, (e) => e.theme === theme]),
   },
-  date: {
+  // Un cours d'histoire se classe par époque, les autres par date de décision.
+  date: epoques ? {
+    titre: 'Époque',
+    ordre: parPage,
+    groupes: epoques.map((epoque) => [epoque, (e) => e.epoque === epoque]),
+  } : {
     titre: 'Date de la décision',
     ordre: parDate,
     groupes: [
@@ -98,7 +103,7 @@ const TRIS = {
       ['Sans décision datée', (e) => !e.date],
     ],
   },
-};
+});
 
 function volet(titre, cartes, attributs = {}) {
   return creer('details', { class: 'volet', ...attributs },
@@ -106,7 +111,8 @@ function volet(titre, cartes, attributs = {}) {
     creer('ol', { class: 'erreurs' }, cartes));
 }
 
-function sectionErreurs(erreurs) {
+function sectionErreurs({ erreurs, ...classement }) {
+  const tris = creerTris(classement);
   const volets = creer('div', { class: 'volets' });
   const bascule = creer('button', { class: 'bouton', type: 'button', onclick: () => {
     const ouvrir = !toutOuvert();
@@ -114,10 +120,10 @@ function sectionErreurs(erreurs) {
   } });
   const toutOuvert = () => [...volets.children].every((element) => element.open);
   const majBascule = () => { bascule.textContent = toutOuvert() ? 'Tout fermer' : 'Tout ouvrir'; };
-  const boutons = Object.entries(TRIS).map(([cle, tri]) => creer('button', { class: 'tri', type: 'button', onclick: () => trier(cle), 'data-tri': cle }, tri.titre));
+  const boutons = Object.entries(tris).map(([cle, tri]) => creer('button', { class: 'tri', type: 'button', onclick: () => trier(cle), 'data-tri': cle }, tri.titre));
 
   function trier(cle) {
-    const { ordre, groupes } = TRIS[cle];
+    const { ordre, groupes } = tris[cle];
     for (const bouton of boutons) bouton.setAttribute('aria-pressed', bouton.dataset.tri === cle);
     volets.replaceChildren(...groupes
       .map(([titre, filtre]) => [titre, erreurs.filter(filtre).sort(ordre)])
@@ -141,7 +147,8 @@ function section(id, titre, texte, points) {
     creer('div', { class: 'volets' }, volet('Voir la liste', points.map(cartePoint))));
 }
 
-function afficherCorrection(matiere, { erreurs, aVerifier, manques }) {
+function afficherCorrection(matiere, correction) {
+  const { erreurs, aVerifier, manques } = correction;
   document.title = `Correction : ${matiere.titre} – QCM Droit L2`;
   // Les raccourcis du haut ouvrent directement la liste visée.
   const raccourci = (id, texte, classe = 'bouton') => creer('a', { class: classe, href: `#${id}`, onclick: () => {
@@ -150,12 +157,12 @@ function afficherCorrection(matiere, { erreurs, aVerifier, manques }) {
   zone.replaceChildren(
     creer('a', { class: 'retour', href: 'correction.html' }, '← Tous les cours corrigés'),
     creer('h1', {}, `Correction : ${matiere.titre}`),
-    creer('p', { class: 'chapo' }, "Chaque correction a été comparée à une source, en lien sous le point concerné. Toutes les références du cours n'ont pas été contrôlées : l'absence d'un arrêt dans cette page ne garantit pas que sa date soit exacte."),
+    creer('p', { class: 'chapo' }, "Chaque correction a été comparée à une source, en lien sous le point concerné. Tout le cours n'a pas été contrôlé : un point absent de cette page n'est pas forcément exact."),
     creer('div', { class: 'actions' },
       raccourci('erreurs', `${erreurs.length} erreurs corrigées`, 'bouton bouton--violet'),
       raccourci('a-verifier', `${aVerifier.length} points à vérifier`),
       raccourci('manques', `${manques.length} manques`)),
-    sectionErreurs(erreurs),
+    sectionErreurs(correction),
     section('a-verifier', 'À vérifier avec le professeur', "Ces points n'ont pas pu être confirmés. Ce ne sont pas des corrections.", aVerifier),
     section('manques', 'Ce qui manque dans les notes', 'Ce ne sont pas des erreurs, mais des passages incomplets. Un complément est donné quand une source le permet.', manques));
 }

@@ -48,10 +48,10 @@
     "explication": "L'élection des juges, le jury criminel et l'accusateur public élu sont ajoutés en 1790."
   },
   {
-    "q": "Que met en place la loi des 16 et 24 août 1790 en matière pénale ?",
+    "q": "Que mettent en place les lois de 1790 et 1791 en matière pénale ?",
     "bonnes": ["Trois niveaux de juridictions selon la gravité des faits"],
     "pieges": ["Un juge unique compétent pour toutes les infractions", "Une justice d'exception contre les ennemis du peuple", "Deux codes distincts pour le fond et la procédure"],
-    "explication": "Police municipale, police correctionnelle, tribunaux criminels : c'est la base de la distinction contravention, délit, crime."
+    "explication": "La loi des 16 et 24 août 1790 pose les bases, les lois de 1791 complètent. Police municipale, police correctionnelle, tribunaux criminels : c'est la base de la distinction contravention, délit, crime."
   },
   {
     "q": "Où siègent les tribunaux criminels créés en 1790 ?",
@@ -141,7 +141,7 @@
     "q": "Quels sont les objectifs du Code du 3 brumaire an IV (25 octobre 1795) ?",
     "bonnes": ["Sortir de la terreur judiciaire", "Unifier la procédure et l'organisation des tribunaux", "Protéger le nouveau régime"],
     "pieges": ["Rétablir les justices seigneuriales"],
-    "explication": "Préparé par Merlin de Douai, il compte 644 articles et est adopté au début du Directoire."
+    "explication": "Préparé par Merlin de Douai, il compte 646 articles et est adopté au début du Directoire."
   },
   {
     "q": "Quels principes le Code de brumaire an IV consacre-t-il ?",

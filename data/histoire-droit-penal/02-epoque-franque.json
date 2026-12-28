@@ -13,12 +13,12 @@
   },
   {
     "q": "Quel est le tribunal de droit commun à l'époque franque ?",
-    "bonnes": ["Le malhus, tribunal du comte"],
+    "bonnes": ["Le mallus, tribunal du comte"],
     "pieges": ["Le plaid du palais, tribunal du roi", "L'officialité, tribunal de l'évêque", "La Tournelle, chambre du Parlement"],
     "explication": "Le plaid du palais est la juridiction la plus importante, mais pas celle de droit commun : il protège surtout les personnes sous la mainbour du roi et statue en appel."
   },
   {
-    "q": "Pourquoi le malhus se tient-il en plein air, au sommet d'une colline ?",
+    "q": "Pourquoi le mallus se tient-il en plein air, au sommet d'une colline ?",
     "bonnes": ["Pour permettre aux forces surnaturelles d'intervenir au cours du procès"],
     "pieges": ["Pour permettre au plus grand nombre d'habitants d'assister au procès", "Pour protéger les juges d'une éventuelle attaque des clans", "Pour marquer la supériorité du comte sur les hommes libres"],
     "explication": "Le comte (ou son adjoint, le centenier) préside ; les hommes libres, c'est-à-dire les guerriers, acclament la proposition de jugement."
@@ -37,7 +37,7 @@
   },
   {
     "q": "Quelles réformes du tribunal du comte doit-on à Charlemagne ?",
-    "bonnes": ["L'introduction de vrais juristes, dont les rachimbourgs", "Le partage des affaires entre le comte et son adjoint"],
+    "bonnes": ["Le remplacement des rachimbourgs par des juges spécialisés, les échevins", "Le partage des affaires entre le comte et son adjoint"],
     "pieges": ["La suppression du serment de l'accusé", "La création des Parlements"],
     "explication": "Le comte garde les procès les plus importants. Les guerriers ne siègent plus qu'un certain nombre de fois par an."
   },
@@ -57,7 +57,7 @@
     "q": "Quel est le rôle des co-jureurs ?",
     "bonnes": ["Garantir que l'accusé dit la vérité"],
     "pieges": ["Représenter l'accusé lors du duel", "Voter la culpabilité avec le comte", "Payer la composition à sa place"],
-    "explication": "Leur nombre augmente avec la gravité du crime et l'importance de la personne : la reine Frédégonde en aurait réuni 300, avec 3 dignitaires de l'Église."
+    "explication": "Leur nombre augmente avec la gravité du crime et l'importance de la personne : la reine Frédégonde en réunit 300, avec 3 évêques, pour jurer que son fils est bien celui du roi Chilpéric."
   },
   {
     "q": "Quelle sanction Charlemagne prévoit-il en cas de mensonge lors du serment ?",
@@ -90,16 +90,16 @@
     "explication": "Ce tiers va dans les caisses du roi : l'infraction commence à être vue comme une atteinte à la collectivité."
   },
   {
-    "q": "Que devient celui qui ne peut pas payer, selon la « chrenecruda » ?",
-    "bonnes": ["Il est présenté à quatre sessions du tribunal ; celui qui paie pour lui en devient propriétaire"],
-    "pieges": ["Il est emprisonné quatre ans, puis libéré si la victime y consent", "Il est banni du royaume, et ses proches paient à sa place", "Il est immédiatement mis à mort par la famille de la victime"],
-    "explication": "L'insolvable devient ainsi l'esclave de celui qui a payé."
+    "q": "Que prévoit la « chrenecruda » pour celui qui ne peut pas payer ?",
+    "bonnes": ["Ses proches doivent payer pour lui ; sinon, il est présenté à quatre sessions du tribunal"],
+    "pieges": ["Il est emprisonné quatre ans, puis libéré si la victime y consent", "Il est banni du royaume, et ses biens reviennent au comte", "Il est immédiatement mis à mort par la famille de la victime"],
+    "explication": "Si personne ne le rachète après les quatre sessions, il paie de sa vie. Les notes de cours parlent d'esclavage, ce que la loi salique ne prévoit pas (voir Cours correction)."
   },
   {
-    "q": "Que se passe-t-il à la fin du VIIe siècle en matière d'homicide volontaire injustifié ?",
+    "q": "Que se passe-t-il à la fin du VIe siècle en matière d'homicide volontaire injustifié ?",
     "bonnes": ["On introduit la peine de mort"],
     "pieges": ["On double le montant du wergeld", "On généralise le duel judiciaire", "On crée la peine des galères"],
-    "explication": "Il devient scandaleux qu'un meurtrier s'en tire en payant. C'est le retour de la notion romaine d'ordre public."
+    "explication": "C'est le décret de Childebert II (596) : il devient scandaleux qu'un meurtrier s'en tire en payant. C'est le retour de la notion romaine d'ordre public."
   },
   {
     "q": "Quelle gradation Charlemagne prévoit-il pour le voleur ?",

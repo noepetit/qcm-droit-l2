@@ -55,6 +55,7 @@ Avec `"facultatif": true`, un QCM reste accessible mais ne compte ni dans l'avan
 Créer `data/corrections/<matiere>.json` (listes `erreurs`, `aVerifier` et `manques`), puis ajouter
 `"correction": true` à la matière dans `data/matieres.json`. Chaque erreur doit citer une source.
 Pour les tris, elle précise aussi `categorie` (Date, Nom, Juridiction, Faits, Règle), `theme` et `date` (AAAA-MM-JJ).
+Les thèmes sont listés dans `themes`. Un cours d'histoire utilise `epoques` et `epoque` au lieu de `date`.
 
 ## Polices
 

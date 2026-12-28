@@ -30,10 +30,10 @@
     "explication": "Attention au faux ami : la caution est ici une personne, pas une somme d'argent."
   },
   {
-    "q": "Quelle infraction juge le premier jury criminel (quaestio), créé en -149 ?",
+    "q": "Quelle infraction juge le premier jury criminel permanent (quaestio), créé en -149 ?",
     "bonnes": ["La corruption des magistrats"],
     "pieges": ["La haute trahison", "La fraude électorale", "L'homicide volontaire"],
-    "explication": "Les quaestiones sont des tribunaux spécialisés, d'abord temporaires. D'autres jurys suivront : meurtre, lèse-majesté, faux testaments, fraude électorale…"
+    "explication": "Les quaestiones sont des tribunaux spécialisés, d'abord temporaires, puis permanents à partir de -149. D'autres jurys suivront : meurtre, lèse-majesté, faux testaments, fraude électorale…"
   },
   {
     "q": "Dans l'affaire Verrès (-70), quel est le rôle de Cicéron ?",
@@ -45,7 +45,7 @@
     "q": "Que révèle l'affaire de la Bonne Déesse, où Clodius échappe à la condamnation ?",
     "bonnes": ["Les jurys criminels sont trop influençables"],
     "pieges": ["Les accusateurs privés sont trop peu nombreux", "Les peines prévues sont trop sévères", "L'empereur intervient trop souvent dans les procès"],
-    "explication": "Clodius s'en sort grâce à ses relations (Jules César). En réaction, les sanctions sont durcies et les tribunaux deviennent permanents."
+    "explication": "Clodius s'en sort grâce à ses relations (Jules César). En réaction, les sanctions sont durcies."
   },
   {
     "q": "Quelles sanctions menacent l'accusateur coupable de calomnie ?",

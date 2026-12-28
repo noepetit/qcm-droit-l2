@@ -3,6 +3,7 @@
     "id": "histoire-droit-penal",
     "titre": "Histoire du droit pénal",
     "description": "De la justice romaine aux deux conflits mondiaux : un QCM par grande période du cours.",
+    "correction": true,
     "qcm": [
       {
         "id": "01-rome",
