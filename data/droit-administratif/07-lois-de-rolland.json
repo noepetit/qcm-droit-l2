@@ -1,0 +1,182 @@
+[
+  {
+    "q": "Que sont les « lois de Rolland » ?",
+    "bonnes": ["Des principes jurisprudentiels systématisés par un universitaire"],
+    "pieges": ["Trois lois votées sous la IIIe République et jamais abrogées", "Des articles du Code général de la fonction publique", "Des principes inscrits dans la Constitution de 1958"],
+    "explication": "Ce sont des lois au sens matériel seulement, dégagées par la jurisprudence et systématisées par Louis Rolland."
+  },
+  {
+    "q": "Quelles sont les trois lois de Rolland ?",
+    "bonnes": ["La continuité", "La mutabilité", "L'égalité"],
+    "pieges": ["La gratuité", "La neutralité"],
+    "explication": "La neutralité s'y ajoute comme vrai principe. La gratuité, elle, n'est pas un principe général."
+  },
+  {
+    "q": "À quels services publics les lois de Rolland s'appliquent-elles ?",
+    "bonnes": ["À tous, SPA ou SPIC, en gestion publique ou privée"],
+    "pieges": ["Aux seuls SPA", "Aux seuls services gérés par une personne publique", "Aux seuls services obligatoires"],
+    "explication": "C'est le régime commun minimal de tous les services publics."
+  },
+  {
+    "q": "Que garantit la loi de continuité ?",
+    "bonnes": ["Un fonctionnement sans interruption anormale"],
+    "pieges": ["Un fonctionnement 24 heures sur 24", "Le maintien définitif de tout service créé", "L'interdiction totale de la grève"],
+    "explication": "L'interruption est anormale si le service cesse pendant les jours et heures prévus. Seuls certains services sont permanents (pompiers, urgences)."
+  },
+  {
+    "q": "De quoi se plaignait l'administré dans l'arrêt Vincent (CE, 25 juin 1969) ?",
+    "bonnes": ["Des horaires trop réduits d'un bureau de poste"],
+    "pieges": ["De la fermeture anticipée d'un collège", "D'une grève des éboueurs", "De la suppression d'une ligne de tramway municipale"],
+    "explication": "Des horaires trop restrictifs peuvent en théorie porter atteinte à la continuité."
+  },
+  {
+    "q": "Un proviseur ferme son collège trois semaines avant les vacances pour y organiser un examen. Que juge le Conseil d'État (1987, Toucheboeuf) ?",
+    "bonnes": ["C'est une interruption anormale du service"],
+    "pieges": ["C'est une adaptation légale au nom de la mutabilité", "C'est une mesure d'ordre intérieur insusceptible de recours", "C'est une mesure justifiée par l'égalité des candidats"],
+    "explication": "L'usager peut demander l'annulation de la décision, ou une indemnité si elle lui a causé un préjudice."
+  },
+  {
+    "q": "Que décidait l'arrêt Winkell (CE, 7 août 1909) ?",
+    "bonnes": ["La grève des agents publics est une faute pouvant mener à la révocation"],
+    "pieges": ["La grève des agents publics est un droit constitutionnel", "La grève des agents publics est licite si un service minimum est assuré", "La grève des agents publics doit être déclarée au préfet"],
+    "explication": "Avant 1946, la continuité l'emportait totalement sur la grève."
+  },
+  {
+    "q": "Que change le préambule de 1946 pour la grève dans les services publics ?",
+    "bonnes": ["Il faut concilier deux principes de même valeur"],
+    "pieges": ["La grève l'emporte désormais sur la continuité", "La continuité perd sa valeur constitutionnelle", "La grève reste interdite aux agents publics"],
+    "explication": "Confirmé par le Conseil constitutionnel le 25 juillet 1979, à propos de la radio et de la télévision."
+  },
+  {
+    "q": "Selon le préambule de 1946, qui doit encadrer le droit de grève ?",
+    "bonnes": ["Le législateur"],
+    "pieges": ["Le juge administratif", "Les syndicats", "Le président de la République"],
+    "explication": "« Le droit de grève s'exerce dans le cadre des lois qui le réglementent. » Le législateur n'est intervenu que pour certains corps ou services."
+  },
+  {
+    "q": "Dans le silence de la loi, qui peut limiter le droit de grève (Dehaene, CE, Ass., 1950) ?",
+    "bonnes": ["Le gouvernement et, plus largement, le chef de service"],
+    "pieges": ["Personne, tant que la loi est muette", "Le seul Conseil constitutionnel, saisi par le Premier ministre", "L'assemblée générale des agents"],
+    "explication": "L'arrêt visait le gouvernement. La jurisprudence ultérieure l'étend à tout chef de service, par exemple le maire."
+  },
+  {
+    "q": "Les bus d'une ville sont gérés par une société délégataire. Qui peut limiter la grève de ses agents, en principe ?",
+    "bonnes": ["L'autorité publique délégante"],
+    "pieges": ["La société délégataire", "Le conseil de prud'hommes", "Le syndicat majoritaire"],
+    "explication": "Exception rare : la loi a confié à la personne privée la responsabilité même du service, pas seulement sa gestion."
+  },
+  {
+    "q": "Quels objectifs peuvent justifier une limitation du droit de grève ?",
+    "bonnes": ["Éviter un usage abusif de la grève", "Éviter une atteinte à l'ordre public", "Protéger les besoins essentiels du pays"],
+    "pieges": ["Préserver les recettes du service"],
+    "explication": "Les deux premiers viennent de Dehaene, le troisième de l'arrêt Fédération FO énergie et mines (2013)."
+  },
+  {
+    "q": "Quelle mesure de limitation de la grève est proportionnée ?",
+    "bonnes": ["Un service minimum"],
+    "pieges": ["Un service normal, comme sans grève", "L'interdiction générale de la grève", "Le remplacement définitif des grévistes"],
+    "explication": "Faire fonctionner le service comme si de rien n'était prive la grève de tout effet : c'est disproportionné."
+  },
+  {
+    "q": "Le préfet réquisitionne des éboueurs en grève. Quelle est la nature de cette mesure et du contrôle ?",
+    "bonnes": ["Une mesure de police, soumise à un contrôle strict"],
+    "pieges": ["Une mesure de gestion du service, soumise à un contrôle normal", "Une mesure de police, soumise à un contrôle normal", "Une mesure de police judiciaire, soumise au juge pénal"],
+    "explication": "Le préfet n'est pas responsable du service. On applique la logique Benjamin. La limitation prise par le gestionnaire ne subit qu'un contrôle normal."
+  },
+  {
+    "q": "Pourquoi la réquisition des sages-femmes est-elle illégale dans l'ordonnance Aguillon (CE, 9 décembre 2003) ?",
+    "bonnes": ["Elle allait au-delà des seules urgences"],
+    "pieges": ["Le préfet ne peut jamais réquisitionner un soignant", "Les sages-femmes n'ont pas le droit de grève", "La santé n'est pas un motif d'ordre public"],
+    "explication": "Les consultations simples pouvaient attendre : la mesure n'était pas proportionnée."
+  },
+  {
+    "q": "Que permet la loi de mutabilité ?",
+    "bonnes": ["Adapter le service à l'intérêt général, jusqu'à le supprimer"],
+    "pieges": ["Maintenir la réglementation existante au profit des usagers", "Changer de gestionnaire à la demande des usagers", "Refuser toute évolution en cours de contrat"],
+    "explication": "Il n'y a de droit acquis ni au maintien du service (sauf s'il est obligatoire), ni au maintien de ses règles."
+  },
+  {
+    "q": "Le préfet impose au délégataire des tramways de Marseille davantage de rames que prévu au contrat. Est-ce légal (CE, 11 mars 1910) ?",
+    "bonnes": ["Oui, la mutabilité permet une modification unilatérale"],
+    "pieges": ["Oui, car le délégataire avait commis une faute", "Non, car le contrat lie les deux parties", "Non, car seul le juge peut modifier un contrat en cours"],
+    "explication": "Arrêt Compagnie générale française des tramways, dans la lignée de l'arrêt Gaz de Deville-lès-Rouen (1902)."
+  },
+  {
+    "q": "Quel arrêt consacre le principe d'égalité devant le service public ?",
+    "bonnes": ["Société des concerts du Conservatoire (CE, Sect., 9 mars 1951)"],
+    "pieges": ["Compagnie nouvelle du gaz de Deville-lès-Rouen (CE, 1902)", "Demoiselle Jamet (CE, 3 mai 1950)", "Dehaene (CE, Ass., 1950)"],
+    "explication": "L'égalité a deux dimensions : l'accès au service et le traitement au sein du service."
+  },
+  {
+    "q": "Dans quels cas une différence de traitement entre usagers est-elle légale ?",
+    "bonnes": ["La loi l'impose", "Les usagers sont dans une situation différente", "Une nécessité d'intérêt général la commande"],
+    "pieges": ["La majorité des usagers l'approuve"],
+    "explication": "Ce sont les trois cas de l'arrêt Denoyez et Chorques (CE, Sect., 10 mai 1974)."
+  },
+  {
+    "q": "Dans l'arrêt Denoyez et Chorques, quel tarif réduit du bac de l'île de Ré est légal ?",
+    "bonnes": ["Celui des habitants permanents de l'île"],
+    "pieges": ["Celui des habitants de la Charente-Maritime", "Celui des propriétaires de résidences secondaires", "Aucun, car tous les usagers doivent payer le même prix"],
+    "explication": "Les insulaires sont dans une situation différente. Ni la résidence d'agrément ni le fait d'habiter le département ne suffisent."
+  },
+  {
+    "q": "Pourquoi un usager ne peut-il pas demander à bénéficier d'un tarif réduit illégal ?",
+    "bonnes": ["Nul ne peut se prévaloir d'un acte illégal"],
+    "pieges": ["Le juge administratif est incompétent sur les tarifs", "Un tarif ne peut jamais être contesté", "Le délai de recours est toujours dépassé"],
+    "explication": "C'est pourquoi Denoyez et Chorques n'obtiennent pas le tarif des habitants de la Charente-Maritime."
+  },
+  {
+    "q": "Sur quel fondement les tarifs d'une école de musique selon les revenus sont-ils légaux (CE, 1997, Commune de Gennevilliers) ?",
+    "bonnes": ["L'intérêt général : l'accès de tous à la culture"],
+    "pieges": ["La différence de situation entre riches et pauvres", "La loi, qui impose cette modulation", "Le caractère facultatif du service"],
+    "explication": "La différence de revenus existe, mais elle est sans rapport avec l'objet du service : apprendre la musique."
+  },
+  {
+    "q": "Une école municipale de musique coûte 1 000 € par élève et par an. Quel tarif maximal pour les familles aisées ?",
+    "bonnes": ["1 000 €, le coût de revient par usager"],
+    "pieges": ["2 000 €, pour compenser la gratuité des autres", "500 €, la moitié du coût de revient", "Aucun plafond, selon les revenus"],
+    "explication": "Le tarif peut varier, même jusqu'à la gratuité, mais il ne peut pas dépasser le coût de revient par usager."
+  },
+  {
+    "q": "Selon la formule GISTI (CE, Ass., 11 avril 2012), à quelles conditions une différence de traitement est-elle admise ?",
+    "bonnes": ["Elle est en rapport direct avec l'objet de la norme", "Elle n'est pas manifestement disproportionnée"],
+    "pieges": ["Elle est temporaire", "Elle est acceptée par les usagers"],
+    "explication": "La formule vaut pour une différence de situation comme pour un motif d'intérêt général."
+  },
+  {
+    "q": "Un candidat de plus de 40 ans réclame un barème sportif adapté à son âge. Que répond le droit français ?",
+    "bonnes": ["L'égalité permet de le faire, mais ne l'impose pas"],
+    "pieges": ["L'égalité impose de le faire", "L'égalité interdit de le faire", "L'égalité ne s'applique pas aux concours administratifs"],
+    "explication": "C'est la conception formelle de l'égalité : Société Baxter (CE, Ass., 28 mars 1997). L'Allemagne est plus réaliste."
+  },
+  {
+    "q": "Dans quels cas l'égalité peut-elle, en France, imposer un traitement différent ?",
+    "bonnes": ["L'impôt, proportionné aux ressources", "L'application du droit de l'Union européenne"],
+    "pieges": ["L'accès aux concours selon l'âge", "Le tarif des services publics locaux"],
+    "explication": "La jurisprudence de la CEDH va aussi, de façon limitée, dans ce sens."
+  },
+  {
+    "q": "Pourquoi la discrimination positive fondée sur l'origine est-elle impossible en France ?",
+    "bonnes": ["L'article 1er de la Constitution l'interdit"],
+    "pieges": ["Le Conseil d'État la réserve aux entreprises privées", "Une loi de 1905 l'interdit expressément", "Elle n'est admise que pour les fonctionnaires"],
+    "explication": "Il exclut toute distinction d'origine, de race ou de religion. La Constitution a été modifiée pour le sexe (quotas). Pour le reste, on avantage plutôt des territoires, comme les zones d'éducation prioritaire."
+  },
+  {
+    "q": "Des usagers exigent que la ville limite une grève. Que peuvent-ils obtenir ?",
+    "bonnes": ["Rien, l'intervention est une simple faculté"],
+    "pieges": ["Une injonction automatique du juge administratif", "La révocation des grévistes", "Le remboursement de leurs impôts"],
+    "explication": "Arrêt Ville de Paris (1986). Les lois de Rolland donnent surtout des pouvoirs à l'administration."
+  },
+  {
+    "q": "Une préfecture n'accepte les demandes de titre de séjour qu'en ligne. Est-ce légal (CE, Sect., 3 juin 2022, Conseil national des barreaux) ?",
+    "bonnes": ["Non, sauf à prévoir une assistance ou un autre accès"],
+    "pieges": ["Non, toute dématérialisation est interdite", "Oui, la mutabilité permet une dématérialisation totale", "Oui, car les étrangers ne sont pas des usagers"],
+    "explication": "La dématérialisation est possible, mais elle ne doit pas empêcher l'accès normal au service."
+  },
+  {
+    "q": "Quel est l'apport de l'arrêt Fédération des acteurs de la solidarité (CE, Ass., 5 mai 2026) ?",
+    "bonnes": ["L'usager peut exiger la correction des dysfonctionnements graves du service"],
+    "pieges": ["L'usager peut exiger la création d'un nouveau service public près de chez lui", "L'administration peut suspendre un service saturé", "L'administration est dispensée d'assurer la continuité"],
+    "explication": "Les trois lois sont combinées pour créer une obligation : garantir un accès normal. Les dysfonctionnements mineurs ne comptent pas."
+  }
+]

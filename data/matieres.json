@@ -45,8 +45,69 @@
   {
     "id": "droit-administratif",
     "titre": "Droit administratif",
-    "description": "Service public, police administrative, actes de l'administration et responsabilité.",
-    "qcm": []
+    "description": "Police administrative, service public et contrats administratifs : un QCM par grand thème du cours.",
+    "qcm": [
+      {
+        "id": "01-introduction",
+        "titre": "Introduction au droit administratif",
+        "periode": "Introduction",
+        "description": "Sens de l'administration, critères, caractère jurisprudentiel, autonomie et arrêt Blanco."
+      },
+      {
+        "id": "02-police-notion",
+        "titre": "La notion de police administrative",
+        "periode": "Police",
+        "description": "Police administrative ou judiciaire : critère finaliste, autorités et juge compétents."
+      },
+      {
+        "id": "03-police-competences",
+        "titre": "Les compétences de police",
+        "periode": "Police",
+        "description": "Carence, délégation, polices spéciales et concours entre autorités de police."
+      },
+      {
+        "id": "04-police-ordre-public-controle",
+        "titre": "Ordre public et contrôle du juge",
+        "periode": "Police",
+        "description": "Composantes de l'ordre public, triple test, arrêt Benjamin, circonstances exceptionnelles."
+      },
+      {
+        "id": "05-service-public-notion",
+        "titre": "La notion de service public",
+        "periode": "Service public",
+        "description": "Intérêt général, lien organique, Narcy et APREI, distinction SPA et SPIC."
+      },
+      {
+        "id": "06-service-public-regime",
+        "titre": "Usagers, agents, création et gestion",
+        "periode": "Service public",
+        "description": "Juge compétent, statut des agents, liberté du commerce, régie et délégation."
+      },
+      {
+        "id": "07-lois-de-rolland",
+        "titre": "Les lois de Rolland",
+        "periode": "Service public",
+        "description": "Continuité et grève, mutabilité, égalité devant le service public."
+      },
+      {
+        "id": "08-neutralite-laicite",
+        "titre": "Neutralité et laïcité",
+        "periode": "Service public",
+        "description": "Neutralité politique et religieuse, agents, usagers et situations limites."
+      },
+      {
+        "id": "09-contrats-identification",
+        "titre": "Identifier un contrat administratif",
+        "periode": "Contrats",
+        "description": "Critères organique et matériel, clause exorbitante, marchés et concessions."
+      },
+      {
+        "id": "10-contrats-execution",
+        "titre": "L'exécution du contrat administratif",
+        "periode": "Contrats",
+        "description": "Sanction, modification, résiliation, fait du prince et imprévision."
+      }
+    ]
   },
   {
     "id": "droit-des-obligations",

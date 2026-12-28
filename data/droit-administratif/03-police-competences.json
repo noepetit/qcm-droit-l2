@@ -1,0 +1,158 @@
+[
+  {
+    "q": "Que retient l'arrêt Daudignac (CE, 22 juin 1951) ?",
+    "bonnes": ["Une autorité de police ne peut pas créer un régime d'autorisation préalable sans texte"],
+    "pieges": ["Une autorité de police peut toujours soumettre une activité à une autorisation préalable", "Une autorité de police ne peut jamais réglementer une activité commerciale", "Une autorité de police doit consulter les professionnels avant d'agir"],
+    "explication": "L'affaire concernait les photographes de rue. L'autorisation préalable suppose une habilitation expresse par un texte."
+  },
+  {
+    "q": "Pourquoi parle-t-on souvent de compétence liée en matière de police administrative ?",
+    "bonnes": ["L'autorité doit agir, et sa carence peut être sanctionnée"],
+    "pieges": ["L'autorité doit obtenir l'accord du juge avant d'agir", "L'autorité agit seulement si elle le souhaite", "L'autorité est liée par l'avis du conseil municipal"],
+    "explication": "Compétence discrétionnaire = on agit si on veut. Compétence liée = obligation d'agir."
+  },
+  {
+    "q": "Quelles sont les deux sanctions possibles d'une carence de police administrative ?",
+    "bonnes": ["La condamnation à des dommages et intérêts", "L'annulation du refus d'agir"],
+    "pieges": ["La révocation automatique du maire", "Le transfert définitif de la compétence au juge"],
+    "explication": "La première répare un préjudice (rue Dejean). La seconde passe par un recours pour excès de pouvoir (Doublet)."
+  },
+  {
+    "q": "Que décide le Conseil d'État dans l'affaire de la rue Dejean (CE, 9 novembre 2018) ?",
+    "bonnes": ["L'État et la Ville de Paris indemnisent les riverains pour carence"],
+    "pieges": ["Les riverains sont déboutés, car la police est discrétionnaire", "Le refus d'agir du préfet est annulé pour péril grave", "La Ville de Paris est seule condamnée, l'État étant hors de cause"],
+    "explication": "Contrefaçon et trafics troublaient l'ordre public. La carence caractérisée a coûté 15 000 euros."
+  },
+  {
+    "q": "Pourquoi l'annulation du refus d'agir (CE, 23 octobre 1959, Doublet) est-elle plus efficace qu'une indemnisation ?",
+    "bonnes": ["Elle oblige concrètement l'autorité à agir"],
+    "pieges": ["Elle donne une somme d'argent plus élevée", "Elle entraîne la démission du maire", "Elle ne demande aucune condition particulière"],
+    "explication": "Le requérant obtient un changement réel de situation. Mais cette voie est soumise à une condition stricte."
+  },
+  {
+    "q": "À quelle condition la jurisprudence Doublet permet-elle d'annuler le refus d'agir ?",
+    "bonnes": ["Un péril grave pour l'ordre public"],
+    "pieges": ["Une faute lourde commise personnellement par le maire", "Un préjudice financier subi par le requérant", "Une pétition signée par la majorité des habitants"],
+    "explication": "Le péril doit résulter d'une situation particulièrement dangereuse. Certaines juridictions du fond l'appliquent toutefois plus souplement, même face à des périls seulement récurrents."
+  },
+  {
+    "q": "Des habitants demandent au maire de faire cesser les nuisances d'un camping. Le maire ne répond pas. Que peuvent-ils attaquer ?",
+    "bonnes": ["La décision implicite de refus née de son silence"],
+    "pieges": ["Rien, car il n'existe aucune décision écrite", "La décision implicite d'acceptation née de son silence", "Uniquement l'autorisation d'ouverture du camping"],
+    "explication": "C'est la situation de l'arrêt Doublet : le silence vaut ici refus et peut faire l'objet d'un recours pour excès de pouvoir."
+  },
+  {
+    "q": "Quel principe pose l'arrêt Ville de Castelnaudary (CE, 17 juin 1932) ?",
+    "bonnes": ["Le pouvoir de police administrative ne peut être délégué à une personne privée"],
+    "pieges": ["Le maire ne peut recruter des gardes champêtres sans l'accord du préfet", "La police rurale relève exclusivement du préfet", "La gestion d'un service public ne peut être confiée à une personne privée"],
+    "explication": "Le maire voulait faire des économies en confiant la police rurale à un groupement privé. La gestion d'un service public, elle, peut être déléguée."
+  },
+  {
+    "q": "Pourquoi le contrôle des bagages en soute peut-il être confié à des sociétés privées ?",
+    "bonnes": ["C'est une tâche matérielle détachable du cœur du pouvoir de police", "Les agents privés n'ont pas de pouvoir de sanction"],
+    "pieges": ["Ce contrôle ne poursuit aucun but de police administrative", "Les aéroports ne sont soumis à aucune règle de police"],
+    "explication": "Le but est bien préventif (éviter les attentats). Mais seules des tâches matérielles détachables peuvent être déléguées, dans un lieu où les personnes ont choisi de se trouver."
+  },
+  {
+    "q": "Une commune confie à une société privée la surveillance de la voie publique. Est-ce légal ?",
+    "bonnes": ["Non, cette tâche est au cœur de la police administrative"],
+    "pieges": ["Non, car seul l'État peut surveiller la voie publique", "Oui, car il ne s'agit que d'une tâche matérielle", "Oui, si la société est choisie après mise en concurrence"],
+    "explication": "Même matérielle, une tâche ne se délègue pas lorsqu'elle est au cœur de la police administrative."
+  },
+  {
+    "q": "Quel rang l'interdiction de déléguer la force publique à une personne privée a-t-elle reçu ?",
+    "bonnes": ["Principe inhérent à l'identité constitutionnelle de la France"],
+    "pieges": ["Principe général du droit de l'Union européenne", "Simple usage administratif sans valeur juridique", "Règle législative posée par le Code de la sécurité intérieure"],
+    "explication": "Références du cours : « 40 millions d'automobilistes » (2019) et Société Air France (15 octobre 2021). C'est le seul principe reconnu dans cette catégorie."
+  },
+  {
+    "q": "Quel élément distingue toujours une police spéciale de la police générale ?",
+    "bonnes": ["Un champ d'application plus restreint"],
+    "pieges": ["Une autorité compétente différente", "Un but étranger à l'ordre public", "Une procédure d'exécution forcée"],
+    "explication": "Elle vise certaines personnes, activités, situations ou certains lieux. L'autorité, le but et la procédure ne diffèrent que parfois."
+  },
+  {
+    "q": "Sur quoi les polices administratives spéciales reposent-elles toujours ?",
+    "bonnes": ["Des textes particuliers"],
+    "pieges": ["Un arrêté municipal", "La seule jurisprudence", "Un accord avec les personnes concernées"],
+    "explication": "Ce n'est pas forcément le cas de la police générale."
+  },
+  {
+    "q": "Pourquoi le législateur crée-t-il des polices spéciales ?",
+    "bonnes": ["Pour donner des pouvoirs à des autorités sans police générale", "Pour poursuivre des buts étrangers à la police générale", "Pour prévoir une procédure particulière"],
+    "pieges": ["Pour soustraire ces mesures au contrôle du juge"],
+    "explication": "Autorités, buts et procédures sont les trois éléments potentiellement distinctifs."
+  },
+  {
+    "q": "Quelles autorités disposent bien de la police spéciale indiquée ?",
+    "bonnes": ["Le président d'université, sur son campus", "Le ministre de la Culture, pour le cinéma"],
+    "pieges": ["Le ministre de l'Intérieur, pour les manifestations", "Le recteur, pour la publicité extérieure"],
+    "explication": "Le ministre de l'Intérieur a de nombreuses polices spéciales, mais pas celle des manifestations."
+  },
+  {
+    "q": "Le ministre de l'Intérieur peut-il interdire lui-même des manifestations par circulaire (CE, 18 octobre 2023, Comité Action Palestine) ?",
+    "bonnes": ["Non, il ne peut qu'adresser des instructions générales aux préfets"],
+    "pieges": ["Non, il ne peut intervenir d'aucune façon auprès des préfets", "Oui, si les manifestations concernent un conflit étranger", "Oui, car il est l'autorité nationale de police générale"],
+    "explication": "Les préfets doivent apprécier au cas par cas. Même solution pour les manifestations d'ultra-droite (Institut Iliade, 2024)."
+  },
+  {
+    "q": "Un maire veut interdire une enseigne qu'il juge laide. Sur quel fondement l'esthétique peut-elle être protégée ?",
+    "bonnes": ["La police spéciale de la publicité extérieure et des enseignes"],
+    "pieges": ["La police générale, au titre de la tranquillité publique", "La police générale, au titre de la salubrité publique", "Aucun fondement, l'esthétique n'étant jamais protégée"],
+    "explication": "La police générale ne protège pas l'esthétique (arrêt Loubat), mais une police spéciale peut poursuivre ce but."
+  },
+  {
+    "q": "Quel but poursuit la police de l'accès aux espaces protégés, créée par la loi du 22 août 2021 ?",
+    "bonnes": ["Protéger les espaces naturels et les espèces"],
+    "pieges": ["Assurer la sécurité physique des randonneurs", "Prévenir les troubles de voisinage", "Financer les parcs nationaux"],
+    "explication": "C'est l'exemple d'une police spéciale dont le but dépasse l'ordre public général. Un arrêté motivé peut réglementer ou interdire l'accès."
+  },
+  {
+    "q": "Quelles particularités de procédure peut-on trouver dans des polices spéciales ?",
+    "bonnes": ["Une procédure contradictoire avant un arrêté de péril ordinaire", "L'exécution d'office des mesures d'urgence sanitaire", "Une déclaration préalable pour les manifestations"],
+    "pieges": ["L'absence de toute sanction en cas de violation"],
+    "explication": "Les sanctions peuvent au contraire être plus sévères, comme pour l'état d'urgence sanitaire."
+  },
+  {
+    "q": "Quand une manifestation sur la voie publique doit-elle être déclarée, selon le cours ?",
+    "bonnes": ["Au moins 3 jours avant"],
+    "pieges": ["Au moins 24 heures avant", "Au moins 15 jours avant", "Le jour même"],
+    "explication": "Il s'agit d'une déclaration, pas d'une autorisation. Elle se fait auprès du maire ou du préfet selon que la police est étatisée ou non."
+  },
+  {
+    "q": "Le Premier ministre a pris une mesure de police générale. Que peut faire un maire dans sa commune ?",
+    "bonnes": ["L'aggraver si des circonstances locales le justifient"],
+    "pieges": ["L'alléger si des circonstances locales le justifient", "L'aggraver ou l'alléger librement", "Rien, car la mesure nationale exclut toute intervention"],
+    "explication": "Le maire peut durcir, jamais assouplir."
+  },
+  {
+    "q": "Une activité est interdite la nuit au niveau national. Quel arrêté municipal est envisageable ?",
+    "bonnes": ["Interdire aussi l'activité le jour, vu la situation locale"],
+    "pieges": ["Autoriser l'activité la nuit pendant la saison touristique", "Réduire l'interdiction aux seuls week-ends", "Dispenser les habitants de la commune"],
+    "explication": "Seule la première mesure renforce la règle nationale. Les autres l'allègent."
+  },
+  {
+    "q": "Quel est, en principe, l'effet d'une police spéciale sur la police générale du maire ?",
+    "bonnes": ["Elle peut exclure l'intervention du maire dans ce domaine"],
+    "pieges": ["Elle oblige le maire à intervenir avant toute autre autorité", "Elle transfère au maire la police spéciale", "Elle n'a aucun effet sur les pouvoirs du maire"],
+    "explication": "Exemple du cours : la police des cours d'eau."
+  },
+  {
+    "q": "Malgré une police spéciale exclusive, dans quel cas le maire peut-il intervenir ?",
+    "bonnes": ["En cas de péril grave et imminent"],
+    "pieges": ["En cas de désaccord avec le préfet", "En cas de demande du conseil municipal", "En cas de coût excessif de la mesure"],
+    "explication": "L'urgence et la gravité justifient que le maire reprenne la main au titre de sa police générale."
+  },
+  {
+    "q": "Hors péril grave et imminent, à quelles conditions cumulatives le maire peut-il agir malgré une police spéciale ?",
+    "bonnes": ["La mesure renforce celle de la police spéciale", "Des circonstances locales particulières la justifient"],
+    "pieges": ["Le préfet a donné son accord écrit", "La mesure est moins stricte que celle de la police spéciale"],
+    "explication": "C'est la logique de l'arrêt Société Les Films Lutetia."
+  },
+  {
+    "q": "Quel est l'enjeu de l'arrêt Société Les Films Lutetia (CE, Sect., 18 décembre 1959) en matière de concours de polices ?",
+    "bonnes": ["Un maire peut interdire localement un film ayant un visa national"],
+    "pieges": ["Un maire peut autoriser un film privé de visa national", "Un visa national interdit toute intervention du maire sur ce film", "Un maire délivre lui-même le visa d'exploitation"],
+    "explication": "L'interdiction locale durcit la police spéciale du cinéma et doit être justifiée par des circonstances locales."
+  }
+]

@@ -1,0 +1,164 @@
+[
+  {
+    "q": "Que pense le cours de la gratuité comme principe du service public ?",
+    "bonnes": ["Ce n'est pas un vrai principe général"],
+    "pieges": ["C'est la quatrième loi de Rolland", "C'est un principe constitutionnel applicable à tous les services", "C'est un principe réservé aux SPIC"],
+    "explication": "Deux candidats s'ajoutent aux lois de Rolland : la neutralité est un vrai principe, la gratuité un faux."
+  },
+  {
+    "q": "Que signifie la neutralité du service public ?",
+    "bonnes": ["Le service ne peut être associé à une opinion"],
+    "pieges": ["Le service ne peut traiter différemment deux usagers", "Le service ne peut conclure de contrat avec une entreprise", "Le service ne peut être critiqué par ses usagers"],
+    "explication": "Opinion politique, philosophique ou religieuse. Référence générale : Demoiselle Jamet (CE, 3 mai 1950)."
+  },
+  {
+    "q": "De quel principe la neutralité est-elle le corollaire ?",
+    "bonnes": ["L'égalité"],
+    "pieges": ["La continuité", "La mutabilité", "La gratuité"],
+    "explication": "L'usager ne doit pas pouvoir craindre, même à tort, d'être moins bien traité à cause de ses opinions."
+  },
+  {
+    "q": "Une université donne le nom d'une entreprise à un amphithéâtre. Est-ce contraire à la neutralité ?",
+    "bonnes": ["Non, il n'existe pas de principe général de neutralité commerciale"],
+    "pieges": ["Non, si l'entreprise appartient à l'État", "Oui, la neutralité interdit toute référence à une marque commerciale", "Oui, sauf accord du Conseil d'État"],
+    "explication": "Le naming et le sponsoring sont possibles. La neutralité commerciale n'existe que si un texte la prévoit, comme dans l'enseignement primaire et secondaire."
+  },
+  {
+    "q": "Quels affichages sur une mairie sont contraires à la neutralité ?",
+    "bonnes": ["Un drapeau indépendantiste", "Un drapeau palestinien"],
+    "pieges": ["Un drapeau LGBT lors des Gay Games", "Une plaque rédigée en écriture inclusive"],
+    "explication": "Commune de Sainte-Anne (2005) et La Courneuve (2025) sanctionnent des opinions politiques. Les deux autres cas n'ont pas été jugés contraires à la neutralité."
+  },
+  {
+    "q": "Pourquoi le drapeau LGBT sur l'hôtel de ville de Paris a-t-il été admis ?",
+    "bonnes": ["Il rappelle des principes de la République"],
+    "pieges": ["Il était affiché par une association et non par la ville", "Il n'est visible que des agents de la ville", "Il fait l'objet d'une autorisation légale expresse"],
+    "explication": "Pour le juge, ce n'est pas une opinion politique : il renvoie à la non-discrimination, même si le sujet divise politiquement."
+  },
+  {
+    "q": "Un maire hisse le drapeau palestinien pour marquer une solidarité humanitaire. Cet argument suffit-il ?",
+    "bonnes": ["Non, le drapeau reste un message politique dans ce contexte"],
+    "pieges": ["Non, car seul le préfet peut hisser un drapeau étranger", "Oui, la solidarité humanitaire n'est pas politique", "Oui, depuis la reconnaissance de l'État de Palestine"],
+    "explication": "Les deux arguments, humanitaire et diplomatique, ont été écartés."
+  },
+  {
+    "q": "Comment définir juridiquement la laïcité ?",
+    "bonnes": ["La neutralité religieuse de l'État et de ceux qui agissent en son nom"],
+    "pieges": ["L'interdiction de toute expression religieuse dans l'espace public", "L'obligation pour chacun d'être sans religion", "L'égalité de financement de toutes les religions"],
+    "explication": "C'est la conception de la loi de 1905 : séparation du politique et du religieux."
+  },
+  {
+    "q": "Où le principe de laïcité est-il affirmé dans la Constitution ?",
+    "bonnes": ["À l'article 1er"],
+    "pieges": ["À l'article 66", "À l'article 16", "À l'article 34"],
+    "explication": "La neutralité religieuse des services publics en est une déclinaison."
+  },
+  {
+    "q": "Pourquoi l'État n'a-t-il pas, en principe, à subventionner les religions ?",
+    "bonnes": ["L'État est séparé du religieux"],
+    "pieges": ["La loi de mutabilité s'y oppose", "Les finances publiques ne le permettent pas", "La CEDH l'interdit à tous les États"],
+    "explication": "Les règles techniques de la laïcité découlent toutes de cette séparation."
+  },
+  {
+    "q": "Qui est tenu à la neutralité religieuse ?",
+    "bonnes": ["Les bâtiments publics", "Les agents du service public"],
+    "pieges": ["Les usagers du service public", "Les passants dans l'espace public"],
+    "explication": "Seuls sont concernés ceux qui incarnent ou représentent le service. L'usager n'incarne que lui-même."
+  },
+  {
+    "q": "Une étudiante assiste voilée à un cours en amphithéâtre. Que dit le droit actuel ?",
+    "bonnes": ["Elle est libre de le faire, car elle est usager"],
+    "pieges": ["C'est interdit par la loi du 15 mars 2004", "C'est interdit au nom de la laïcité de l'État", "C'est soumis à l'autorisation du président"],
+    "explication": "La loi de 2004 vise les écoles, collèges et lycées publics, pas l'université. La liberté peut toutefois être limitée en cas de trouble au service."
+  },
+  {
+    "q": "Que répond l'avis Mlle Marteau (CE, 3 mai 2000) à une surveillante contractuelle portant un voile ?",
+    "bonnes": ["La neutralité s'impose à tous les agents"],
+    "pieges": ["La neutralité ne s'impose qu'aux fonctionnaires", "La neutralité ne s'impose qu'aux enseignants", "La neutralité ne s'impose qu'en présence des élèves"],
+    "explication": "Peu importent les fonctions, le statut ou le service. Elle soutenait en vain n'être ni fonctionnaire ni enseignante."
+  },
+  {
+    "q": "Un salarié d'une entreprise privée conduit un bus au titre d'une délégation de service public. Est-il soumis à la neutralité ?",
+    "bonnes": ["Oui, la loi du 24 août 2021 le prévoit expressément"],
+    "pieges": ["Oui, mais seulement si le service est un SPA", "Non, car son contrat est de droit privé", "Non, car il ne dépend pas d'une personne publique"],
+    "explication": "Peu importe la nature du service et son mode de gestion. La jurisprudence le disait déjà avant la loi."
+  },
+  {
+    "q": "Quelle est la position de la CEDH sur la neutralité imposée aux agents ?",
+    "bonnes": ["C'est une atteinte à la liberté de religion, mais elle est justifiée"],
+    "pieges": ["C'est une atteinte injustifiée à la liberté de religion", "Ce n'est pas une atteinte à la liberté de religion, faute de contrainte", "Elle refuse de se prononcer sur ce sujet"],
+    "explication": "Elle a aussi admis l'interdiction des signes religieux pour les élèves des établissements publics."
+  },
+  {
+    "q": "Une mère voilée accompagne une sortie scolaire. Comment la jurisprudence administrative tranche-t-elle, en général ?",
+    "bonnes": ["La neutralité ne s'applique pas à elle"],
+    "pieges": ["La neutralité s'applique, car elle devient agent public", "La neutralité s'applique, car elle est usager", "La loi du 15 mars 2004 lui interdit le voile"],
+    "explication": "C'est une zone grise : ni usager, ni agent classique. Elle est bénévole et ne représente pas l'État."
+  },
+  {
+    "q": "Quelle nuance les juridictions du fond apportent-elles pour les parents accompagnateurs ?",
+    "bonnes": ["La neutralité s'applique aux activités à l'intérieur de l'établissement"],
+    "pieges": ["La neutralité s'applique aux sorties scolaires de plus d'une journée", "La neutralité s'applique aux parents élus", "La neutralité s'applique si un élève se plaint"],
+    "explication": "En dehors de l'établissement, la tendance reste l'inapplication."
+  },
+  {
+    "q": "Pourquoi les joueuses de l'équipe de France sont-elles assimilées à des agents (Alliance citoyenne) ?",
+    "bonnes": ["Elles sont perçues comme incarnant la France"],
+    "pieges": ["Elles sont salariées de la fédération", "Elles sont fonctionnaires pendant la compétition", "Elles sont usagers du service public du sport"],
+    "explication": "Elles n'ont ni contrat ni rémunération de la fédération : elles sont mises à disposition par leur club. C'est la perception du public qui compte."
+  },
+  {
+    "q": "Un sélectionneur salarié de la FFF est-il soumis à la neutralité ?",
+    "bonnes": ["Oui, car la FFF est délégataire d'un service public"],
+    "pieges": ["Oui, car il est fonctionnaire", "Non, car la FFF est une association", "Non, car il ne joue pas lui-même sur le terrain"],
+    "explication": "Les agents d'un délégataire sont des agents du service public."
+  },
+  {
+    "q": "Un hôpital demande à un stagiaire de tailler sa barbe au nom de la laïcité. Que juge le Conseil d'État (12 février 2020) ?",
+    "bonnes": ["La barbe n'est pas en soi un signe religieux"],
+    "pieges": ["La barbe est toujours un signe religieux", "Un stagiaire n'est pas soumis à la neutralité", "L'hôpital peut imposer toute règle d'apparence"],
+    "explication": "Elle pourrait le devenir dans des circonstances particulières, par exemple si l'agent en revendique le sens religieux."
+  },
+  {
+    "q": "Quelle est la différence entre obligation de neutralité et devoir de réserve ?",
+    "bonnes": ["La neutralité vaut pendant les fonctions, la réserve en dehors"],
+    "pieges": ["La neutralité vaut en dehors des fonctions, la réserve pendant", "La neutralité vise les agents, la réserve vise les usagers", "La neutralité est religieuse, la réserve est politique"],
+    "explication": "Avec le devoir de réserve, l'agent peut s'exprimer, mais avec mesure (arrêt CNESUP-FSU)."
+  },
+  {
+    "q": "Que prévoit la loi du 15 mars 2004 ?",
+    "bonnes": ["L'interdiction des signes religieux pour les élèves du public"],
+    "pieges": ["L'interdiction des signes religieux pour tous les usagers", "L'interdiction des signes religieux pour les étudiants", "L'interdiction des signes religieux dans la rue"],
+    "explication": "C'est une exception légale à la liberté des usagers."
+  },
+  {
+    "q": "En dehors de la loi de 2004, pour quels motifs peut-on limiter la liberté religieuse des usagers ?",
+    "bonnes": ["Protéger les droits et libertés d'autrui", "Assurer le bon fonctionnement du service"],
+    "pieges": ["Respecter les convictions des agents", "Garantir l'uniformité des tenues"],
+    "explication": "Exemples : propagande religieuse, ou risque d'affrontements lors de compétitions sportives."
+  },
+  {
+    "q": "Pourquoi l'interdiction du voile a-t-elle été admise pour des footballeuses en compétition ?",
+    "bonnes": ["Pour assurer le bon déroulement des matchs"],
+    "pieges": ["Parce que les clubs sont des personnes publiques", "Parce que toute joueuse amateur est un agent public", "Parce que la loi de 2004 vise le sport"],
+    "explication": "Le Conseil d'État retient le risque de confrontations sans lien avec le sport."
+  },
+  {
+    "q": "Un élève demande à s'absenter pour une fête religieuse. Que dit l'arrêt Consistoire central (CE, 14 avril 1995) ?",
+    "bonnes": ["Le service peut l'accepter si son bon déroulement n'en souffre pas"],
+    "pieges": ["Le service doit toujours l'accepter", "Le service doit toujours le refuser", "Le service doit consulter les autorités religieuses avant de répondre"],
+    "explication": "Tenir compte de la religion des usagers est une faculté, pas une obligation."
+  },
+  {
+    "q": "Une commune sans moyens suffisants supprime les menus de substitution à la cantine. Est-ce possible, selon le cours ?",
+    "bonnes": ["Oui, l'intérêt général peut mettre fin à un traitement différencié"],
+    "pieges": ["Oui, car ces menus sont interdits par la laïcité", "Non, ces menus sont un droit pour les usagers", "Non, une fois créés, ces menus ne peuvent plus être supprimés"],
+    "explication": "Il n'y a pas de droit à un traitement différencié selon la religion. Le cours note toutefois qu'un retour en arrière est délicat."
+  },
+  {
+    "q": "Pourquoi l'autorisation du burkini dans les piscines de Grenoble a-t-elle été jugée illégale ?",
+    "bonnes": ["Elle créait une rupture d'égalité entre usagers"],
+    "pieges": ["Elle violait la neutralité imposée aux usagers", "Elle relevait de la compétence du préfet", "Elle violait la loi du 15 mars 2004"],
+    "explication": "La dérogation profitait à certaines tenues seulement. À ne pas confondre avec les arrêtés de 2016, qui interdisaient le burkini sur les plages."
+  }
+]

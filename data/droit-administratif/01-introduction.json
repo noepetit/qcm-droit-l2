@@ -1,0 +1,158 @@
+[
+  {
+    "q": "Que désigne l'administration au sens organique ?",
+    "bonnes": ["Les organes des personnes publiques qui exercent des activités administratives"],
+    "pieges": ["L'activité qui vise à satisfaire l'intérêt général, quel que soit son auteur", "L'ensemble des règles spéciales appliquées par le juge administratif", "Toute personne, publique ou privée, chargée d'une mission de service public"],
+    "explication": "Organique = les organes (préfecture, université, hôpital). Matériel = l'activité, la fonction administrative."
+  },
+  {
+    "q": "Comment définit-on la fonction administrative, c'est-à-dire l'administration au sens matériel ?",
+    "bonnes": ["De manière négative : elle n'est ni juridictionnelle, ni gouvernementale, ni législative"],
+    "pieges": ["De manière positive : elle regroupe les missions listées par la Constitution", "De manière organique : elle regroupe tout ce que font les personnes publiques", "De manière contentieuse : elle regroupe tout ce que juge le Conseil d'État"],
+    "explication": "Elle englobe le reste des actions de l'État : gérer les affaires courantes, exécuter les lois, satisfaire l'intérêt général."
+  },
+  {
+    "q": "Pourquoi la Fédération française de football illustre-t-elle le décalage entre les deux sens de l'administration ?",
+    "bonnes": ["C'est une association, donc une personne privée", "L'État lui a délégué une mission de service public"],
+    "pieges": ["C'est un établissement public rattaché au ministère", "Ses activités sont purement commerciales"],
+    "explication": "Elle est hors de l'administration au sens organique, mais son activité est matériellement administrative."
+  },
+  {
+    "q": "Quel est le lien entre droit de l'administration et droit administratif ?",
+    "bonnes": ["Le droit administratif n'est qu'une partie du droit de l'administration"],
+    "pieges": ["Le droit de l'administration n'est qu'une partie du droit administratif", "Les deux expressions sont synonymes", "Les deux ensembles n'ont aucune règle en commun"],
+    "explication": "Le droit de l'administration comprend aussi le droit privé quand il s'applique à l'administration. Le droit administratif strict ne contient que les règles spéciales, exorbitantes du droit commun."
+  },
+  {
+    "q": "Vrai ou faux : l'administration est toujours soumise au droit administratif.",
+    "bonnes": ["Faux"],
+    "pieges": ["Vrai"],
+    "explication": "Elle est parfois soumise au droit privé, qui est le droit « de fond ». Le droit administratif est un régime dérogatoire, applicable sous conditions."
+  },
+  {
+    "q": "Cas pratique : un étudiant conteste son exclusion de l'université, un abonné conteste sa facture d'EDF. Quels juges saisir, selon les exemples du cours ?",
+    "bonnes": ["Le juge administratif pour l'étudiant, le juge judiciaire pour l'abonné"],
+    "pieges": ["Le juge judiciaire pour l'étudiant, le juge administratif pour l'abonné", "Le juge administratif dans les deux cas, car il s'agit de services publics", "Le juge judiciaire dans les deux cas, car ce sont des usagers"],
+    "explication": "L'université est un SPA (droit administratif). EDF est l'exemple du SPIC : ses rapports avec les usagers relèvent du droit privé."
+  },
+  {
+    "q": "Quel critère le doyen Hauriou propose-t-il pour délimiter le droit administratif ?",
+    "bonnes": ["La puissance publique"],
+    "pieges": ["Le service public", "L'intérêt financier de l'État", "La personnalité morale de droit public"],
+    "explication": "Pour Hauriou, le droit administratif s'applique quand l'administration use de prérogatives exorbitantes. Le critère du service public est celui de l'école de Duguit."
+  },
+  {
+    "q": "Une université achète des ordinateurs à un fournisseur. En quoi cet exemple met-il en échec le critère d'Hauriou ?",
+    "bonnes": ["Elle n'use d'aucune puissance publique, et pourtant ce marché public relève du droit administratif"],
+    "pieges": ["Elle use de la puissance publique, et pourtant ce contrat relève du droit privé", "Elle n'exerce aucun service public, et pourtant le juge administratif est incompétent", "Elle agit comme un particulier, donc le contrat est jugé par le juge judiciaire"],
+    "explication": "C'est un achat ordinaire, mais la loi et la jurisprudence rattachent les marchés publics au droit administratif."
+  },
+  {
+    "q": "En quoi l'arrêt Société commerciale de l'Ouest africain (1921) met-il en échec le critère du service public ?",
+    "bonnes": ["Il admet que des services publics soient soumis au droit privé"],
+    "pieges": ["Il juge que les services publics n'existent qu'en droit privé", "Il réserve la notion de service public aux seules activités régaliennes", "Il soumet tous les services publics au juge administratif"],
+    "explication": "Il est à l'origine des SPIC. « Être un service public » ne suffit donc pas à entraîner l'application du droit administratif."
+  },
+  {
+    "q": "Quel bilan tire-t-on de la recherche d'un critère unique du droit administratif ?",
+    "bonnes": ["Aucun critère unique ne permet de le délimiter à coup sûr"],
+    "pieges": ["Le critère de la puissance publique s'est finalement imposé", "Le critère du service public s'est finalement imposé", "Le législateur a fixé ce critère dans un code"],
+    "explication": "Puissance publique et service public sont tous deux pris en défaut, par les marchés publics pour l'un et les SPIC pour l'autre."
+  },
+  {
+    "q": "Pourquoi dit-on que le droit administratif est fondamentalement inégalitaire ?",
+    "bonnes": ["L'administration peut imposer sa volonté pour faire prévaloir l'intérêt général"],
+    "pieges": ["Il traite différemment les usagers selon leurs revenus", "Il interdit aux particuliers de contester les décisions de l'administration", "Il accorde plus de droits aux personnes privées qu'aux personnes publiques"],
+    "explication": "Selon Jean Rivero, l'égalité est le postulat du droit civil, alors que l'administration, gardienne de l'intérêt général, doit pouvoir la briser. L'exemple type est l'expropriation."
+  },
+  {
+    "q": "Que désignent les « sujétions » de l'administration ?",
+    "bonnes": ["Des contraintes que n'ont pas les particuliers"],
+    "pieges": ["Des pouvoirs de contrainte qu'elle exerce sur les administrés", "Des impôts dont seules les personnes publiques sont redevables", "Des ordres que le préfet adresse aux maires"],
+    "explication": "Les sujétions compensent les prérogatives. C'est ce qui évite au droit administratif d'être un droit de purs privilèges."
+  },
+  {
+    "q": "Lesquelles de ces situations illustrent une sujétion de l'administration ?",
+    "bonnes": ["Devoir mettre en concurrence ses fournisseurs", "Devoir respecter une procédure stricte avant d'imposer une décision"],
+    "pieges": ["Pouvoir exproprier un propriétaire", "Pouvoir décider sans le consentement de l'administré"],
+    "explication": "Exproprier et décider unilatéralement sont des prérogatives. Pour Rivero, les dérogations au droit commun jouent dans les deux sens : pouvoirs spécifiques et obligations plus lourdes."
+  },
+  {
+    "q": "En quoi le caractère jurisprudentiel est-il propre au droit administratif ?",
+    "bonnes": ["La jurisprudence en est historiquement la source principale et fondatrice"],
+    "pieges": ["La jurisprudence y est une source, ce qui n'est pas le cas en droit civil", "La loi n'y a jamais joué aucun rôle", "Le juge y est lié par ses propres précédents"],
+    "explication": "Dire que « la jurisprudence est une source » serait banal. Ici, le Conseil d'État a créé la matière, alors que le droit civil a été fondé par la loi (Code civil de 1804)."
+  },
+  {
+    "q": "Pourquoi le juge a-t-il dû construire lui-même le droit administratif au XIXe siècle ?",
+    "bonnes": ["Il n'existait pas de codification législative organisée"],
+    "pieges": ["La Constitution lui confiait le pouvoir législatif", "Le Code civil le chargeait expressément de cette tâche", "Le Parlement avait abrogé les textes existants"],
+    "explication": "Faute de textes, le juge a inventé des solutions au fil des affaires."
+  },
+  {
+    "q": "Que change la codification récente du droit administratif ?",
+    "bonnes": ["Surtout la forme : les codes reprennent des solutions dégagées par le juge"],
+    "pieges": ["Surtout le fond : les codes remplacent les solutions dégagées par le juge", "Rien : aucun code n'existe en droit administratif", "La nature du droit, qui cesse d'être jurisprudentiel"],
+    "explication": "« Le contenant change, mais le contenu reste. » Exemples : Code de la commande publique, Code général de la fonction publique."
+  },
+  {
+    "q": "Quelles notions restent d'origine jurisprudentielle, sans définition dans un code ?",
+    "bonnes": ["Le service public", "Le contrat administratif"],
+    "pieges": ["Le marché public", "La concession"],
+    "explication": "Marchés et concessions sont définis par le Code de la commande publique. Les grandes notions structurantes restent celles du juge."
+  },
+  {
+    "q": "Quel est le principal défaut d'un droit jurisprudentiel ?",
+    "bonnes": ["Il est moins accessible, car la règle est dispersée dans les arrêts"],
+    "pieges": ["Il est figé, car le juge ne peut pas faire évoluer ses solutions", "Il est instable, car il change à chaque élection législative", "Il est moins juste, car il ignore les faits de chaque affaire"],
+    "explication": "Pour connaître la règle, il faut parfois remonter une série d'arrêts, ce qui reste technique même avec Légifrance."
+  },
+  {
+    "q": "Comment le modèle anglais traite-t-il les litiges avec l'administration ?",
+    "bonnes": ["Le juge ordinaire applique le droit commun, sauf dérogations ponctuelles"],
+    "pieges": ["Un juge spécial applique un droit entièrement autonome", "Le juge ordinaire applique un droit administratif codifié par le Parlement", "Un juge spécial applique le droit commun"],
+    "explication": "Il n'y a ni dualisme juridictionnel ni dualisme juridique. Le droit administratif n'y est qu'une collection de règles dérogatoires."
+  },
+  {
+    "q": "Que signifie l'autonomie du droit administratif français ?",
+    "bonnes": ["Il se suffit à lui-même pour régler un litige et exclut alors le droit privé"],
+    "pieges": ["Il complète le droit privé, qui reste toujours applicable au même litige", "Il échappe à tout contrôle du juge", "Il est identique dans tous les États européens"],
+    "explication": "La France connaît un double dualisme : deux ordres de juridiction et deux droits."
+  },
+  {
+    "q": "Dans l'affaire Blanco (TC, 8 février 1873), quelle question se posait ?",
+    "bonnes": ["Le Code civil régit-il la responsabilité de l'État ?"],
+    "pieges": ["Une manufacture de tabac peut-elle être exploitée par l'État ?", "Le préfet peut-il réglementer la circulation sur les quais ?", "L'État peut-il être condamné pénalement pour des blessures ?"],
+    "explication": "Agnès Blanco avait été blessée par un wagonnet d'une manufacture de l'État. Son père demandait réparation sur le fondement du Code civil."
+  },
+  {
+    "q": "Que retient l'arrêt Blanco au sujet de la responsabilité de l'État ?",
+    "bonnes": ["Elle n'est ni générale ni absolue", "Elle a ses règles spéciales, qui varient selon les besoins du service"],
+    "pieges": ["Elle est régie par les principes du Code civil", "Elle relève du juge judiciaire"],
+    "explication": "Versant négatif : le droit civil est écarté. Versant positif : un droit spécial existe. L'arrêt est présenté comme l'acte de naissance du droit administratif."
+  },
+  {
+    "q": "Qu'est-ce que le principe de liaison de la compétence et du fond ?",
+    "bonnes": ["Le droit applicable au fond détermine le juge compétent"],
+    "pieges": ["Le juge saisi en premier choisit le droit applicable", "Le juge judiciaire et le juge administratif statuent ensemble", "Le juge du fond doit suivre l'avis du Tribunal des conflits"],
+    "explication": "Si le droit administratif s'applique, le juge administratif est compétent. Ce principe connaît des exceptions, comme l'arrêt Giry."
+  },
+  {
+    "q": "Vrai ou faux : en 1873, l'arrêt Blanco applique un droit administratif déjà complet.",
+    "bonnes": ["Faux"],
+    "pieges": ["Vrai"],
+    "explication": "Il n'existait que des règles éparses. L'arrêt écarte le droit civil et invite le juge administratif à construire ce droit spécial."
+  },
+  {
+    "q": "Autonome, le droit administratif est-il pour autant totalement original ?",
+    "bonnes": ["Non, il partage certaines règles avec le droit privé"],
+    "pieges": ["Non, il se borne à reproduire le Code civil", "Oui, il n'a aucune règle commune avec le droit privé", "Oui, car le juge administratif ignore le droit privé"],
+    "explication": "Exemple : certaines causes exonératoires de responsabilité sont reprises du droit civil. L'originalité tient aux prérogatives exorbitantes."
+  },
+  {
+    "q": "Quelles sont les trois activités de l'administration présentées dans le cours ?",
+    "bonnes": ["L'exécution des lois", "La police administrative", "Le service public"],
+    "pieges": ["Le vote des lois", "Le jugement des litiges"],
+    "explication": "Exécuter les lois, c'est prendre les règlements d'application. La police maintient l'ordre public, le service public fournit des prestations."
+  }
+]

@@ -1,0 +1,152 @@
+[
+  {
+    "q": "Que désigne la police au sens matériel ?",
+    "bonnes": ["Une activité qui consiste à faire régner l'ordre"],
+    "pieges": ["L'ensemble des forces de l'ordre", "Les locaux et équipements des policiers", "L'autorité judiciaire et ses auxiliaires"],
+    "explication": "Au sens organique, la police désigne les personnes (les forces de l'ordre). Au sens matériel, c'est une activité."
+  },
+  {
+    "q": "Quel critère distingue la police administrative de la police judiciaire ?",
+    "bonnes": ["La finalité de l'opération"],
+    "pieges": ["L'uniforme ou le grade des agents", "La gravité du trouble constaté", "Le lieu où se déroule l'opération"],
+    "explication": "C'est un critère jurisprudentiel et finaliste : prévenir (administrative) ou réprimer (judiciaire)."
+  },
+  {
+    "q": "Lesquelles de ces missions relèvent de la police judiciaire ?",
+    "bonnes": ["Constater les infractions pénales", "Rassembler les preuves", "Rechercher et arrêter les auteurs"],
+    "pieges": ["Prévenir les troubles à l'ordre public"],
+    "explication": "La police judiciaire est répressive. La prévention des troubles relève de la police administrative."
+  },
+  {
+    "q": "Une personne est blessée lors d'une opération visant à arrêter des membres présumés d'une bande de malfaiteurs. Quelle qualification, et selon quel arrêt ?",
+    "bonnes": ["Police judiciaire : Consorts Baud (CE, 1951)"],
+    "pieges": ["Police administrative : Dame Noualek (TC, 1951)", "Police administrative : Consorts Baud (CE, 1951)", "Police judiciaire : Dame Noualek (TC, 1951)"],
+    "explication": "Baud : arrestation d'auteurs présumés, donc police judiciaire. Noualek : simple maintien de l'ordre, donc police administrative."
+  },
+  {
+    "q": "Un préfet interdit une manifestation qui risque de dégénérer. De quelle police s'agit-il ?",
+    "bonnes": ["Police administrative, car il veut éviter une atteinte à l'ordre public"],
+    "pieges": ["Police judiciaire, car des infractions sont probables", "Police judiciaire, car l'interdiction limite une liberté fondamentale", "Police administrative, car seul un préfet est intervenu"],
+    "explication": "Seul le but compte. Ici, il est préventif."
+  },
+  {
+    "q": "Des policiers poursuivent un homme sorti d'une banque en courant, croyant à un vol. Il chute et se blesse. Que retient l'arrêt Consorts Tayeb (TC, 1968) ?",
+    "bonnes": ["L'opération est de police judiciaire, car les policiers croyaient à une infraction"],
+    "pieges": ["L'opération est de police administrative, car aucune infraction n'a été commise", "L'opération est de police administrative, car les policiers patrouillaient", "L'opération n'a pas de qualification, faute de preuve de l'intention"],
+    "explication": "Le critère est psychologique : on regarde ce que les policiers pensaient faire, pas la réalité de l'infraction."
+  },
+  {
+    "q": "Quel est l'apport de l'arrêt Société Frampar (CE, Ass., 24 juin 1960) ?",
+    "bonnes": ["Le but réel de la mesure prime sur le fondement juridique invoqué"],
+    "pieges": ["Le fondement juridique invoqué prime sur le but réel de la mesure", "La saisie de journaux est toujours une opération de police judiciaire", "Le préfet n'a aucun pouvoir en matière de publications"],
+    "explication": "Le préfet invoquait le Code d'instruction criminelle, mais il voulait éviter des troubles pendant la guerre d'Algérie : c'est de la police administrative."
+  },
+  {
+    "q": "Des CRS dispersent à coups de grenades une manifestation qui dégénère. Comment qualifier l'opération ?",
+    "bonnes": ["Police administrative, car il s'agit d'éviter des troubles plus graves"],
+    "pieges": ["Police judiciaire, car la force est employée", "Police judiciaire, car la manifestation a déjà dégénéré en violences", "Opération mixte relevant des deux juges à la fois"],
+    "explication": "C'est contre-intuitif, mais la finalité reste préventive. Si un CRS part arrêter l'auteur d'une infraction précise, l'opération devient judiciaire."
+  },
+  {
+    "q": "Que montre l'arrêt Demoiselle Motsch (TC, 5 décembre 1977), où un conducteur force un barrage routier ?",
+    "bonnes": ["Une opération administrative peut devenir judiciaire en cours d'action"],
+    "pieges": ["Un barrage routier est dès l'origine une opération de police judiciaire", "Une opération garde toujours sa qualification initiale", "Le refus d'obtempérer relève de la police administrative"],
+    "explication": "Contrôler les papiers relève de la police administrative. Chercher à appréhender celui qui a forcé le barrage relève de la police judiciaire."
+  },
+  {
+    "q": "Des patrouilles sont organisées pour dissuader la délinquance en général. Quelle police ?",
+    "bonnes": ["La police administrative, sans difficulté"],
+    "pieges": ["La police judiciaire, car elle vise des infractions", "La police judiciaire, si les agents sont OPJ", "Aucune des deux, faute d'opération précise"],
+    "explication": "La prévention générale des infractions est administrative. La difficulté naît quand on veut prévenir une infraction déterminée."
+  },
+  {
+    "q": "Selon la formule de 2015 citée dans le cours, à quelle condition la police administrative peut-elle prévenir des infractions pénales ?",
+    "bonnes": ["Les infractions doivent pouvoir troubler l'ordre public"],
+    "pieges": ["Les infractions doivent déjà avoir été constatées par un juge", "Le procureur doit avoir donné son accord préalable", "Les infractions doivent être des crimes et non des délits"],
+    "explication": "La prévention pénale n'est alors qu'un moyen de préserver l'ordre public. Les mesures doivent être nécessaires, adaptées et proportionnées."
+  },
+  {
+    "q": "Pourquoi l'ordonnance Société Z... (CE, 15 juillet 2016) a-t-elle fait débat ?",
+    "bonnes": ["Elle ne mentionne plus la condition de trouble à l'ordre public"],
+    "pieges": ["Elle interdit à la police administrative de prévenir des infractions", "Elle confie au procureur la fermeture des établissements", "Elle exige qu'une infraction ait déjà été commise sur place"],
+    "explication": "Elle reprend la formule de l'ordonnance AGRIF (2014). On y voit un risque d'extension de la police administrative au détriment de la police judiciaire."
+  },
+  {
+    "q": "Pour prévenir une infraction, la police administrative doit établir un risque suffisant. Qu'est-ce qui l'a souvent établi en jurisprudence ?",
+    "bonnes": ["Des précédents ayant déjà donné lieu à des infractions"],
+    "pieges": ["La seule réprobation morale du public", "Une plainte déposée par un concurrent", "La simple possibilité théorique d'une infraction"],
+    "explication": "Exemples : manifestations dégénérant à répétition, spectacles où des propos racistes ont déjà été tenus."
+  },
+  {
+    "q": "Vrai ou faux : les mêmes agents peuvent exercer des missions de police administrative et de police judiciaire.",
+    "bonnes": ["Vrai"],
+    "pieges": ["Faux"],
+    "explication": "Les agents d'exécution peuvent être les mêmes. Ce sont les autorités responsables qui diffèrent."
+  },
+  {
+    "q": "Sous la responsabilité de qui la police judiciaire est-elle placée ?",
+    "bonnes": ["L'autorité judiciaire, en particulier le parquet"],
+    "pieges": ["Le préfet, au niveau départemental", "Le maire, au niveau communal", "Le Premier ministre, au niveau national"],
+    "explication": "Fondement : article 66 de la Constitution. Maire, préfet et Premier ministre sont les autorités de police administrative."
+  },
+  {
+    "q": "Quelles sont les autorités de police administrative générale ?",
+    "bonnes": ["Le maire", "Le préfet", "Le Premier ministre"],
+    "pieges": ["Le ministre de l'Intérieur", "Le procureur de la République"],
+    "explication": "Le ministre de l'Intérieur ne dispose que de polices spéciales (étrangers, armes, etc.)."
+  },
+  {
+    "q": "D'où vient la compétence de police générale du Premier ministre ?",
+    "bonnes": ["De la jurisprudence"],
+    "pieges": ["De la loi du 5 avril 1884", "Du Code pénal", "D'une délégation du ministre de l'Intérieur"],
+    "explication": "Maires et préfets tiennent leur compétence de textes. Au niveau national, elle a été reconnue par le Conseil d'État."
+  },
+  {
+    "q": "Qui était l'autorité nationale de police générale selon l'arrêt Labonne (CE, 8 août 1919) ?",
+    "bonnes": ["Le président de la République"],
+    "pieges": ["Le président du Conseil", "Le ministre de l'Intérieur", "Le Parlement"],
+    "explication": "C'était sous la IIIe République. Sous la Ve, l'arrêt Bouvet de la Maisonneuve (1975) désigne le Premier ministre."
+  },
+  {
+    "q": "Le président de la République annonce un confinement à la télévision. Qui doit signer le décret, selon le cours ?",
+    "bonnes": ["Le Premier ministre"],
+    "pieges": ["Le président de la République", "Le ministre de la Santé", "Le président du Sénat"],
+    "explication": "L'annonce politique ne change pas la compétence : le Premier ministre détient la police administrative générale au niveau national."
+  },
+  {
+    "q": "Quelle est la particularité de l'arrêt Trésor public c/ Giry (Cass. civ., 23 novembre 1956) ?",
+    "bonnes": ["Le juge judiciaire est compétent mais applique le droit administratif"],
+    "pieges": ["Le juge administratif est compétent mais applique le droit civil", "Le juge judiciaire est compétent et applique le droit civil", "Le juge administratif est compétent et applique le droit pénal"],
+    "explication": "C'est une exception à la liaison de la compétence et du fond, pour la responsabilité du fait d'opérations de police judiciaire."
+  },
+  {
+    "q": "Pourquoi le médecin requis dans l'affaire Giry avait-il intérêt à se voir appliquer le droit administratif ?",
+    "bonnes": ["Le collaborateur occasionnel est indemnisé sans avoir à prouver une faute"],
+    "pieges": ["Le collaborateur occasionnel devient fonctionnaire titulaire", "Le collaborateur occasionnel est dispensé de prouver son dommage", "Le collaborateur occasionnel reçoit une indemnité forfaitaire légale"],
+    "explication": "Ce régime de responsabilité sans faute n'existait pas en droit civil. L'équité commandait le même traitement en police administrative et judiciaire."
+  },
+  {
+    "q": "Quel juge connaît en principe de la régularité d'un contrôle d'identité ?",
+    "bonnes": ["Le juge judiciaire"],
+    "pieges": ["Le juge administratif", "Le Tribunal des conflits", "Le Conseil constitutionnel"],
+    "explication": "Ces contrôles se rattachent en principe à la police judiciaire."
+  },
+  {
+    "q": "Un gardé à vue se plaint de l'état dégradé des locaux de garde à vue. Quel juge est compétent ?",
+    "bonnes": ["Le juge administratif, car le litige porte sur l'organisation du service"],
+    "pieges": ["Le juge judiciaire, car la garde à vue est une opération de police judiciaire", "Le juge judiciaire, car le litige porte sur le fonctionnement du service", "Le juge administratif, car la garde à vue est une mesure préventive"],
+    "explication": "Fonctionnement d'une opération (ex. faute d'un policier pendant la garde à vue) : juge judiciaire. Organisation du service public de la police judiciaire : juge administratif."
+  },
+  {
+    "q": "Un convoyeur escorté par la police est volé, et les voleurs s'échappent. Que juge le Tribunal des conflits dans l'arrêt Société « Le Profil » (1978) ?",
+    "bonnes": ["Un seul juge est compétent, selon la source essentielle du dommage"],
+    "pieges": ["Les deux juges se partagent la réparation, chacun pour sa part", "La victime choisit librement le juge qu'elle saisit", "Le juge judiciaire est toujours compétent en cas de vol"],
+    "explication": "Le dommage venait essentiellement de l'escorte défaillante (police administrative) : le juge administratif est compétent pour le tout."
+  },
+  {
+    "q": "Pourquoi est-il important de distinguer les deux polices ?",
+    "bonnes": ["Les autorités compétentes ne sont pas les mêmes", "Le juge compétent n'est pas le même"],
+    "pieges": ["Les agents d'exécution sont toujours différents", "Seule la police judiciaire peut engager la responsabilité de l'État"],
+    "explication": "C'est la double conséquence de la distinction. Les agents, eux, peuvent être les mêmes."
+  }
+]

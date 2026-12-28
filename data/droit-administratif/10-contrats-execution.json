@@ -1,0 +1,176 @@
+[
+  {
+    "q": "Quelles sont les trois prérogatives de l'administration dans l'exécution du contrat ?",
+    "bonnes": ["Le contrôle et la sanction", "La modification unilatérale", "La résiliation unilatérale"],
+    "pieges": ["L'exonération de toute responsabilité"],
+    "explication": "Elles existent même sans clause, en vertu des règles générales applicables aux contrats administratifs."
+  },
+  {
+    "q": "Comment l'administration peut-elle exercer son pouvoir de contrôle ?",
+    "bonnes": ["Par des vérifications sur place", "Par la demande de documents"],
+    "pieges": ["Par la saisie des comptes bancaires", "Par la garde à vue du dirigeant"],
+    "explication": "Le contrôle sert à vérifier que le cocontractant remplit ses obligations."
+  },
+  {
+    "q": "Que retient l'arrêt Deplanque (CE, 31 mai 1907) ?",
+    "bonnes": ["L'administration peut sanctionner son cocontractant sans clause ni texte"],
+    "pieges": ["L'administration doit toujours saisir le juge pour sanctionner", "L'administration ne peut sanctionner que si une clause le prévoit", "L'administration ne peut pas sanctionner un cocontractant privé"],
+    "explication": "Le pouvoir de sanction existe de plein droit, mais pas pour n'importe quelle sanction."
+  },
+  {
+    "q": "Un contrat ne prévoit aucune pénalité de retard. L'administration peut-elle en infliger ?",
+    "bonnes": ["Non, une sanction pécuniaire suppose une clause"],
+    "pieges": ["Non, une sanction suppose toujours une décision du juge", "Oui, son pouvoir de sanction est général", "Oui, si le retard dépasse un mois"],
+    "explication": "Sans clause, elle peut prononcer des sanctions coercitives ou résolutoires, mais pas pécuniaires."
+  },
+  {
+    "q": "Une maternité en construction est bloquée par la défaillance de l'entreprise. Que peut faire l'administration (CE, Ass., 9 novembre 2016, Fosmax) ?",
+    "bonnes": ["Faire exécuter les travaux par un tiers, aux frais du défaillant"],
+    "pieges": ["Faire exécuter les travaux par un tiers, à ses propres frais", "Attendre la décision du juge judiciaire", "Annuler rétroactivement le contrat"],
+    "explication": "C'est une sanction coercitive, qui se fait aux frais et risques du cocontractant."
+  },
+  {
+    "q": "Comment nomme-t-on la sanction coercitive selon le contrat ?",
+    "bonnes": ["Mise en régie pour les marchés de travaux", "Mise sous séquestre pour les concessions"],
+    "pieges": ["Mise en demeure pour les marchés de travaux", "Mise en liquidation pour les concessions"],
+    "explication": "Elle est provisoire : elle dure le temps d'un retour à la normale. Sinon, la voie est la résiliation-sanction."
+  },
+  {
+    "q": "Quelles sont les caractéristiques de la résiliation-sanction ?",
+    "bonnes": ["Elle suppose une faute grave", "Elle n'ouvre droit à aucune indemnité"],
+    "pieges": ["Elle suppose un motif d'intérêt général", "Elle ouvre droit à une réparation intégrale"],
+    "explication": "La faute grave découle de la proportionnalité de la sanction. À ne pas confondre avec la résiliation pour motif d'intérêt général, qui est indemnisée."
+  },
+  {
+    "q": "Que change l'arrêt Société Le Jardin d'Acclimatation (CE, 12 novembre 2015) ?",
+    "bonnes": ["L'administration peut résilier elle-même une concession pour faute"],
+    "pieges": ["L'administration doit saisir le juge pour résilier une concession", "L'administration ne peut plus résilier une concession", "Le concessionnaire peut résilier lui-même la concession"],
+    "explication": "Auparavant, seul le juge pouvait le faire, à cause des lourds investissements du concessionnaire."
+  },
+  {
+    "q": "Pourquoi l'administration peut-elle préférer demander au juge de résilier une concession ?",
+    "bonnes": ["Pour être sûre que la résiliation sera légale"],
+    "pieges": ["Pour obtenir une indemnité plus élevée", "Pour éviter d'avoir à prouver la faute grave", "Pour rendre la résiliation rétroactive"],
+    "explication": "Pour les concessions, elle a le choix. Pour les autres contrats, elle prononce elle-même la résiliation."
+  },
+  {
+    "q": "L'administration paie avec retard. L'entreprise peut-elle cesser d'exécuter le contrat (CE, 7 janvier 1976, Ville d'Amiens) ?",
+    "bonnes": ["Non, elle doit poursuivre l'exécution"],
+    "pieges": ["Non, sauf si elle prévient l'administration un mois avant", "Oui, comme en droit privé", "Oui, si le retard est prouvé"],
+    "explication": "L'exception d'inexécution n'existe pas ici. L'entreprise peut engager la responsabilité de l'administration pour le préjudice subi."
+  },
+  {
+    "q": "À quelles conditions l'arrêt Grenke Location (CE, 8 octobre 2014) admet-il la résiliation par le cocontractant ?",
+    "bonnes": ["Une clause du contrat le prévoit", "L'administration a commis une faute grave", "Le contrat n'a pas pour objet l'exécution d'un service public"],
+    "pieges": ["Le préfet a donné son accord"],
+    "explication": "Dans un contrat d'exécution du service public, une telle clause est interdite : elle menacerait la continuité."
+  },
+  {
+    "q": "Avec une clause « Grenke », l'administration s'oppose à la résiliation pour un motif d'intérêt général. Que doit faire l'entreprise ?",
+    "bonnes": ["Continuer l'exécution et saisir le juge"],
+    "pieges": ["Cesser l'exécution et saisir le juge", "Cesser l'exécution sans formalité", "Renégocier le contrat avec le préfet"],
+    "explication": "Elle devait d'abord prévenir l'administration. Tant que le juge n'a pas statué sur le motif, elle exécute."
+  },
+  {
+    "q": "Quelle est l'évolution du pouvoir de modification unilatérale ?",
+    "bonnes": ["Reconnu pour les concessions, puis étendu à tous les contrats"],
+    "pieges": ["Reconnu pour tous les contrats, puis limité aux concessions", "Reconnu par la loi, puis supprimé par le juge", "Réservé aux marchés de travaux depuis l'origine"],
+    "explication": "Deville-lès-Rouen (1902) et Tramways (1910), puis Union des transports publics urbains et régionaux (CE, 2 février 1983)."
+  },
+  {
+    "q": "Quels garde-fous encadrent la modification unilatérale ?",
+    "bonnes": ["Un motif d'intérêt général", "Le respect de l'objet et de l'économie du contrat", "L'indemnisation intégrale du préjudice"],
+    "pieges": ["L'accord préalable du cocontractant"],
+    "explication": "Avec l'accord du cocontractant, on parlerait d'avenant et non de modification unilatérale."
+  },
+  {
+    "q": "L'administration impose une modification qui bouleverse l'économie du contrat. Est-ce possible ?",
+    "bonnes": ["Non, même si l'intérêt général semble le commander"],
+    "pieges": ["Non, sauf si le contrat est une concession de service", "Oui, si le cocontractant est indemnisé", "Oui, si l'administration agit dans l'année"],
+    "explication": "Limite rappelée par l'arrêt Syndicat intercommunal des transports publics de Cannes (CE, 27 octobre 2010)."
+  },
+  {
+    "q": "Selon l'arrêt SIPPEREC (CE, 8 mars 2023), à quelle condition une clause illégale peut-elle être modifiée unilatéralement ?",
+    "bonnes": ["Elle doit être divisible du reste du contrat"],
+    "pieges": ["Elle doit avoir été rédigée par l'administration", "Elle doit être approuvée par le cocontractant", "Elle doit porter sur le prix"],
+    "explication": "C'est une précision sur le pouvoir de modification unilatérale."
+  },
+  {
+    "q": "Que permet l'arrêt Distilleries de Magnac-Laval (CE, Ass., 2 mai 1958) ?",
+    "bonnes": ["Résilier un contrat sans faute, pour un motif d'intérêt général"],
+    "pieges": ["Résilier un contrat pour faute, sans verser aucune indemnité", "Modifier un contrat sans motif", "Imposer au cocontractant des pénalités de retard"],
+    "explication": "Confirmé en 1996 (Société des téléphériques du Mont-Blanc)."
+  },
+  {
+    "q": "Quels motifs d'intérêt général ont justifié une résiliation unilatérale ?",
+    "bonnes": ["Ériger une activité en service public repris en régie", "Renoncer à un projet d'aéroport"],
+    "pieges": ["Faire payer moins d'impôts à une entreprise", "Sanctionner un retard de l'entreprise"],
+    "explication": "Commune de Limoges (2011) et avis Notre-Dame-des-Landes (2018). La sanction d'un retard relève du pouvoir de sanction."
+  },
+  {
+    "q": "Une clause prévoit une indemnité de résiliation inférieure au préjudice réel. Est-elle valable (CE, 19 décembre 2012) ?",
+    "bonnes": ["Oui, au nom de la liberté contractuelle"],
+    "pieges": ["Oui, mais seulement entre deux personnes publiques", "Non, l'indemnisation intégrale est d'ordre public", "Non, toute clause sur l'indemnité est interdite"],
+    "explication": "On peut donc écarter l'indemnisation intégrale à la baisse. À la hausse, il y a une limite."
+  },
+  {
+    "q": "Une clause prévoit une indemnité de résiliation manifestement excessive. Pourquoi est-elle interdite ?",
+    "bonnes": ["L'administration ne peut pas consentir de libéralités"],
+    "pieges": ["L'administration ne doit jamais indemniser une résiliation", "Le montant d'une indemnité est toujours fixé par le juge", "Le cocontractant doit toujours supporter ses pertes"],
+    "explication": "L'interdiction des libéralités est d'ordre public : une personne publique ne peut pas payer plus que ce qu'elle doit."
+  },
+  {
+    "q": "L'administration peut-elle renoncer, par une clause, à son pouvoir de résiliation pour motif d'intérêt général (CE, 6 mai 1985) ?",
+    "bonnes": ["Non, ce pouvoir sert l'intérêt général"],
+    "pieges": ["Non, sauf accord du ministre", "Oui, au nom de la liberté contractuelle", "Oui, en échange d'une contrepartie financière"],
+    "explication": "On peut aménager l'indemnisation, pas supprimer le pouvoir lui-même."
+  },
+  {
+    "q": "Deux personnes publiques sont liées par un contrat. Comment s'apprécie la résiliation unilatérale (CE, 27 février 2015, Commune de Béziers) ?",
+    "bonnes": ["Chacune peut résilier, sous un contrôle strict"],
+    "pieges": ["Chacune peut résilier, sans contrôle du juge", "Aucune ne peut résilier, car elles sont égales", "Seule la plus importante peut résilier"],
+    "explication": "Les deux défendent un intérêt général. Motifs admis : disparition de la cause du contrat ou bouleversement de son économie."
+  },
+  {
+    "q": "Quelle idée commune relie les trois garanties financières du cocontractant ?",
+    "bonnes": ["Le droit à l'équilibre financier du contrat"],
+    "pieges": ["Le droit au bénéfice maximal", "Le droit de suspendre l'exécution du contrat", "Le droit de choisir le juge"],
+    "explication": "Ces garanties sont les sujétions techniques imprévues, le fait du prince et l'imprévision."
+  },
+  {
+    "q": "En creusant un parking, une entreprise découvre une roche que l'étude du sol n'avait pas révélée. Quelle théorie invoquer ?",
+    "bonnes": ["Les sujétions techniques imprévues"],
+    "pieges": ["Le fait du prince", "L'imprévision", "L'exception d'inexécution"],
+    "explication": "Difficulté matérielle, exceptionnelle, imprévisible et extérieure aux parties. L'entreprise peut obtenir un relèvement du prix, même forfaitaire, si l'économie du contrat est bouleversée."
+  },
+  {
+    "q": "Un maire crée des rues piétonnes, ce qui triple le trajet des bus du délégataire de la commune. Quelle théorie invoquer ?",
+    "bonnes": ["Le fait du prince"],
+    "pieges": ["L'imprévision", "Les sujétions techniques imprévues", "La modification unilatérale du contrat"],
+    "explication": "La mesure vient de l'administration contractante, mais agissant comme autorité administrative. Elle ne modifie pas le contrat lui-même."
+  },
+  {
+    "q": "À quelles conditions le fait du prince est-il indemnisé ?",
+    "bonnes": ["Le préjudice est anormal", "Le préjudice est spécial"],
+    "pieges": ["La mesure est illégale", "Le cocontractant a commis une faute"],
+    "explication": "La mesure est licite et bouleverse l'économie du contrat. L'indemnisation est alors intégrale."
+  },
+  {
+    "q": "Pendant la guerre de 1914, le prix du charbon s'envole et ruine le concessionnaire du gaz. Quelle théorie naît de cette affaire ?",
+    "bonnes": ["L'imprévision (CE, 30 mars 1916, Gaz de Bordeaux)"],
+    "pieges": ["Le fait du prince (CE, 30 mars 1916, Gaz de Bordeaux)", "La mutabilité (CE, 1902, Gaz de Deville-lès-Rouen)", "Les circonstances exceptionnelles (CE, 1918, Heyriès)"],
+    "explication": "L'événement est économique, imprévisible, extérieur aux parties, et il bouleverse l'économie du contrat."
+  },
+  {
+    "q": "Un événement imprévisible cause un surcoût de 300 au cocontractant. Selon l'ordre de grandeur du cours, quelle indemnité d'imprévision ?",
+    "bonnes": ["Environ 270, soit 90 %"],
+    "pieges": ["300, soit la totalité", "150, soit la moitié", "0, car l'administration n'a pas commis de faute"],
+    "explication": "L'indemnité d'imprévision est partielle : le cocontractant garde environ 10 % à sa charge. Pour le fait du prince, elle est intégrale."
+  },
+  {
+    "q": "Une entreprise victime d'imprévision arrête le service en attendant son indemnité. Que risque-t-elle (CE, Sect., 5 novembre 1982, Propétrol) ?",
+    "bonnes": ["Perdre son droit à l'indemnité"],
+    "pieges": ["Perdre seulement 10 % de l'indemnité", "Rien, car l'exécution est devenue trop chère", "Une peine d'emprisonnement"],
+    "explication": "L'indemnité d'imprévision suppose de poursuivre l'exécution coûte que coûte."
+  }
+]

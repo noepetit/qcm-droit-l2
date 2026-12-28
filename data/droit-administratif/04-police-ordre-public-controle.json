@@ -1,0 +1,164 @@
+[
+  {
+    "q": "Quelles sont les trois composantes traditionnelles (matérielles) de l'ordre public ?",
+    "bonnes": ["La sécurité publique", "La tranquillité publique", "La salubrité publique"],
+    "pieges": ["La moralité publique", "L'esthétique"],
+    "explication": "Ces composantes ne valent que pour la police générale : chaque police spéciale a ses propres finalités."
+  },
+  {
+    "q": "Un maire fait contrôler l'hygiène des denrées vendues au marché. Quelle composante est en cause ?",
+    "bonnes": ["La salubrité publique"],
+    "pieges": ["La tranquillité publique", "La sécurité publique", "La dignité humaine"],
+    "explication": "La salubrité vise le risque sanitaire : eau, denrées, hygiène des rues."
+  },
+  {
+    "q": "Un maire réglemente la musique amplifiée la nuit. Quelle composante est en cause ?",
+    "bonnes": ["La tranquillité publique"],
+    "pieges": ["La salubrité publique", "La moralité publique", "La dignité humaine"],
+    "explication": "La tranquillité vise les troubles excessifs de la vie en société, comme le bruit ou les attroupements."
+  },
+  {
+    "q": "Que permet d'admettre l'arrêt Bouvet de la Maisonneuve (1975) à propos de la ceinture de sécurité ?",
+    "bonnes": ["La police peut protéger un individu contre lui-même"],
+    "pieges": ["La police ne peut protéger les individus que contre autrui", "La police peut imposer toute mesure utile à la santé", "La police ne peut pas réglementer la conduite automobile"],
+    "explication": "Sans ceinture, le conducteur ne met en danger que lui. L'arrêt étend la notion de sécurité publique. Il désigne aussi le Premier ministre comme autorité nationale."
+  },
+  {
+    "q": "Quel exemple d'ordre public immatériel est le mieux reconnu pour la police générale ?",
+    "bonnes": ["La dignité de la personne humaine"],
+    "pieges": ["La laïcité", "La moralité publique", "L'image internationale de la France"],
+    "explication": "Le Conseil d'État le rappelle dans son ordonnance du 9 janvier 2014. La moralité publique reste discutée."
+  },
+  {
+    "q": "La moralité publique est-elle une composante de l'ordre public ?",
+    "bonnes": ["Oui en police spéciale, mais pas de façon autonome en police générale"],
+    "pieges": ["Oui, au même titre que la sécurité, en police générale comme spéciale", "Non, le juge refuse toujours d'en tenir compte", "Oui en police générale, mais jamais en police spéciale"],
+    "explication": "En police générale, elle n'est prise en compte que dans certaines situations, notamment avec des circonstances locales (Lutetia)."
+  },
+  {
+    "q": "Quels arrêts s'expliquent par une prise en compte au cas par cas de la moralité publique ?",
+    "bonnes": ["Beaugé (1930), sur la tenue des baigneurs", "Commune de Houilles, sur un sex-shop près d'une école", "Ville de Lyon (1977), sur une enseigne près d'un mémorial de la Résistance"],
+    "pieges": ["Benjamin (1933), sur l'interdiction d'une conférence"],
+    "explication": "Aucun arrêt de principe ne consacre la moralité, mais aucun ne l'exclut. Benjamin concerne la proportionnalité."
+  },
+  {
+    "q": "Que décide le Conseil d'État sur les arrêtés « anti-burkini » (26 août 2016, Ligue des droits de l'Homme) ?",
+    "bonnes": ["L'interdiction suppose des risques avérés de trouble à l'ordre public"],
+    "pieges": ["L'interdiction est justifiée par la seule laïcité", "L'interdiction est justifiée dès lors que la tenue choque des baigneurs", "L'interdiction relève uniquement du ministre de l'Intérieur"],
+    "explication": "Une crainte, un désaccord moral ou la laïcité seule ne suffisent pas."
+  },
+  {
+    "q": "Selon la conception objective de la dignité, quel est le rôle du consentement ?",
+    "bonnes": ["Il n'empêche pas de constater une atteinte à la dignité"],
+    "pieges": ["Il fait toujours disparaître l'atteinte à la dignité", "Il doit être recueilli par écrit devant le maire", "Il est exigé pour que l'autorité puisse agir"],
+    "explication": "Dans la conception subjective, au contraire, le consentement de la personne écarte l'atteinte."
+  },
+  {
+    "q": "« La liberté est la règle, et la restriction de police l'exception. » D'où vient cette formule ?",
+    "bonnes": ["Des conclusions de Corneille, affaire Baldy (1917)"],
+    "pieges": ["Du texte même de l'arrêt Benjamin du Conseil d'État (1933)", "Du préambule de la Constitution de 1946", "D'un arrêt de la Cour suprême de Prusse"],
+    "explication": "Attention : la formule vient des conclusions, pas du texte de l'arrêt Baldy."
+  },
+  {
+    "q": "Pourquoi le contrôle du juge sur les mesures de police est-il dit « maximal » ?",
+    "bonnes": ["Ces mesures portent par nature atteinte aux libertés"],
+    "pieges": ["Ces mesures coûtent cher aux collectivités", "Ces mesures sont prises sans texte", "Ces mesures sont prises par des élus et non par des juges"],
+    "explication": "Le juge exige une proportionnalité que tous les actes n'ont pas à respecter, et il la contrôle de façon plus poussée."
+  },
+  {
+    "q": "Quelles sont les quatre conditions de légalité d'une mesure de police administrative ?",
+    "bonnes": ["La compétence de l'auteur", "Un but légal", "L'exactitude matérielle des faits", "La proportionnalité"],
+    "pieges": ["L'accord des personnes concernées"],
+    "explication": "Les conditions sont cumulatives. La proportionnalité est la plus spécifique à la police."
+  },
+  {
+    "q": "Un maire compétent prend un arrêté de police pour favoriser un commerçant. Quelle condition manque d'abord ?",
+    "bonnes": ["Le but légal poursuivi"],
+    "pieges": ["La compétence", "La publicité de l'acte", "L'accord du préfet"],
+    "explication": "Les pouvoirs de police ne peuvent servir qu'à protéger l'ordre public."
+  },
+  {
+    "q": "Pourquoi l'arrêté interdisant les drapeaux palestiniens à Chalon-sur-Saône a-t-il été suspendu (ord., 4 juillet 2025) ?",
+    "bonnes": ["Le risque invoqué n'était pas avéré"],
+    "pieges": ["Le maire n'avait aucun pouvoir de police", "La liberté d'expression ne peut jamais être limitée", "La sécurité n'est pas une composante de l'ordre public"],
+    "explication": "C'est la condition d'exactitude matérielle des faits : le risque ne doit pas être hypothétique."
+  },
+  {
+    "q": "Que juge l'arrêt Benjamin (CE, 19 mai 1933) ?",
+    "bonnes": ["Le maire pouvait maintenir l'ordre sans interdire la conférence"],
+    "pieges": ["Le maire ne pouvait prendre aucune mesure de police", "Le maire devait interdire la conférence, vu les troubles annoncés", "Le maire devait saisir le juge avant d'interdire la conférence"],
+    "explication": "Le maire doit concilier maintien de l'ordre et liberté de réunion. Les troubles allégués n'étaient pas assez graves pour justifier une interdiction."
+  },
+  {
+    "q": "Dans une copie, quelle est la bonne question à se poser sur une mesure de police ?",
+    "bonnes": ["L'atteinte à la liberté est-elle excessive ?"],
+    "pieges": ["La mesure porte-t-elle atteinte à une liberté ?", "La mesure est-elle approuvée par la population ?", "La liberté en cause est-elle inscrite dans la loi ?"],
+    "explication": "Une mesure de police porte toujours atteinte à une liberté. Écrire « illégale car elle porte atteinte à une liberté » est l'erreur à éviter."
+  },
+  {
+    "q": "Que vérifie le triple test de proportionnalité ?",
+    "bonnes": ["La mesure est nécessaire", "La mesure est adaptée", "La mesure est proportionnée au sens strict"],
+    "pieges": ["La mesure est efficace à long terme"],
+    "explication": "Illustration du cours : CE, 26 octobre 2011, Association pour la promotion de l'image."
+  },
+  {
+    "q": "Dans le triple test, que signifie « nécessaire » ?",
+    "bonnes": ["Aucune mesure plus douce ne serait aussi efficace"],
+    "pieges": ["La mesure est cohérente avec le but poursuivi", "Le sacrifice imposé à la liberté n'est pas excessif", "La mesure est réclamée par la population"],
+    "explication": "« Cohérente avec le but » correspond à adaptée. « Sacrifice non excessif » correspond à proportionnée au sens strict."
+  },
+  {
+    "q": "« La police ne doit pas tirer sur les moineaux à coup de canon. » Quelle idée illustre cette formule prussienne ?",
+    "bonnes": ["L'interdiction de l'excès"],
+    "pieges": ["L'interdiction des armes à feu", "L'obligation d'agir vite", "La protection de la nature"],
+    "explication": "Il ne faut pas employer des moyens disproportionnés par rapport à la menace."
+  },
+  {
+    "q": "Pourquoi l'interdiction des manifestations lors de la visite du président chinois (CE, 12 novembre 1997) est-elle illégale ?",
+    "bonnes": ["Elle couvrait tout Paris, au-delà des secteurs concernés"],
+    "pieges": ["Elle se prolongeait plusieurs semaines après la visite", "Elle relevait du maire et non du préfet de police", "Elle visait un trouble qui n'était pas prévisible"],
+    "explication": "Deux jours, mais toute la capitale : c'est disproportionné. Affaire Association communauté tibétaine de France."
+  },
+  {
+    "q": "Dans la même affaire tibétaine, protéger les relations internationales de la France est-il un but de police légal ?",
+    "bonnes": ["Non, ce n'est pas une composante de l'ordre public"],
+    "pieges": ["Non, car seul le maire peut poursuivre ce but", "Oui, si le chef d'État étranger en fait la demande", "Oui, car il se rattache à la tranquillité publique"],
+    "explication": "La condition du but légal n'est pas remplie, indépendamment de la proportionnalité."
+  },
+  {
+    "q": "Une commune de métropole impose un couvre-feu des mineurs sur tout son territoire, sans délinquance particulière. Quel est le résultat probable ?",
+    "bonnes": ["L'arrêté est illégal, car disproportionné"],
+    "pieges": ["L'arrêté est légal, comme en Guadeloupe", "L'arrêté est illégal, car un couvre-feu l'est toujours", "L'arrêté est légal, car il protège les mineurs"],
+    "explication": "Le contrôle est in concreto. En Guadeloupe, la hausse de la délinquance justifiait la mesure ; ailleurs, sans besoin local ni limite géographique, elle est excessive."
+  },
+  {
+    "q": "Vrai ou faux : une interdiction générale et absolue est toujours illégale.",
+    "bonnes": ["Faux"],
+    "pieges": ["Vrai"],
+    "explication": "Elle risque davantage de l'être, mais elle est légale si c'est la seule mesure capable de protéger l'ordre public."
+  },
+  {
+    "q": "Le contrôle strict de proportionnalité s'applique-t-il aux polices spéciales ?",
+    "bonnes": ["Cela dépend de la police spéciale concernée"],
+    "pieges": ["Oui, à toutes sans exception", "Non, il est réservé à la police générale", "Seulement si le maire est l'auteur de la mesure"],
+    "explication": "Oui pour l'état d'urgence sécuritaire ou sanitaire. Pour d'autres, le contrôle est seulement normal."
+  },
+  {
+    "q": "Que permet la théorie des circonstances exceptionnelles (CE, 28 juin 1918, Heyriès) ?",
+    "bonnes": ["Ne pas censurer des actes qui seraient illégaux en temps normal"],
+    "pieges": ["Supprimer tout contrôle du juge sur les actes de l'administration", "Transférer le pouvoir de police à l'armée", "Appliquer le droit privé à l'administration"],
+    "explication": "Le contrôle s'assouplit mais ne disparaît pas. Exemples : guerre, éruption volcanique, émeutes, Covid-19."
+  },
+  {
+    "q": "Pourquoi l'arrêté de Toulon interdisant de servir des femmes dans les bars est-il jugé légal (CE, 28 février 1919, Dames Dol et Laurent) ?",
+    "bonnes": ["La guerre justifiait de protéger le secret militaire"],
+    "pieges": ["La prostitution était alors un crime", "L'arrêté ne portait atteinte à aucune liberté fondamentale", "Le préfet avait reçu l'accord du juge"],
+    "explication": "En temps normal, la mesure aurait été disproportionnée. On craignait l'espionnage dans un port militaire."
+  },
+  {
+    "q": "Que juge le Conseil d'État sur la coupure de TikTok en Nouvelle-Calédonie (Ass., 1er avril 2025) ?",
+    "bonnes": ["La coupure était possible en principe, mais pas pour une durée indéterminée"],
+    "pieges": ["La coupure était interdite par principe, même en circonstances exceptionnelles", "La coupure était légale, sans aucune limite de durée", "La coupure relevait du seul juge judiciaire"],
+    "explication": "Même en circonstances exceptionnelles, la mesure doit être limitée dans le temps et des alternatives doivent être recherchées."
+  }
+]

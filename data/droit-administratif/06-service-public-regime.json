@@ -1,0 +1,164 @@
+[
+  {
+    "q": "Dans quelle situation juridique se trouve l'usager d'un SPA ?",
+    "bonnes": ["Une situation légale et réglementaire"],
+    "pieges": ["Une situation contractuelle de droit privé", "Une situation contractuelle de droit public", "Une situation de fait sans statut"],
+    "explication": "Même s'il signe un « contrat de séjour », c'est un pseudo-contrat (CE, 5 juillet 2017, Mme B.)."
+  },
+  {
+    "q": "Quel usager de SPA est, par exception, dans une vraie relation contractuelle ?",
+    "bonnes": ["Le locataire d'un logement HLM"],
+    "pieges": ["L'étudiant inscrit à l'université", "Le patient d'un hôpital public", "L'élève d'un collège public"],
+    "explication": "Il a un contrat de bail, en général de droit privé. Cette exception pour les SPA est le principe pour les SPIC."
+  },
+  {
+    "q": "Une université, cliente d'EDF, conteste une facture. Quel juge saisir ?",
+    "bonnes": ["Le juge judiciaire, même si l'usager est une personne publique"],
+    "pieges": ["Le juge administratif, car l'usager est une personne publique", "Le juge administratif, car EDF gère un service public", "Le Tribunal des conflits, car le litige est mixte"],
+    "explication": "Les rapports entre un SPIC et ses usagers sont de droit privé, quel que soit l'usager."
+  },
+  {
+    "q": "Un usager d'un SPIC est blessé par un ouvrage public nécessaire au service. Quel juge est compétent ?",
+    "bonnes": ["Le juge judiciaire (TC, 24 juin 1954, Galland)"],
+    "pieges": ["Le juge administratif, à cause de l'ouvrage public", "Le juge administratif, à cause du service public", "Le juge pénal, à cause des blessures"],
+    "explication": "L'ouvrage public attire normalement le juge administratif, mais le lien usager-SPIC l'emporte."
+  },
+  {
+    "q": "Pour un SPIC, quelles personnes sont traitées comme des usagers relevant du juge judiciaire ?",
+    "bonnes": ["Le fraudeur", "Le candidat usager"],
+    "pieges": ["La personne qui accompagne un voyageur à la gare", "Le concurrent du service"],
+    "explication": "Niddam c/ SNCF (TC, 1983) pour le fraudeur, Dame Agnesi (CE, 1961) pour le candidat. Il n'y a pas de contrat, mais un lien de droit privé."
+  },
+  {
+    "q": "Une personne accompagne un ami à la gare et se blesse sur le quai. Quel juge, selon l'arrêt Labat (CE, 1967) ?",
+    "bonnes": ["Le juge administratif, car elle n'est usager que de l'ouvrage public"],
+    "pieges": ["Le juge judiciaire, car elle est candidate à l'usage du service", "Le juge judiciaire, car la SNCF gère un SPIC", "Aucun juge, car elle n'a pas de billet"],
+    "explication": "Elle n'est ni usager ni candidat usager du service. Les dommages d'ouvrage public relèvent alors du juge administratif."
+  },
+  {
+    "q": "Un skieur demande l'annulation du règlement fixant les tarifs des pistes (SPIC). Quel juge ?",
+    "bonnes": ["Le juge administratif (TC, 1968, Époux Barbier)"],
+    "pieges": ["Le juge judiciaire, car il est usager d'un SPIC", "Le juge judiciaire, car un tarif est un prix", "Le tribunal de commerce, car l'activité est commerciale"],
+    "explication": "La légalité des règlements d'organisation du service relève du juge administratif, même pour un SPIC."
+  },
+  {
+    "q": "Le même skieur demande seulement à être indemnisé du préjudice causé par ce tarif. Quel juge ?",
+    "bonnes": ["Le juge judiciaire (CE, 2003, Peyron)"],
+    "pieges": ["Le juge administratif, comme pour l'annulation", "Le Conseil constitutionnel", "Le Tribunal des conflits"],
+    "explication": "Annulation : juge administratif. Indemnisation : juge judiciaire, qui peut poser une question préjudicielle sur la légalité du règlement."
+  },
+  {
+    "q": "Quel est le statut d'un fonctionnaire affecté à un SPIC ?",
+    "bonnes": ["Statutaire, de droit public"],
+    "pieges": ["Contractuel, de droit privé", "Contractuel, de droit public", "Mixte, selon ses fonctions"],
+    "explication": "Le fonctionnaire est toujours en situation statutaire de droit public. Seul le sort des contractuels varie."
+  },
+  {
+    "q": "Un service public est géré par une personne privée. Quel est, en principe, le contrat de ses agents ?",
+    "bonnes": ["Un contrat de droit privé, que le service soit SPA ou SPIC"],
+    "pieges": ["Un contrat de droit public, que le service soit SPA ou SPIC", "Un contrat de droit public si c'est un SPA", "Un contrat de droit public si c'est un SPIC"],
+    "explication": "Les litiges vont aux prud'hommes. Certains agents, comme ceux d'EDF, ont un statut spécial."
+  },
+  {
+    "q": "Dans un SPIC géré par une personne publique, quels agents restent soumis au droit public ?",
+    "bonnes": ["Le directeur de l'ensemble des services", "Le comptable ayant la qualité de comptable public"],
+    "pieges": ["Tous les agents contractuels", "Les agents en contact avec les usagers"],
+    "explication": "Principe de droit privé : Robert Lafregeyre (CE, 1923). Exception : Jalenques de Labeau (CE, 1957)."
+  },
+  {
+    "q": "Que décide l'arrêt Berkani (TC, 25 mars 1996) ?",
+    "bonnes": ["Tout contractuel d'un SPA géré par une personne publique relève du droit public"],
+    "pieges": ["Seuls les contractuels participant directement au service relèvent du droit public", "Tout contractuel d'un SPIC relève du droit public", "Les contractuels d'un SPA relèvent des prud'hommes"],
+    "explication": "Il met fin à la jurisprudence Mazerand (1963), qui faisait dépendre la solution des fonctions exercées."
+  },
+  {
+    "q": "Quels agents de SPA gérés par une personne publique échappent au droit public malgré Berkani ?",
+    "bonnes": ["Les apprentis, dont le contrat est qualifié de droit privé par la loi", "Les salariés repris en régie, tant qu'aucun contrat public ne leur est donné"],
+    "pieges": ["Les agents d'entretien, vu leurs fonctions", "Les agents recrutés à temps partiel"],
+    "explication": "Première dérogation : la loi. Seconde : la reprise en régie (TC, 3 juillet 2017, CHR de Metz-Thionville)."
+  },
+  {
+    "q": "Que signifie l'arrêt Vannier (CE, 27 janvier 1961) ?",
+    "bonnes": ["Nul n'a de droit acquis au maintien d'un service public"],
+    "pieges": ["Tout service public créé doit être maintenu", "Tout usager peut exiger la création d'un service public", "Seul le juge peut supprimer un service public"],
+    "explication": "La création est libre, donc la suppression aussi, sauf pour les services obligatoires."
+  },
+  {
+    "q": "Quels services publics sont obligatoires ?",
+    "bonnes": ["La justice et la police", "La distribution d'eau potable", "L'enlèvement des ordures ménagères"],
+    "pieges": ["La cantine scolaire"],
+    "explication": "Les premiers sont imposés par la Constitution, les autres par la loi aux collectivités. La restauration scolaire est facultative."
+  },
+  {
+    "q": "Une commune a une cantine. Que peut-elle opposer à une demande d'inscription ?",
+    "bonnes": ["Le manque de places disponibles"],
+    "pieges": ["Le caractère facultatif du service", "L'activité professionnelle des parents", "Les revenus du foyer"],
+    "explication": "Quand le service existe, l'inscription est un droit, sous réserve des capacités d'accueil."
+  },
+  {
+    "q": "Quelle conséquence la liberté du commerce et de l'industrie a-t-elle pour les personnes publiques ?",
+    "bonnes": ["Elles ne peuvent en principe pas concurrencer les personnes privées"],
+    "pieges": ["Elles doivent privatiser leurs services publics à caractère économique", "Elles peuvent librement créer des entreprises", "Elles doivent subventionner le commerce local"],
+    "explication": "Arrêt de référence : Chambre syndicale du commerce en détail de Nevers (CE, 30 mai 1930)."
+  },
+  {
+    "q": "Quelles activités, même économiques, échappent à l'interdiction de concurrencer le privé ?",
+    "bonnes": ["Celles nécessaires aux missions de la personne publique", "Celles exercées pour ses propres besoins", "Celles qui sont l'accessoire d'un service existant"],
+    "pieges": ["Celles qui lui rapportent un bénéfice"],
+    "explication": "Ces trois catégories sont hors du champ du principe : inutile de justifier d'une carence."
+  },
+  {
+    "q": "Quel exemple correspond à une activité accessoire à un service existant ?",
+    "bonnes": ["Une station-service dans un parc public de stationnement"],
+    "pieges": ["Des bains-douches municipaux", "Une boulangerie militaire livrant un établissement pénitentiaire", "Une boucherie municipale"],
+    "explication": "Delansorme (1959). Blanc (1933) : mission d'hygiène. Unipain (1970) : propres besoins. Zénard (1933) : carence du privé."
+  },
+  {
+    "q": "Historiquement, qu'est-ce qui permettait à une commune de créer un service public économique ?",
+    "bonnes": ["La carence de l'initiative privée"],
+    "pieges": ["L'accord des commerçants locaux", "La rentabilité attendue du service", "L'autorisation du Parlement"],
+    "explication": "La carence peut être quantitative (pas assez d'offre) ou qualitative (offre insatisfaisante)."
+  },
+  {
+    "q": "Les bouchers d'une ville pratiquent des prix excessifs et la commune ouvre une boucherie. Quel type de carence ?",
+    "bonnes": ["Une carence qualitative (Zénard, 1933)"],
+    "pieges": ["Une carence quantitative (Merville-Franceville, 1964)", "Aucune, puisque des boucheries existent", "Une carence de la police administrative"],
+    "explication": "L'offre existe mais ne satisfait pas les besoins. Merville-Franceville concernait un manque de places de camping."
+  },
+  {
+    "q": "Quel est l'apport de l'arrêt Ordre des avocats au barreau de Paris (CE, Ass., 31 mai 2006) ?",
+    "bonnes": ["La carence n'est plus qu'un exemple d'intérêt public"],
+    "pieges": ["La carence devient la seule justification possible", "Les personnes publiques ne peuvent plus agir sur un marché", "Les personnes publiques échappent au droit de la concurrence"],
+    "explication": "L'intérêt public peut résulter « notamment » de la carence de l'initiative privée. Évolution annoncée par l'arrêt Polynésie française (2005)."
+  },
+  {
+    "q": "Qui choisit le mode de gestion d'un service public ?",
+    "bonnes": ["La personne publique responsable, librement"],
+    "pieges": ["Le préfet, après avis du juge", "Les usagers, par un vote", "Le législateur, pour chaque service public"],
+    "explication": "Principe rappelé par les arrêts Loupias (1988) et Commune de Ramatuelle (2011)."
+  },
+  {
+    "q": "Comment l'eau est-elle gérée à Paris, selon le cours ?",
+    "bonnes": ["Par une régie personnalisée, créée par la ville"],
+    "pieges": ["Par une régie directe, avec les seuls services de la ville", "Par une société privée délégataire", "Par l'État, au titre d'un service national"],
+    "explication": "C'est un exemple de remunicipalisation. L'établissement public a sa propre personnalité morale, donc ce n'est pas une régie directe."
+  },
+  {
+    "q": "Quelles conditions définissent la quasi-régie (in house) ?",
+    "bonnes": ["Un contrôle comparable à celui exercé sur ses propres services", "Une activité principalement consacrée au délégant"],
+    "pieges": ["Un capital détenu majoritairement par des entreprises privées", "Une mise en concurrence préalable"],
+    "explication": "Origine : arrêt Teckal (CJUE, 1999), repris par Commune d'Aix-en-Provence (CE, 2007). Les sociétés publiques locales entrent en principe dans ce cadre."
+  },
+  {
+    "q": "Quand une délégation de service public peut-elle se passer de mise en concurrence ?",
+    "bonnes": ["Quand le délégataire remplit les conditions de la quasi-régie"],
+    "pieges": ["Quand le délégataire est une association", "Quand le délégataire est lui-même une autre personne publique", "Quand le délégataire est l'ancien gestionnaire"],
+    "explication": "Une personne publique peut être candidate, mais sans avantage tiré de son statut, et après mise en concurrence."
+  },
+  {
+    "q": "Récapitulatif : quel litige relève du juge administratif ?",
+    "bonnes": ["L'annulation d'un règlement d'organisation d'un SPIC"],
+    "pieges": ["L'action en responsabilité d'un usager contre un SPIC", "Le licenciement d'un agent d'entretien par un SPIC géré par une entreprise", "Le refus de raccorder un candidat usager au réseau d'eau"],
+    "explication": "Le règlement est un acte administratif, même dans un SPIC. Les trois autres litiges sont de droit privé."
+  }
+]

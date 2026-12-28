@@ -1,0 +1,158 @@
+[
+  {
+    "q": "Selon la définition du professeur Chapus, qu'est-ce qu'un service public ?",
+    "bonnes": ["Une activité d'intérêt général assumée ou assurée par une personne publique"],
+    "pieges": ["Une activité rentable exercée sous le contrôle d'une personne privée", "Une activité de maintien de l'ordre assurée par l'État", "Une activité gratuite ouverte à tous les citoyens"],
+    "explication": "La définition de Truchet est très proche : une activité prioritairement d'intérêt général, maîtrisée par une personne publique."
+  },
+  {
+    "q": "Quel auteur a voulu faire du service public le critère central du droit administratif ?",
+    "bonnes": ["Léon Duguit"],
+    "pieges": ["Maurice Hauriou", "Jean Rivero", "René Chapus"],
+    "explication": "Depuis 1921 environ, le service public n'est plus qu'un critère parmi d'autres. Hauriou défendait la puissance publique."
+  },
+  {
+    "q": "Qu'est-ce qui distingue fondamentalement le service public de la police administrative ?",
+    "bonnes": ["Le service public fournit des prestations"],
+    "pieges": ["Le service public est toujours payant", "Le service public ne relève jamais du juge", "Le service public ignore l'intérêt général"],
+    "explication": "La police administrative ne fournit pas de prestations : elle protège l'ordre public."
+  },
+  {
+    "q": "Par quoi commence-t-on pour savoir si une activité est un service public ?",
+    "bonnes": ["Vérifier si la loi la qualifie ainsi"],
+    "pieges": ["Vérifier si elle est gratuite", "Vérifier si elle emploie des fonctionnaires", "Vérifier si elle est rentable"],
+    "explication": "Exemples : enseignement public, France Travail, transport ferroviaire. Les critères jurisprudentiels ne jouent que dans le silence de la loi."
+  },
+  {
+    "q": "Dans le silence de la loi, quels critères faut-il réunir pour identifier un service public ?",
+    "bonnes": ["Un but d'intérêt général", "Un lien avec une personne publique"],
+    "pieges": ["La gratuité de l'activité", "L'emploi d'agents publics"],
+    "explication": "Critère finaliste (ou matériel) et critère organique. Le second est le plus déterminant en pratique."
+  },
+  {
+    "q": "Que montre l'exemple du théâtre (arrêt Astruc, 1916) ?",
+    "bonnes": ["Le contenu de l'intérêt général évolue avec le temps"],
+    "pieges": ["L'intérêt général est identique partout et toujours", "Les activités culturelles ne sont jamais d'intérêt général", "Le juge définit lui-même ce qui est d'intérêt général"],
+    "explication": "L'intérêt général est une « idée fixe au contenu variable » : au début du XXe siècle, le théâtre n'était pas vu comme un service public."
+  },
+  {
+    "q": "À qui revient-il de définir l'intérêt général ?",
+    "bonnes": ["Au pouvoir politique et, éventuellement, à l'administration"],
+    "pieges": ["Au juge administratif, au fil de sa jurisprudence sur le service public", "Aux usagers, par leurs associations", "À la doctrine universitaire"],
+    "explication": "C'est pour cela que le juge refuse rarement cette qualification, et non parce qu'il en impose une conception large."
+  },
+  {
+    "q": "Quand l'administration s'intéresse à une activité, que fait le juge ?",
+    "bonnes": ["Il présume que l'activité est d'intérêt général"],
+    "pieges": ["Il présume que l'activité est commerciale", "Il exige un texte de loi", "Il se déclare incompétent"],
+    "explication": "La présomption peut être renversée, mais c'est rare."
+  },
+  {
+    "q": "Quelles activités le juge refuse-t-il de qualifier de service public, faute d'intérêt général ?",
+    "bonnes": ["L'organisation de jeux d'argent par la Française des jeux", "La gestion par une personne publique de son domaine privé"],
+    "pieges": ["L'exploitation d'un casino municipal", "L'exploitation d'un théâtre"],
+    "explication": "Références : Rolin (CE, 27 octobre 1999) et Herbelin (CE, 26 septembre 1986)."
+  },
+  {
+    "q": "Pourquoi un casino municipal peut-il être un service public, contrairement à la Française des jeux ?",
+    "bonnes": ["Il contribue au développement de la ville"],
+    "pieges": ["Il reverse tous ses bénéfices à l'État", "Il emploie uniquement des agents publics", "Il est qualifié de service public par la Constitution"],
+    "explication": "Ce développement est économique, culturel et touristique : la mission dépasse la simple organisation de jeux."
+  },
+  {
+    "q": "Une commune loue un appartement de son domaine privé. Qu'en déduire ?",
+    "bonnes": ["Elle gère son propre bien, ce n'est pas un service public"],
+    "pieges": ["Le bien appartient à un particulier", "C'est un service public, car le propriétaire est public", "Le bien est affecté à l'utilité publique"],
+    "explication": "Le domaine privé est une propriété publique non affectée à l'utilité publique. Une route relève au contraire du domaine public."
+  },
+  {
+    "q": "Pourquoi l'activité de la Croix-Rouge n'est-elle pas un service public, selon le cours ?",
+    "bonnes": ["Elle est indépendante de toute personne publique"],
+    "pieges": ["Elle ne poursuit pas un but d'intérêt général", "Elle est exercée à l'étranger", "Elle est exercée par des bénévoles"],
+    "explication": "Le critère finaliste est rempli, pas le critère organique. Même raisonnement pour les partis politiques (Cass., 25 janvier 2017, Front national)."
+  },
+  {
+    "q": "Quelle différence y a-t-il entre un service « assuré » et un service « assumé » par la personne publique ?",
+    "bonnes": ["Assuré : elle le gère elle-même ; assumé : elle en délègue la gestion"],
+    "pieges": ["Assuré : elle en délègue la gestion ; assumé : elle le gère elle-même", "Assuré : il est obligatoire ; assumé : il est facultatif", "Assuré : il est payant ; assumé : il est gratuit"],
+    "explication": "Dans la gestion déléguée, la personne publique garde la responsabilité du service."
+  },
+  {
+    "q": "Que permet l'arrêt Caisse primaire « Aide et protection » (CE, 13 mai 1938) ?",
+    "bonnes": ["La gestion d'un service public par une personne privée"],
+    "pieges": ["La délégation de la police administrative", "La création d'un SPIC par une commune ou un département", "La suppression d'un service public obligatoire"],
+    "explication": "La délégation peut passer par un contrat (très fréquent) ou par un acte unilatéral."
+  },
+  {
+    "q": "Selon l'arrêt Narcy (CE, 28 juin 1963), à quelles conditions une personne privée gère-t-elle un service public ?",
+    "bonnes": ["Elle exerce une activité d'intérêt général", "Elle est contrôlée par l'administration", "Elle dispose de prérogatives de puissance publique"],
+    "pieges": ["Elle est financée uniquement par des usagers"],
+    "explication": "Les prérogatives de puissance publique sont rares pour une personne privée, d'où l'assouplissement de l'arrêt APREI."
+  },
+  {
+    "q": "Quel est l'apport de l'arrêt APREI (CE, Sect., 22 février 2007) ?",
+    "bonnes": ["Un faisceau d'indices peut remplacer les prérogatives de puissance publique"],
+    "pieges": ["Les prérogatives de puissance publique deviennent obligatoires", "Une personne privée ne peut plus gérer un service public sans texte exprès", "Seule la loi peut identifier un service public"],
+    "explication": "Les indices n'ont pas à être tous réunis : il suffit que l'ensemble soit convaincant."
+  },
+  {
+    "q": "Une association gère un centre social, sans prérogatives de puissance publique. Quels indices examiner ?",
+    "bonnes": ["Les conditions de sa création", "Ses obligations et son financement", "La vérification de ses objectifs par l'administration"],
+    "pieges": ["Le nombre de ses usagers"],
+    "explication": "C'est la méthode APREI : création, organisation, fonctionnement, obligations et mesures de contrôle."
+  },
+  {
+    "q": "Dans quel cas faut-il mobiliser les arrêts Narcy et APREI ?",
+    "bonnes": ["Quand l'activité est exercée par une personne privée, sans texte"],
+    "pieges": ["Quand l'activité est gérée directement par une commune, en régie", "Quand la loi qualifie expressément l'activité de service public", "Quand il faut choisir entre SPA et SPIC"],
+    "explication": "Si une personne publique gère directement, le critère organique est rempli d'office."
+  },
+  {
+    "q": "Pour Truchet, le service public est davantage un « label » qu'une notion. Que veut-il dire ?",
+    "bonnes": ["La qualification dépend surtout de la volonté des pouvoirs publics"],
+    "pieges": ["La qualification dépend du bon vouloir du juge", "La qualification est accordée par un organisme de certification", "La qualification n'a aucun effet juridique"],
+    "explication": "« Subjective » signifie donc dépendante de l'intention des pouvoirs publics, pas arbitraire."
+  },
+  {
+    "q": "Quelle est l'origine de la distinction entre SPA et SPIC ?",
+    "bonnes": ["TC, 22 janvier 1921, Société commerciale de l'Ouest africain (Bac d'Eloka)"],
+    "pieges": ["TC, 8 février 1873, Blanco", "CE, 16 novembre 1956, Union syndicale des industries aéronautiques", "CE, 28 juin 1963, Narcy"],
+    "explication": "Le service du bac était exploité comme par une entreprise privée : juge judiciaire. L'arrêt de 1956 fixe, lui, les critères de distinction."
+  },
+  {
+    "q": "Selon les conclusions prononcées dans l'affaire du Bac d'Eloka, quels services relèvent de l'essence de l'État ?",
+    "bonnes": ["Ceux que nous appelons aujourd'hui les SPA"],
+    "pieges": ["Ceux que nous appelons aujourd'hui les SPIC", "Tous les services publics sans distinction", "Les services créés à titre occasionnel"],
+    "explication": "D'autres services sont de nature privée et l'État ne les entreprend qu'occasionnellement : les futurs SPIC. Les sigles sont apparus plus tard."
+  },
+  {
+    "q": "Quels sont les trois critères de distinction SPA/SPIC (CE, 16 novembre 1956) ?",
+    "bonnes": ["L'objet du service", "Le financement du service", "L'organisation et le fonctionnement du service"],
+    "pieges": ["La taille du service", "Le statut du directeur"],
+    "explication": "Arrêt Union syndicale des industries aéronautiques. Ces critères ne jouent qu'en l'absence de texte."
+  },
+  {
+    "q": "Un service remplit deux des trois critères du SPIC. Quelle est sa nature ?",
+    "bonnes": ["SPA, car les trois critères sont cumulatifs"],
+    "pieges": ["SPIC, car la majorité des critères suffit", "SPIC, car le juge choisit le critère dominant", "Ni l'un ni l'autre, faute de qualification possible"],
+    "explication": "Il suffit qu'un seul critère manque pour que le service soit administratif."
+  },
+  {
+    "q": "Que faut-il se demander pour apprécier l'objet du service ?",
+    "bonnes": ["Une entreprise privée pourrait-elle s'y livrer spontanément ?"],
+    "pieges": ["Le service est-il utile à la population ?", "Le service est-il géré par une entreprise privée ?", "Le service est-il plus efficace que le secteur privé ?"],
+    "explication": "En 1956, il s'agissait de distribuer des subventions : aucune entreprise ne le ferait spontanément, donc SPA."
+  },
+  {
+    "q": "Vrai ou faux : toute activité rentable est un SPIC.",
+    "bonnes": ["Faux"],
+    "pieges": ["Vrai"],
+    "explication": "Certaines activités rentables sont trop liées à la souveraineté de l'État. L'exemple du cours est l'exploitation des autoroutes."
+  },
+  {
+    "q": "Une commune finance l'enlèvement des ordures par une redevance calculée selon les déchets de chacun. Vers quelle qualification cela oriente-t-il ?",
+    "bonnes": ["SPIC, car l'usager paie le service rendu"],
+    "pieges": ["SPA, car tout service communal est administratif", "SPA, car la redevance est un impôt", "Aucune, le financement étant indifférent"],
+    "explication": "Avec une taxe identique pour tous, le financement par l'impôt en ferait un SPA. Un même service peut donc changer de nature selon son financement."
+  }
+]

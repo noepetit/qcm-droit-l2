@@ -1,0 +1,182 @@
+[
+  {
+    "q": "Qu'est-ce qui distingue un acte juridique d'un acte matériel de l'administration ?",
+    "bonnes": ["L'acte juridique vise à produire des effets de droit"],
+    "pieges": ["L'acte juridique est toujours écrit et publié", "L'acte juridique est toujours pris par un ministre", "L'acte juridique est toujours un contrat"],
+    "explication": "Les actes juridiques sont conventionnels ou unilatéraux."
+  },
+  {
+    "q": "Un arrêté préfectoral s'impose aux administrés sans leur accord. De quel type d'acte s'agit-il ?",
+    "bonnes": ["Un acte unilatéral"],
+    "pieges": ["Un acte conventionnel", "Un acte matériel", "Un acte de droit privé"],
+    "explication": "L'acte conventionnel naît d'une rencontre de volontés et ne crée d'obligations qu'entre les parties."
+  },
+  {
+    "q": "L'administration peut-elle s'engager par contrat sur la façon dont elle usera de son pouvoir réglementaire ?",
+    "bonnes": ["Non, cette compétence est indisponible"],
+    "pieges": ["Non, l'administration ne peut conclure aucun contrat", "Oui, si le cocontractant est une personne publique", "Oui, si le contrat est approuvé par le préfet"],
+    "explication": "C'est le principe d'indisponibilité de la compétence réglementaire. Les pactes sur décision future sont interdits : l'administration doit rester libre d'exercer ce pouvoir."
+  },
+  {
+    "q": "Quelle différence y a-t-il entre « contrats de l'administration » et « contrats administratifs » ?",
+    "bonnes": ["Les contrats administratifs ne sont qu'une partie des contrats de l'administration"],
+    "pieges": ["Les contrats de l'administration ne sont qu'une partie des contrats administratifs", "Les deux expressions ont le même sens", "Les contrats de l'administration sont tous de droit privé"],
+    "explication": "L'administration peut aussi conclure des contrats de droit privé, par exemple pour gérer son domaine privé."
+  },
+  {
+    "q": "Pourquoi faut-il qualifier un contrat conclu par l'administration ?",
+    "bonnes": ["Pour connaître le juge compétent", "Pour connaître le régime applicable"],
+    "pieges": ["Pour connaître la durée du contrat", "Pour connaître la date de sa signature"],
+    "explication": "Contrat administratif : juge administratif et règles exorbitantes. Contrat de droit privé : juge judiciaire et droit civil."
+  },
+  {
+    "q": "Quand faut-il utiliser les critères jurisprudentiels du contrat administratif ?",
+    "bonnes": ["Quand la loi ne qualifie pas le contrat"],
+    "pieges": ["Dans tous les cas, même si la loi qualifie le contrat", "Quand le contrat est un marché public", "Quand les parties ne sont pas d'accord entre elles"],
+    "explication": "La qualification légale s'impose. On ne passe aux critères que dans le silence de la loi."
+  },
+  {
+    "q": "Un contrat remplit le critère organique mais pas le critère matériel. Quelle est sa nature ?",
+    "bonnes": ["C'est un contrat de droit privé"],
+    "pieges": ["C'est un contrat administratif", "C'est un contrat mixte", "C'est un acte unilatéral"],
+    "explication": "Les deux critères sont cumulatifs."
+  },
+  {
+    "q": "Que pose l'arrêt Interlait (TC, 3 mars 1969) ?",
+    "bonnes": ["Un contrat entre deux personnes privées est en principe de droit privé"],
+    "pieges": ["Un contrat entre deux personnes privées peut toujours être administratif", "Un contrat passé par une personne publique est toujours administratif", "Un contrat conclu dans l'intérêt général est toujours administratif"],
+    "explication": "Le critère organique exige en principe qu'au moins une partie soit une personne publique."
+  },
+  {
+    "q": "Qu'est-ce qu'une personne privée « transparente » (CE, 21 mars 2007, Commune de Boulogne-Billancourt) ?",
+    "bonnes": ["Une personne privée sans réelle autonomie"],
+    "pieges": ["Une personne privée qui publie tous ses comptes", "Une personne privée titulaire d'un mandat écrit", "Une personne privée choisie après mise en concurrence"],
+    "explication": "Elle est créée, contrôlée et financée pour l'essentiel par une personne publique : on regarde la personne publique qui est derrière. C'est donc rare."
+  },
+  {
+    "q": "Une commune donne mandat, au sens du Code civil, à une société pour conclure un contrat. Quelle conséquence sur le critère organique ?",
+    "bonnes": ["Il est rempli, la société représentant la commune"],
+    "pieges": ["Il n'est pas rempli, car la société est privée", "Il n'est rempli que si la société est transparente", "Il n'est rempli que si le juge l'autorise"],
+    "explication": "Le mandataire agit au nom et pour le compte de la commune. C'est l'hypothèse du mandat classique (arrêt Leduc, 1961)."
+  },
+  {
+    "q": "En quoi le mandat « administratif » (arrêts de 1975) diffère-t-il du mandat civil ?",
+    "bonnes": ["La personne privée agit pour le compte de la personne publique, mais pas en son nom"],
+    "pieges": ["La personne privée agit au nom de la personne publique, mais pas pour son compte", "La personne privée agit uniquement dans son propre intérêt", "La personne privée doit être une association"],
+    "explication": "Ce mandat est implicite. Conséquence : la personne publique n'est pas engagée par le contrat."
+  },
+  {
+    "q": "Quels indices révélaient un mandat administratif dans les affaires de 1975 ?",
+    "bonnes": ["La société était créée par une collectivité actionnaire", "L'opération bénéficiait de subventions publiques"],
+    "pieges": ["La société avait été choisie par un vote des habitants", "Le contrat avait été signé par le préfet"],
+    "explication": "Affaires Société d'équipement de la région montpelliéraine et Commune d'Agde."
+  },
+  {
+    "q": "Un concessionnaire peut-il encore être regardé comme mandataire implicite d'une personne publique ?",
+    "bonnes": ["Non, car il agit d'abord pour son propre compte"],
+    "pieges": ["Non, car la théorie du mandat a été entièrement abandonnée", "Oui, dans tous les cas", "Oui, s'il réalise des travaux publics"],
+    "explication": "Voir l'arrêt Commune de Capbreton. La théorie du mandat existe toujours, mais son champ s'est réduit."
+  },
+  {
+    "q": "Les contrats entre Aéroports de Paris et des sociétés de sécurité, pour fouiller les voyageurs, remplissent-ils le critère organique (TC, 3 juin 2009) ?",
+    "bonnes": ["Oui, car la mission est exécutée pour le compte de l'État"],
+    "pieges": ["Oui, car les agents de sécurité sont fonctionnaires", "Non, car la police ne peut faire l'objet d'aucun contrat", "Non, car l'aéroport est un lieu privé"],
+    "explication": "C'est un cas où la théorie du mandat joue encore : des tâches matérielles liées à la police administrative."
+  },
+  {
+    "q": "Une société d'autoroute a signé en 2010 un contrat de travaux avec une entreprise privée. Quelle est sa nature ?",
+    "bonnes": ["Administratif, car la jurisprudence Peyrot reste applicable aux contrats anciens"],
+    "pieges": ["De droit privé, car l'arrêt Rispal s'applique aussi aux contrats anciens", "De droit privé, car Peyrot n'a jamais visé les autoroutes", "Administratif, car tout contrat de travaux l'est"],
+    "explication": "Peyrot (TC, 1963) a été abandonnée par Rispal (TC, 9 mars 2015), mais seulement pour les contrats conclus après cet arrêt."
+  },
+  {
+    "q": "Quelles sont les trois manières de remplir le critère matériel ?",
+    "bonnes": ["Les clauses du contrat", "L'objet du contrat", "Le régime du contrat"],
+    "pieges": ["Le montant du contrat", "La durée du contrat"],
+    "explication": "Une seule suffit. Les clauses et l'objet sont les deux principales."
+  },
+  {
+    "q": "Un contrat entre un SPIC et son usager contient une clause exorbitante. Quel juge est compétent ?",
+    "bonnes": ["Le juge judiciaire"],
+    "pieges": ["Le juge administratif, à cause de la clause", "Le juge administratif, à cause du service public", "Le juge choisi par les parties"],
+    "explication": "Exception posée par Campanon-Rey (CE, 1961) et Dame Bertrand (TC, 1962) : la clause n'a alors aucun effet sur la qualification."
+  },
+  {
+    "q": "Quel était le défaut de la définition de la clause exorbitante donnée par l'arrêt Stein (CE, 20 octobre 1950) ?",
+    "bonnes": ["Elle dépendait du droit civil, qui évolue"],
+    "pieges": ["Elle exigeait un texte de loi", "Elle ne visait que les marchés publics", "Elle supprimait le critère organique"],
+    "explication": "Définition négative : une clause étrangère à ce qui se fait entre particuliers. Ce qui est illicite un jour peut devenir licite, d'où une insécurité juridique."
+  },
+  {
+    "q": "Selon l'arrêt Axa France IARD (TC, 2014), que révèle une clause exorbitante ?",
+    "bonnes": ["Que le contrat relève du régime des contrats administratifs"],
+    "pieges": ["Que le contrat contient une obligation interdite entre particuliers", "Que le contrat est déséquilibré au profit de l'entreprise", "Que le contrat a été conclu sans mise en concurrence"],
+    "explication": "La définition est positive, notamment par les prérogatives reconnues à la personne publique."
+  },
+  {
+    "q": "Un contrat donne à l'entreprise privée, et non à la commune, un pouvoir de résiliation. Est-ce une clause exorbitante ?",
+    "bonnes": ["Non, elle doit profiter à l'administration"],
+    "pieges": ["Non, une clause de résiliation n'est jamais exorbitante", "Oui, car elle est inhabituelle", "Oui, car une personne publique est partie au contrat"],
+    "explication": "Arrêt Eveha (TC, 2 novembre 2020). Condition organique : pouvoirs reconnus à la seule administration. Condition finaliste : dans l'intérêt général."
+  },
+  {
+    "q": "Une commune loue une salle à une société, mais contrôle le programme et peut reprendre la salle certains jours. Quelle qualification (TC, 12 février 2018) ?",
+    "bonnes": ["Contrat administratif, grâce à ces clauses exorbitantes"],
+    "pieges": ["Contrat de droit privé, car c'est une location", "Contrat de droit privé, car la société est commerciale", "Acte unilatéral, car la commune décide seule"],
+    "explication": "Lues ensemble, ces clauses permettent à la commune d'intervenir de façon significative dans l'activité de la société."
+  },
+  {
+    "q": "Que retient l'arrêt Époux Bertin (CE, 20 avril 1956) ?",
+    "bonnes": ["Un contrat confiant l'exécution même du service public est administratif"],
+    "pieges": ["Un contrat sans clause exorbitante est nécessairement de droit privé", "Un contrat verbal ne peut pas être administratif", "Un contrat de travail est toujours administratif"],
+    "explication": "Il fait renaître le critère de l'objet, déjà présent dans l'arrêt Thérond (1910)."
+  },
+  {
+    "q": "L'État passe des contrats avec des propriétaires pour planter des arbres sur leurs terrains. Pourquoi sont-ils administratifs (CE, 1956, Grimouard) ?",
+    "bonnes": ["Ils sont une modalité d'exécution du service public de reboisement"],
+    "pieges": ["Ils confient aux propriétaires la gestion du service public", "Ils contiennent des clauses pénales", "Ils portent sur le domaine public"],
+    "explication": "À distinguer de Bertin : ici, le cocontractant n'exécute pas lui-même le service."
+  },
+  {
+    "q": "Quels contrats sont administratifs par détermination de la loi ?",
+    "bonnes": ["Les contrats d'occupation du domaine public", "Les marchés publics passés par des personnes publiques"],
+    "pieges": ["Les contrats d'apprentissage", "Les contrats de gestion du domaine privé"],
+    "explication": "Autres exemples : concessions, ventes d'immeubles de l'État, achat d'électricité par EDF aux producteurs autonomes. L'apprentissage est de droit privé par la loi."
+  },
+  {
+    "q": "En dehors du juge compétent, quel est l'intérêt de savoir qu'un contrat est qualifié par la loi ?",
+    "bonnes": ["Connaître exactement son régime"],
+    "pieges": ["Pouvoir l'exécuter sans signature", "Échapper à tout contrôle du juge", "Pouvoir choisir librement son fournisseur"],
+    "explication": "Par exemple, les règles de mise en concurrence. Elles varient d'un contrat spécial à l'autre, d'où l'importance de bien les distinguer."
+  },
+  {
+    "q": "Quel est le critère de distinction entre marché public et concession ?",
+    "bonnes": ["Le risque d'exploitation"],
+    "pieges": ["L'objet du contrat", "La durée du contrat", "Le montant du contrat"],
+    "explication": "Travaux et services peuvent passer par l'un ou l'autre. Dans la concession, le risque est transféré à l'opérateur."
+  },
+  {
+    "q": "Une entreprise gère une piscine municipale. La commune lui verse un prix fixe, quelle que soit la fréquentation. Quel contrat ?",
+    "bonnes": ["Un marché public, car l'entreprise n'a pas de risque d'exploitation"],
+    "pieges": ["Une concession, car elle gère un service public pour la commune", "Une concession, car la commune la rémunère", "Un contrat de droit privé, car l'entreprise est privée"],
+    "explication": "Marché : logique d'achat, prix prévu. Concession : logique d'exploitation, rémunération liée aux résultats."
+  },
+  {
+    "q": "Une concession prévoit que la commune compensera toutes les pertes de l'entreprise. Quelle conséquence ?",
+    "bonnes": ["Le risque n'est pas réel, donc ce n'est pas une vraie concession"],
+    "pieges": ["Le contrat reste une concession, car l'entreprise perçoit des redevances", "Le contrat devient un acte unilatéral", "Le contrat devient un contrat de droit privé"],
+    "explication": "Le risque ne doit être ni théorique ni négligeable : l'exploitant n'est pas assuré d'amortir ses coûts."
+  },
+  {
+    "q": "Une société enlève les véhicules abandonnés et se rémunère en vendant les pièces. Pourquoi est-ce une concession (CE, 9 juin 2021, Allo Casse auto) ?",
+    "bonnes": ["Sa rémunération dépend de l'exploitation du service"],
+    "pieges": ["Elle reçoit de la ville un prix fixe par véhicule enlevé", "Elle devient propriétaire de la fourrière", "Elle agit comme mandataire de la ville"],
+    "explication": "Les recettes ne viennent pas forcément de redevances des usagers."
+  },
+  {
+    "q": "Pourquoi le contrat d'un agent recruté par une commune pour un SPA est-il administratif ?",
+    "bonnes": ["Les critères organique et matériel sont réunis"],
+    "pieges": ["L'agent devient automatiquement fonctionnaire", "Tout contrat de travail relève du juge administratif", "Le contrat contient toujours une clause exorbitante"],
+    "explication": "L'employeur est public (organique) et l'agent participe à un service administratif (objet). C'est la solution Berkani."
+  }
+]
